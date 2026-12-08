@@ -66,5 +66,5 @@ class DataCorruptorMCAR:
             else:
                 col_to_mask_dict[col] = mask_for_noise_level[:, self.col_to_group[col]]
         mask_df = pd.DataFrame(col_to_mask_dict)
-        return self.df[mask_df]
+        return self.df.where(mask_df, 0.0)
 
