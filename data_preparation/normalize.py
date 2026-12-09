@@ -1,6 +1,6 @@
 from sklearn.preprocessing import StandardScaler
 from torch.utils.data import DataLoader
-from CustomDataset import *
+from .CustomDataset import CustomDataset
 
 class DataNormalizer:
     def __init__(self, train_x, train_y, val_x, val_y, test_x, test_y, columns_to_normalize, batch_size):
