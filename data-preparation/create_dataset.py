@@ -1,11 +1,22 @@
+import math
+
 import pandas as pd
+from sklearn.model_selection import train_test_split
 
 class CreateDataFrame():
-    def __init__(self, csv_files, cols_to_drop, categorical_cols, one_hot_encode):
+    def __init__(self, csv_files, cols_to_drop, categorical_cols, one_hot_encode, label, train_percentage, val_percentage, test_percentage, seed):
         self.csv_files = csv_files
         self.cols_to_drop = cols_to_drop
         self.categorical_cols = categorical_cols
+        self.label = label
 
+        if not math.isclose(train_percentage + val_percentage + test_percentage, 1.0):
+            raise RuntimeError("The percentages should sum up to 1.0")
+
+        self.train_percentage = train_percentage
+        self.val_percentage = val_percentage
+        self.test_percentage = test_percentage
+        self.seed = seed
 
         # sanity check
         if len(csv_files) == 0:
@@ -58,5 +69,14 @@ class CreateDataFrame():
 
         self.df = pd.get_dummies(self.df, columns=self.categorical_cols)
 
-    def get_dataframe(self):
-        return self.df
+    def get_dataframe_train_val_test(self):
+        df_without_label = self.df.drop(self.label, axis=1)
+        df_label = self.df[[self.label]]
+
+        print(df_without_label.shape, df_label.shape)
+
+        train_val_X, test_X, train_val_y, test_y = train_test_split(df_without_label, df_label, test_size=self.test_percentage, random_state=self.seed)
+        print(train_val_X.shape, train_val_y.shape, test_X.shape, test_y.shape)
+        train_X, val_X, train_y, val_y = train_test_split(train_val_X, train_val_y, test_size=self.val_percentage, random_state=self.seed)
+
+        return train_X, train_y, val_X, val_y, test_X, test_y

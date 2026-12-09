@@ -11,8 +11,8 @@ class DataCorruptorMCAR:
         self.label = label
 
         # ensure label is in the cols
-        if label not in self.df.columns:
-            raise RuntimeError("The provided label is not part of the dataframe")
+        if label in self.df.columns:
+            raise RuntimeError("The provided label is part of the dataframe while it shouldn't")
         # groups is a list of sets and cols - label = union of groups
         self.groups = groups
         total_length = 0
@@ -36,15 +36,11 @@ class DataCorruptorMCAR:
             raise RuntimeError("One feature is part of multiple groups")
         # sum of the lengths of the groups = length of the unions
         all_cols = set(self.df.columns)
-        all_cols.remove(label)
         if full_set != all_cols:
             raise RuntimeError("The full set of features does not match the dataframe")
 
         # generate the mask for the groups
         self._generate_mask_groups()
-
-
-
 
     def _generate_mask_groups(self):
         self.mask_for_groups = np.random.uniform(size=(len(self.df.index), len(self.groups)))
@@ -52,7 +48,7 @@ class DataCorruptorMCAR:
         print(self.df.shape)
         print(self.mask_for_groups.shape)
 
-    def corrupt_data(self, noise_level):
+    def corrupt_data(self, noise_level, imputed_value):
         if noise_level < 0 or noise_level > 1:
             raise RuntimeError("noise_level should be between 0 and 1")
         mask_for_noise_level = np.where(self.mask_for_groups < noise_level, True, False)
@@ -61,10 +57,7 @@ class DataCorruptorMCAR:
         col_to_mask_dict = {}
 
         for col in self.df.columns:
-            if col == self.label:
-                col_to_mask_dict[col] = np.full(len(self.df.index), True, dtype=bool)
-            else:
-                col_to_mask_dict[col] = mask_for_noise_level[:, self.col_to_group[col]]
+           col_to_mask_dict[col] = mask_for_noise_level[:, self.col_to_group[col]]
         mask_df = pd.DataFrame(col_to_mask_dict)
-        return self.df.where(mask_df, 0.0)
+        return self.df.where(mask_df, imputed_value)
 
