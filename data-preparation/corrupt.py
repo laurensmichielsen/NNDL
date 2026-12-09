@@ -6,7 +6,6 @@ import pandas as pd
 class DataCorruptorMCAR:
     def __init__(self, df, seed, groups, label):
         self.df = df
-        print(seed)
         np.random.seed(seed)
         self.label = label
 
@@ -49,7 +48,6 @@ class DataCorruptorMCAR:
         print(self.mask_for_groups.shape)
 
     def corrupt_data(self, noise_level, imputed_value):
-        # TODO: fix when noise_level is 0.0
         if noise_level < 0 or noise_level > 1:
             raise RuntimeError("noise_level should be between 0 and 1")
         mask_for_noise_level = np.where(self.mask_for_groups >= noise_level, True, False)
@@ -59,6 +57,6 @@ class DataCorruptorMCAR:
 
         for col in self.df.columns:
            col_to_mask_dict[col] = mask_for_noise_level[:, self.col_to_group[col]]
-        mask_df = pd.DataFrame(col_to_mask_dict)
+        mask_df = pd.DataFrame(col_to_mask_dict, index=self.df.index, columns=self.df.columns)
         return self.df.where(mask_df, imputed_value)
 

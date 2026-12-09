@@ -19,8 +19,26 @@ print(corrupted_df)
 print(corrupted_df.describe())
 corrupted_df.to_csv("./data/covtype/covtype_test1.csv")
 
+train_before = train_x.copy()
+val_before = val_x.copy()
+test_before = test_x.copy()
+
+normalizer = DataNormalizer(
+    train_x, train_y,
+    val_x, val_y,
+    test_x, test_y,
+    ["Elevation", "Aspect", "Slope"],
+    4,
+)
+
+normalizer.get_dataloaders()
+
+pd.testing.assert_frame_equal(train_x, train_before)
+pd.testing.assert_frame_equal(val_x, val_before)
+pd.testing.assert_frame_equal(test_x, test_before)
+
 # normalize
-normalizer = DataNormalizer(train_x, train_y, val_x, val_y, test_x, test_y, ["Elevation", "Aspect", "Slope"], 4)
+normalizer = DataNormalizer(corrupted_df, train_y, val_x, val_y, test_x, test_y, ["Elevation", "Aspect", "Slope"], 4)
 train_data_loader, _, _ = normalizer.get_dataloaders()
 
 corrupted_df.to_csv("./data/covtype/covtype_test2.csv")
