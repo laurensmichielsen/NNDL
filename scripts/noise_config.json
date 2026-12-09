@@ -1,0 +1,21 @@
+{
+  "datasets": ["covtype", "cyber", "miniboone"],
+  "models": ["mlp", "ft_transformer"],
+  "seeds": [101, 102, 103],
+  "severities": [0.0, 0.1, 0.3, 0.5],
+  "mechanisms": ["mcar"],
+  "encodings": ["zero", "nan"],
+  "regimes": ["dirty_train", "dirty_inference"],
+  "sizes": {
+    "covtype": [50000, 10000, 20000],
+    "cyber": [50000, 10000, 20000],
+    "miniboone": [40000, 8000, 18000]
+  },
+  "groups": {"covtype": null, "cyber": null, "miniboone": null},
+  "hyperparameters": {
+    "mlp": {"num_hidden_layers": 2, "hidden_layer_size": 128, "dropout": 0.1, "learning_rate": 0.001, "weight_decay": 0.0001, "batch_size": 128, "epochs": 100, "patience": 5, "min_delta": 0.001},
+    "ft_transformer": {"token_dim": 32, "num_heads": 4, "num_layers": 2, "dropout": 0.1, "learning_rate": 0.001, "weight_decay": 0.0001, "batch_size": 128, "epochs": 100, "patience": 5, "min_delta": 0.001}
+  },
+  "hyperparameter_overrides": {"covtype": {}, "cyber": {}, "miniboone": {}},
+  "output_dir": "results/noise_sweep"
+}
