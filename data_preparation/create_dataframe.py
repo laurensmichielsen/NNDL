@@ -10,9 +10,6 @@ class CreateDataFrame:
         self.categorical_cols = categorical_cols
         self.label = label
 
-        if not math.isclose(train_percentage + val_percentage + test_percentage, 1.0):
-            raise RuntimeError("The percentages should sum up to 1.0")
-
         self.train_percentage = train_percentage
         self.val_percentage = val_percentage
         self.test_percentage = test_percentage
