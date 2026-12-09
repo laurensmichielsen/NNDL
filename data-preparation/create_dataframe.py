@@ -75,8 +75,8 @@ class CreateDataFrame:
 
         print(df_without_label.shape, df_label.shape)
 
-        train_val_X, test_X, train_val_y, test_y = train_test_split(df_without_label, df_label, test_size=self.test_percentage, random_state=self.seed)
+        train_val_X, test_X, train_val_y, test_y = train_test_split(df_without_label, df_label, test_size=self.test_percentage, stratify=df_label, random_state=self.seed)
         print(train_val_X.shape, train_val_y.shape, test_X.shape, test_y.shape)
-        train_X, val_X, train_y, val_y = train_test_split(train_val_X, train_val_y, test_size=self.val_percentage, random_state=self.seed)
+        train_X, val_X, train_y, val_y = train_test_split(train_val_X, train_val_y, test_size=self.val_percentage, stratify=train_val_y, random_state=self.seed)
 
         return train_X, train_y, val_X, val_y, test_X, test_y
