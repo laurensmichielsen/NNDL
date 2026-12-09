@@ -1,5 +1,6 @@
-from create_dataset import *
+from create_dataframe import *
 from corrupt import *
+from normalize import *
 
 csv_files = ["./data/covtype/covtype.csv"]
 
@@ -14,3 +15,21 @@ corrupt = DataCorruptorMCAR(train_x, 42, groups, "Cover_Type")
 corrupted_df = corrupt.corrupt_data(0.3, 0.0)
 
 print(corrupted_df)
+
+print(corrupted_df.describe())
+corrupted_df.to_csv("./data/covtype/covtype_test1.csv")
+
+# normalize
+normalizer = DataNormalizer(train_x, train_y, val_x, val_y, test_x, test_y, ["Elevation", "Aspect", "Slope"], 4)
+train_data_loader, _, _ = normalizer.get_dataloaders()
+
+corrupted_df.to_csv("./data/covtype/covtype_test2.csv")
+#TODO figure out if changes are carried over]
+
+
+for X, y in train_data_loader:
+    print(f"Shape of X [N, C, H, W]: {X.shape}")
+    print(X)
+    print(f"Shape of y: {y.shape} {y.dtype}")
+    print(y)
+    break

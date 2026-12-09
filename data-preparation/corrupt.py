@@ -49,9 +49,10 @@ class DataCorruptorMCAR:
         print(self.mask_for_groups.shape)
 
     def corrupt_data(self, noise_level, imputed_value):
+        # TODO: fix when noise_level is 0.0
         if noise_level < 0 or noise_level > 1:
             raise RuntimeError("noise_level should be between 0 and 1")
-        mask_for_noise_level = np.where(self.mask_for_groups < noise_level, True, False)
+        mask_for_noise_level = np.where(self.mask_for_groups >= noise_level, True, False)
 
         # create the mask for the df
         col_to_mask_dict = {}

@@ -3,7 +3,7 @@ import math
 import pandas as pd
 from sklearn.model_selection import train_test_split
 
-class CreateDataFrame():
+class CreateDataFrame:
     def __init__(self, csv_files, cols_to_drop, categorical_cols, one_hot_encode, label, train_percentage, val_percentage, test_percentage, seed):
         self.csv_files = csv_files
         self.cols_to_drop = cols_to_drop
