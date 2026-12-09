@@ -4,11 +4,11 @@ from CustomDataset import *
 
 class DataNormalizer:
     def __init__(self, train_x, train_y, val_x, val_y, test_x, test_y, columns_to_normalize, batch_size):
-        self.train_x = train_x
+        self.train_x = train_x.copy()
         self.train_y = train_y
-        self.val_x = val_x
+        self.val_x = val_x.copy()
         self.val_y = val_y
-        self.test_x = test_x
+        self.test_x = test_x.copy()
         self.test_y = test_y
 
         self.columns_to_normalize = columns_to_normalize
