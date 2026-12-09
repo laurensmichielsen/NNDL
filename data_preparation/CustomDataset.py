@@ -1,13 +1,13 @@
+import torch
 from torch.utils.data import Dataset
 
 class CustomDataset(Dataset):
     def __init__(self, x, y):
-        self.x = x
-        self.y = y
-        print(y.__class__)
+        self.x = torch.tensor(x.to_numpy(), dtype=torch.float32)
+        self.y = torch.tensor(y.to_numpy(), dtype=torch.long)
 
     def __len__(self):
         return self.x.shape[0]
 
     def __getitem__(self, index):
-        return self.x.iloc[index, :].to_numpy(), self.y.iloc[index, :].to_numpy()
+        return self.x[index], self.y[index]
