@@ -30,7 +30,7 @@ class DataNormalizer:
             # Important to document this decision in the final report
             column_data = self.train_x[[column]]
             scaler.fit(column_data)
-            self.col_to_normalizer[column] = scaler.transform(column_data)
+            self.col_to_normalizer[column] = scaler
 
             rescaled_train_column = scaler.transform(column_data)
             self.train_x[column] = rescaled_train_column
