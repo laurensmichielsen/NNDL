@@ -42,7 +42,7 @@ SWEEP_CONFIG = {
 def main():
     df_creator = CreateDataFrame(
         [str(ROOT / "data/covtype/covtype.csv")], [], [], False, "Cover_Type",
-        0.8, 0.125, 0.2, SEED,
+        0.7, 0.1, 0.2, SEED,
     )
     train_x, train_y, val_x, val_y, test_x, test_y = (
         df_creator.get_dataframe_train_val_test()

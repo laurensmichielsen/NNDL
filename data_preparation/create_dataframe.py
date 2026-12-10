@@ -18,6 +18,9 @@ class CreateDataFrame:
         # sanity check
         if len(csv_files) == 0:
             raise RuntimeError("No csv files provided.")
+        percentages = (train_percentage, val_percentage, test_percentage)
+        if not all(0 < value < 1 for value in percentages) or not math.isclose(sum(percentages), 1.0):
+            raise ValueError("Train, validation, and test percentages must be positive fractions that sum to 1.")
 
         # convert the csv files into 1 dataframe
         self._get_dataframe_from_csv_files()
@@ -72,8 +75,10 @@ class CreateDataFrame:
 
         print(df_without_label.shape, df_label.shape)
 
-        train_val_X, test_X, train_val_y, test_y = train_test_split(df_without_label, df_label, test_size=self.test_percentage, stratify=df_label, random_state=self.seed)
+        test_size = math.ceil(len(self.df) * self.test_percentage)
+        val_size = math.ceil(len(self.df) * self.val_percentage)
+        train_val_X, test_X, train_val_y, test_y = train_test_split(df_without_label, df_label, test_size=test_size, stratify=df_label, random_state=self.seed)
         print(train_val_X.shape, train_val_y.shape, test_X.shape, test_y.shape)
-        train_X, val_X, train_y, val_y = train_test_split(train_val_X, train_val_y, test_size=self.val_percentage, stratify=train_val_y, random_state=self.seed)
+        train_X, val_X, train_y, val_y = train_test_split(train_val_X, train_val_y, test_size=val_size, stratify=train_val_y, random_state=self.seed)
 
         return train_X, train_y, val_X, val_y, test_X, test_y
