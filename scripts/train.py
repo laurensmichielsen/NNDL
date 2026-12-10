@@ -61,19 +61,18 @@ def train_one_epoch(model, train_dataloader, optimizer, loss_function, device):
 
 def validate(model, val_dataloader, loss_function, device):
     model.eval()
-    total_loss = 0.0
-    total_samples = 0
+    outputs = []
+    targets = []
 
     with torch.no_grad():
         for data, target in val_dataloader:
             data = data.to(device, dtype=torch.float32)
-            target = target.to(device, dtype=torch.long).reshape(-1)
+            outputs.append(model(data))
+            targets.append(target.to(device, dtype=torch.long).reshape(-1))
 
-            prediction = model(data)
-            loss = loss_function(prediction, target)
+        if not targets:
+            raise ValueError("The validation DataLoader is empty.")
 
-            total_loss += loss.item() * data.size(0)
-            total_samples += data.size(0)
-
-    return total_loss / total_samples
+        # Reduce once so class weights and sum reduction apply to the whole split.
+        return loss_function(torch.cat(outputs), torch.cat(targets)).item()
 

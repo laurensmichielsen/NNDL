@@ -17,49 +17,40 @@ def test_model(
     loss_function,
     device,
     save_path,
-    output_type="log_probs",
+    output_type=None,
 ):
+    if output_type is None:
+        output_type = getattr(model, "output_type", "log_probs")
+    if output_type not in ("log_probs", "logits"):
+        raise ValueError("output_type must be 'log_probs' or 'logits'")
     model.eval()
 
-    all_labels = []
-    all_predictions = []
-    all_probabilities = []
-
-    total_loss = 0.0
-    total_samples = 0
+    outputs = []
+    targets = []
 
     with torch.no_grad():
         for data, target in test_dataloader:
             data = data.to(device, dtype=torch.float32)
-            target = target.to(device, dtype=torch.long).reshape(-1)
+            outputs.append(model(data))
+            targets.append(target.to(device, dtype=torch.long).reshape(-1))
 
-            output = model(data)
-            loss = loss_function(output, target)
+        if not targets:
+            raise ValueError("The test DataLoader is empty.")
 
-            if output_type == "log_probs":
-                probabilities = output.exp()
-            elif output_type == "logits":
-                probabilities = torch.softmax(output, dim=1)
-            else:
-                raise ValueError("output_type must be 'log_probs' or 'logits'")
+        output = torch.cat(outputs)
+        target = torch.cat(targets)
+        test_loss = loss_function(output, target).item()
+        probabilities = output.exp() if output_type == "log_probs" else torch.softmax(output, dim=1)
 
-            predictions = probabilities.argmax(dim=1)
+    all_labels = target.cpu().tolist()
+    all_predictions = output.argmax(dim=1).cpu().tolist()
+    all_probabilities = probabilities.cpu().tolist()
 
-            total_loss += loss.item() * data.size(0)
-            total_samples += data.size(0)
-
-            all_labels.extend(target.cpu().tolist())
-            all_predictions.extend(predictions.cpu().tolist())
-            all_probabilities.extend(probabilities.cpu().tolist())
-
-    if total_samples == 0:
-        raise ValueError("The test DataLoader is empty.")
-
-    num_classes = len(all_probabilities[0])
+    num_classes = probabilities.size(1)
     class_indices = list(range(num_classes))
 
     metrics = {
-        "test_loss": total_loss / total_samples,
+        "test_loss": test_loss,
         "accuracy": accuracy_score(all_labels, all_predictions),
         "balanced_accuracy": balanced_accuracy_score(
             all_labels, all_predictions

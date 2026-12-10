@@ -2,6 +2,8 @@ import torch
 from torch import nn
 
 class FTTransformer(nn.Module):
+    output_type = "logits"
+
     def __init__(
         self,
         input_dim,
