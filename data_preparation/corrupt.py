@@ -2,14 +2,12 @@ import numpy as np
 import pandas as pd
 
 
-# Decision 1: start with filling with 0s and doing regular normalization with knowing these values are corrupted
 class DataCorruptorMCAR:
     def __init__(self, df, seed, groups, label):
         self.df = df
-        np.random.seed(seed)
         self.label = label
 
-        # ensure label is in the cols
+        # The dataframe should contain only features.
         if label in self.df.columns:
             raise RuntimeError("The provided label is part of the dataframe while it shouldn't")
         # groups is a list of sets and cols - label = union of groups
@@ -19,12 +17,10 @@ class DataCorruptorMCAR:
         full_set = set()
         self.col_to_group = {}
         for i, group in enumerate(self.groups):
-            print(i, group)
             full_set = full_set.union(set(group))
             total_length += len(group)
             for col in group:
                 if col in self.col_to_group.keys():
-                    print(col)
                     raise RuntimeError("Column part of multiple groups")
                 self.col_to_group[col] = i
 
@@ -39,16 +35,14 @@ class DataCorruptorMCAR:
             raise RuntimeError("The full set of features does not match the dataframe")
 
         # generate the mask for the groups
-        self._generate_mask_groups()
+        self._generate_mask_groups(seed)
 
-    def _generate_mask_groups(self):
-        self.mask_for_groups = np.random.uniform(size=(len(self.df.index), len(self.groups)))
-
-        print(self.df.shape)
-        print(self.mask_for_groups.shape)
+    def _generate_mask_groups(self, seed):
+        rng = np.random.RandomState(seed)
+        self.mask_for_groups = rng.uniform(size=(len(self.df.index), len(self.groups)))
 
     def corrupt_data(self, noise_level, imputed_value):
-        if noise_level < 0 or noise_level > 1:
+        if not 0 <= noise_level <= 1:
             raise RuntimeError("noise_level should be between 0 and 1")
         mask_for_noise_level = np.where(self.mask_for_groups >= noise_level, True, False)
 
