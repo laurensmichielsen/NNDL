@@ -25,20 +25,47 @@ SWEEP = {
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--count", type=int, default=10, help="Number of W&B trials")
+    parser.add_argument("--count", type=int, default=10, help="Target number of finished W&B trials")
+    parser.add_argument("--resume", metavar="ENTITY/PROJECT/SWEEP_ID", help="Continue an existing sweep")
     args = parser.parse_args()
     if args.count < 1:
         parser.error("--count must be positive")
+
+    directory = ROOT / "results/xgb_tuning"
+    remaining = args.count
+    best_loss = float("inf")
+    if args.resume:
+        path = args.resume.split("/")
+        if len(path) != 3 or path[1] != PROJECT or not all(path):
+            parser.error(f"--resume requires ENTITY/{PROJECT}/SWEEP_ID")
+        entity, _, sweep_id = path
+        existing = wandb.Api().sweep(args.resume)
+        runs = list(existing.runs)
+        finished = [r for r in runs if r.state == "finished" and "validation_loss" in r.summary]
+        remaining -= len(finished)
+        if remaining <= 0:
+            print(f"Sweep already has {len(finished)} completed trials.")
+            return
+        if existing.state.upper() != "RUNNING" or any(r.state in ("running", "pending") for r in runs):
+            parser.error("Resume requires a running sweep with no trial currently in progress.")
+        if finished:
+            winner = min(finished, key=lambda r: r.summary["validation_loss"])
+            config = json.loads((directory / "best_config.json").read_text(encoding="utf-8"))
+            checkpoint = ROOT / config["clean_checkpoints"]["covtype"][str(SEED)]["xgboost"]["zero"]
+            if config["output_dir"].split("/")[-2:] != [sweep_id, winner.id] or not checkpoint.is_file():
+                parser.error("The local best config and checkpoint must match the saved sweep winner.")
+            best_loss = winner.summary["validation_loss"]
+        print(f"Resuming {sweep_id}: {len(finished)} finished, {remaining} remaining.", flush=True)
+    else:
+        entity = None
+        sweep_id = wandb.sweep(SWEEP, project=PROJECT)
 
     reference = json.loads((ROOT / "scripts/noise_config.json").read_text(encoding="utf-8"))
     sizes = reference["sizes"]["covtype"]
     splits = load_splits("covtype", sizes, SEED)
     features, labels, _ = prepare_frames(splits[:2], "covtype")
     train_y, val_y = (frame.iloc[:, 0] for frame in labels)
-    sweep_id = wandb.sweep(SWEEP, project=PROJECT)
-    directory = ROOT / "results/xgb_tuning"
     directory.mkdir(parents=True, exist_ok=True)
-    best_loss = float("inf")
 
     def trial():
         nonlocal best_loss
@@ -69,7 +96,7 @@ def main():
                 best_loss = loss
                 print(f"Saved best config for run {run.id}, validation loss {loss:.5f}", flush=True)
 
-    wandb.agent(sweep_id, project=PROJECT, function=trial, count=args.count)
+    wandb.agent(sweep_id, entity=entity, project=PROJECT, function=trial, count=remaining)
 
 
 if __name__ == "__main__":
