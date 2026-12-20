@@ -4,11 +4,13 @@ import argparse
 import importlib.util
 import itertools
 import json
+import shutil
 import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from sklearn.metrics import log_loss
 from sklearn.model_selection import train_test_split
 import torch
 from torch import nn
@@ -21,7 +23,7 @@ from data_preparation.corrupt import DataCorruptorMCAR
 from data_preparation.create_dataframe import CreateDataFrame
 from data_preparation.normalize import DataNormalizer
 from train import train_model
-from test import test_model
+from test import classification_results, test_model
 
 
 def sample_rows(frame, count, seed):
@@ -86,7 +88,7 @@ def make_groups(columns, configured):
     return groups
 
 
-def corrupt_splits(parts, groups, mechanism, p, encoding, seed):
+def corrupt_splits(parts, groups, mechanism, p, encoding, seed, regime):
     if not 0 <= p <= 1:
         raise ValueError("Corruption severity must be between 0 and 1")
     if encoding not in ("nan", "zero"):
@@ -94,13 +96,13 @@ def corrupt_splits(parts, groups, mechanism, p, encoding, seed):
     columns = [c for group in groups for c in group]
     if mechanism != "mcar":
         raise ValueError(f"Unsupported mechanism: {mechanism}")
-    out = []
-    for split_index, frame in enumerate(parts):
-        result = frame.copy()
-        split_seed = int(np.random.SeedSequence([seed, split_index]).generate_state(1)[0])
-        corruptor = DataCorruptorMCAR(frame[columns], split_seed, groups, "_target")
-        result.loc[:, columns] = corruptor.corrupt_data(p, np.nan if encoding == "nan" else 0.0)
-        out.append(result)
+    split_index = {"dirty_train": 0, "dirty_inference": 2}[regime]
+    out = list(parts)
+    frame = parts[split_index].copy()
+    split_seed = int(np.random.SeedSequence([seed, split_index]).generate_state(1)[0])
+    corruptor = DataCorruptorMCAR(frame[columns], split_seed, groups, "_target")
+    frame.loc[:, columns] = corruptor.corrupt_data(p, np.nan if encoding == "nan" else 0.0)
+    out[split_index] = frame
     return out
 
 
@@ -115,11 +117,26 @@ def build_model(name, x_train, n_classes, params, seed, device):
     raise ValueError(f"Unknown model: {name}")
 
 
-def run_model(name, parts, labels, columns, encoding, params, seed, output_path):
+def run_model(name, parts, labels, columns, encoding, params, seed, output_path, source_checkpoint=None):
     train_labels = labels[0].iloc[:, 0].to_numpy()
     n_classes = len(np.unique(train_labels))
     if not np.array_equal(np.unique(train_labels), np.arange(n_classes)):
         raise ValueError("Training labels must be contiguous class indices starting at zero")
+    if name == "xgboost":
+        from models.XGB import build_xgb
+
+        model = build_xgb(n_classes, seed=seed, **params).set_params(n_jobs=4)
+        checkpoint = str(output_path) + ".ubj"
+        if source_checkpoint is None:
+            model.fit(parts[0], train_labels)
+            model.save_model(checkpoint)
+        else:
+            model.load_model(source_checkpoint)
+            shutil.copyfile(source_checkpoint, checkpoint)
+        probabilities = model.predict_proba(parts[2])
+        targets = labels[2].iloc[:, 0].to_list()
+        loss = log_loss(targets, probabilities, labels=model.classes_)
+        return classification_results(targets, probabilities.argmax(axis=1).tolist(), probabilities.tolist(), loss)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     torch.manual_seed(seed)
     normalizer = DataNormalizer(
@@ -129,8 +146,13 @@ def run_model(name, parts, labels, columns, encoding, params, seed, output_path)
     loaders = normalizer.get_dataloaders(shuffle_test=False)
     model = build_model(name, normalizer.train_x, n_classes, params, seed, device)
     loss = nn.NLLLoss() if name == "mlp" else nn.CrossEntropyLoss()
-    optimizer = Adam(model.parameters(), lr=params["learning_rate"], weight_decay=params["weight_decay"])
-    train_model(model, loaders[0], loaders[1], params["epochs"], optimizer, loss, device, params["patience"], params["min_delta"], str(output_path) + ".pt")
+    checkpoint = str(output_path) + ".pt"
+    if source_checkpoint is None:
+        optimizer = Adam(model.parameters(), lr=params["learning_rate"], weight_decay=params["weight_decay"])
+        train_model(model, loaders[0], loaders[1], params["epochs"], optimizer, loss, device, params["patience"], params["min_delta"], checkpoint)
+    else:
+        model.load_state_dict(torch.load(source_checkpoint, map_location=device, weights_only=True))
+        shutil.copyfile(source_checkpoint, checkpoint)
     result_path = Path(str(output_path) + ".json")
     test_model(model, loaders[2], loss, device, str(result_path), output_type="log_probs" if name == "mlp" else "logits")
     return json.loads(result_path.read_text(encoding="utf-8"))
@@ -139,11 +161,16 @@ def run_model(name, parts, labels, columns, encoding, params, seed, output_path)
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, default=ROOT / "scripts/noise_config.json")
+    parser.add_argument("--seeds", type=int, nargs="+", help="Run only these seeds from the config")
     args = parser.parse_args()
     config = json.loads(args.config.read_text(encoding="utf-8"))
+    if args.seeds:
+        if not set(args.seeds).issubset(config["seeds"]):
+            parser.error("--seeds must be selected from the configured seeds")
+        config["seeds"] = list(dict.fromkeys(args.seeds))
     for key, allowed in {
         "datasets": {"covtype", "cyber", "miniboone"},
-        "models": {"mlp", "ft_transformer"},
+        "models": {"mlp", "ft_transformer", "xgboost"},
         "mechanisms": {"mcar"},
         "encodings": {"zero", "nan"},
         "regimes": {"dirty_train", "dirty_inference"},
@@ -153,23 +180,36 @@ def main():
     output_dir = ROOT / config["output_dir"]
     output_dir.mkdir(parents=True, exist_ok=True)
     for dataset, seed in itertools.product(config["datasets"], config["seeds"]):
+        configured = config.get("clean_checkpoints", {}).get(dataset, {}).get(str(seed), {})
+        clean_checkpoints = {
+            (model, encoding): ROOT / checkpoint
+            for model, encodings in configured.items()
+            for encoding, checkpoint in encodings.items()
+        }
         parts = load_splits(dataset, config["sizes"][dataset], seed)
         clean, labels, continuous = prepare_frames(parts, dataset)
         groups = make_groups(continuous, config["groups"].get(dataset))
         conditions = itertools.product(config["mechanisms"], config["encodings"], config["regimes"], config["severities"])
         for mechanism, encoding, regime, p in conditions:
-            corrupted = corrupt_splits(clean, groups, mechanism, p, encoding, seed)
-            inputs = corrupted if regime == "dirty_train" else [clean[0], clean[1], corrupted[2]]
+            inputs = corrupt_splits(clean, groups, mechanism, p, encoding, seed, regime)
             for name in config["models"]:
                 run_id = f"{dataset}_{name}_{mechanism}_{encoding}_{regime}_p{p}_seed{seed}"
                 path = output_dir / run_id
-                if Path(str(path) + ".json").exists() or Path(str(path) + ".pt").exists():
+                checkpoint = Path(str(path) + (".ubj" if name == "xgboost" else ".pt"))
+                if Path(str(path) + ".json").exists() or checkpoint.exists():
                     raise FileExistsError(f"Results already exist for {run_id}; choose a new output directory")
                 print(f"Running {run_id}", flush=True)
                 overrides = config.get("hyperparameter_overrides", {}).get(dataset, {}).get(name, {})
                 params = {**config["hyperparameters"][name], **overrides}
-                result = run_model(name, inputs, labels, continuous, encoding, params, seed, path)
+                clean_training = p == 0 or regime == "dirty_inference"
+                key = (name, encoding)
+                source = clean_checkpoints.get(key) if clean_training else None
+                result = run_model(name, inputs, labels, continuous, encoding, params, seed, path, source)
                 result["experiment"] = {"dataset": dataset, "model": name, "seed": seed, "severity": p, "mechanism": mechanism, "encoding": encoding, "regime": regime, "groups": groups, "sizes": config["sizes"][dataset], "hyperparameters": params}
+                if clean_training and source is None:
+                    clean_checkpoints[key] = checkpoint
+                elif source is not None:
+                    result["experiment"]["source_checkpoint"] = source.name if source.parent == output_dir else str(source)
                 Path(str(path) + ".json").write_text(json.dumps(result, indent=2, allow_nan=False), encoding="utf-8")
 
 

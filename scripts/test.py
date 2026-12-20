@@ -46,7 +46,14 @@ def test_model(
     all_predictions = output.argmax(dim=1).cpu().tolist()
     all_probabilities = probabilities.cpu().tolist()
 
-    num_classes = probabilities.size(1)
+    results = classification_results(all_labels, all_predictions, all_probabilities, test_loss)
+    with open(save_path, "w") as file:
+        json.dump(results, file, indent=2)
+    return results["metrics"]
+
+
+def classification_results(all_labels, all_predictions, all_probabilities, test_loss):
+    num_classes = len(all_probabilities[0])
     class_indices = list(range(num_classes))
 
     metrics = {
@@ -85,14 +92,9 @@ def test_model(
             all_labels, positive_class_probabilities
         )
 
-    results = {
+    return {
         "metrics": metrics,
         "labels": all_labels,
         "predictions": all_predictions,
         "probabilities": all_probabilities,
     }
-
-    with open(save_path, "w") as file:
-        json.dump(results, file, indent=2)
-
-    return metrics
