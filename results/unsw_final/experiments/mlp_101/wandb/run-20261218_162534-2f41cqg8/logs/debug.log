@@ -1,0 +1,23 @@
+2026-12-18 16:25:34,453 INFO    MainThread:68384 [wandb_setup.py:_flush():81] Current SDK version is 0.31.3
+2026-12-18 16:25:34,453 INFO    MainThread:68384 [wandb_setup.py:_flush():81] Configure stats pid to 68384
+2026-12-18 16:25:34,453 INFO    MainThread:68384 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-12-18 16:25:34,453 INFO    MainThread:68384 [wandb_init.py:setup_run_log_directory():744] Logging user logs to /Users/Kerem2001/projects/NNDL/results/unsw_final/experiments/mlp_101/wandb/run-20261218_162534-2f41cqg8/logs/debug.log
+2026-12-18 16:25:34,454 INFO    MainThread:68384 [wandb_init.py:setup_run_log_directory():745] Logging internal logs to /Users/Kerem2001/projects/NNDL/results/unsw_final/experiments/mlp_101/wandb/run-20261218_162534-2f41cqg8/logs/debug-internal.log
+2026-12-18 16:25:34,454 INFO    MainThread:68384 [wandb_init.py:init():788] calling init triggers
+2026-12-18 16:25:34,454 INFO    MainThread:68384 [wandb_init.py:init():793] wandb.init called with sweep_config: {}
+config: {'model': 'mlp', 'seed': 101, 'num_hidden_layers': 2, 'hidden_layer_size': 256, 'dropout': 0, 'learning_rate': 0.0005, 'weight_decay': 0, 'batch_size': 128, '_wandb': {}}
+2026-12-18 16:25:34,454 INFO    MainThread:68384 [wandb_init.py:init():836] starting backend
+2026-12-18 16:25:34,454 INFO    MainThread:68384 [wandb_init.py:init():851] sending inform_init request
+2026-12-18 16:25:34,457 INFO    MainThread:68384 [wandb_init.py:init():856] backend started and connected
+2026-12-18 16:25:34,472 INFO    MainThread:68384 [wandb_init.py:init():926] updated telemetry
+2026-12-18 16:25:34,512 INFO    MainThread:68384 [wandb_init.py:init():944] communicating run to backend with 90.0 second timeout
+2026-12-18 16:25:34,781 INFO    MainThread:68384 [wandb_run.py:_console_start():2531] atexit reg
+2026-12-18 16:25:34,782 INFO    MainThread:68384 [wandb_run.py:_redirect():2381] redirect: wrap_raw
+2026-12-18 16:25:34,782 INFO    MainThread:68384 [wandb_run.py:_redirect():2450] Wrapping output streams.
+2026-12-18 16:25:34,782 INFO    MainThread:68384 [wandb_run.py:_redirect():2473] Redirects installed.
+2026-12-18 16:25:34,784 INFO    MainThread:68384 [wandb_init.py:init():1011] run started, returning control to user process
+2026-12-18 16:25:35,033 INFO    MainThread:68384 [wandb_run.py:_finish():2303] finishing run cankeremakbulut-personal/nndl-unsw-final/2f41cqg8
+2026-12-18 16:25:35,033 INFO    MainThread:68384 [wandb_run.py:_atexit_cleanup():2498] got exitcode: 0
+2026-12-18 16:25:35,033 INFO    MainThread:68384 [wandb_run.py:_restore():2480] restore
+2026-12-18 16:25:35,033 INFO    MainThread:68384 [wandb_run.py:_restore():2486] restore done
+2026-12-18 16:25:36,458 INFO    MainThread:68384 [wandb_run.py:_footer_sync_info():3959] logging synced files

@@ -1,0 +1,1 @@
+{"_timestamp":1.797629021731564e+09,"_runtime":112.193,"_wandb":{"runtime":112.193},"_step":11,"best_validation_loss":0.12442458420991898,"checkpoint_path":"results/unsw_final/ft/htvz596r.pt","epoch":11,"validation_loss":0.12464698404073715}

@@ -1,0 +1,22 @@
+{
+  "model": "mlp",
+  "seed": 101,
+  "train_size": 153423,
+  "validation_size": 21918,
+  "device": "mps",
+  "epochs": 100,
+  "run_id": "jalj3kn2",
+  "params": {
+    "num_hidden_layers": 2,
+    "hidden_layer_size": 256,
+    "dropout": 0,
+    "learning_rate": 0.0005,
+    "weight_decay": 0,
+    "batch_size": 256
+  },
+  "smoke": false,
+  "checkpoint": "results/unsw_final/mlp/jalj3kn2.pt",
+  "sweep_id": "3c9b1904",
+  "scheduler": "local-bayes",
+  "best_validation_loss": 0.10829796642065048
+}

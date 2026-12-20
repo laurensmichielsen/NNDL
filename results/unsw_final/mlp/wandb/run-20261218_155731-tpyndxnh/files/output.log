@@ -1,0 +1,36 @@
+Training epoch 1
+Validation loss 0.1233251690864563
+Training epoch 2
+Validation loss 0.11618627607822418
+Training epoch 3
+Validation loss 0.11555557698011398
+Training epoch 4
+Validation loss 0.11465831845998764
+Training epoch 5
+Validation loss 0.11327290534973145
+Training epoch 6
+Validation loss 0.11106136441230774
+Training epoch 7
+Validation loss 0.11138346046209335
+Training epoch 8
+Validation loss 0.1140824630856514
+Training epoch 9
+Validation loss 0.11060965061187744
+Training epoch 10
+Validation loss 0.11075087636709213
+Training epoch 11
+Validation loss 0.10976938158273697
+Training epoch 12
+Validation loss 0.1081376001238823
+Training epoch 13
+Validation loss 0.11303098499774933
+Training epoch 14
+Validation loss 0.11006966978311539
+Training epoch 15
+Validation loss 0.1112746000289917
+Training epoch 16
+Validation loss 0.10857026278972626
+Training epoch 17
+Validation loss 0.10830725729465485
+Early stopping at epoch 17
+Best model weights saved to results/unsw_final/mlp/tpyndxnh.pt

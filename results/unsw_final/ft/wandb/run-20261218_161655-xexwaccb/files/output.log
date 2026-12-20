@@ -1,0 +1,24 @@
+Training epoch 1
+Validation loss 0.14845409989356995
+Training epoch 2
+Validation loss 0.13995510339736938
+Training epoch 3
+Validation loss 0.1319335550069809
+Training epoch 4
+Validation loss 0.12835167348384857
+Training epoch 5
+Validation loss 0.1291433870792389
+Training epoch 6
+Validation loss 0.12409669160842896
+Training epoch 7
+Validation loss 0.1242479458451271
+Training epoch 8
+Validation loss 0.1259312927722931
+Training epoch 9
+Validation loss 0.12422006577253342
+Training epoch 10
+Validation loss 0.12760725617408752
+Training epoch 11
+Validation loss 0.12608982622623444
+Early stopping at epoch 11
+Best model weights saved to results/unsw_final/ft/xexwaccb.pt

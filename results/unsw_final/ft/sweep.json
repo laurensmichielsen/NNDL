@@ -1,0 +1,67 @@
+{
+  "id": "b3275209",
+  "project": "nndl-unsw-final",
+  "sweep": {
+    "method": "bayes",
+    "metric": {
+      "name": "best_validation_loss",
+      "goal": "minimize"
+    },
+    "parameters": {
+      "token_dim": {
+        "values": [
+          16,
+          32,
+          64
+        ]
+      },
+      "num_heads": {
+        "values": [
+          2,
+          4
+        ]
+      },
+      "num_layers": {
+        "values": [
+          1,
+          2,
+          3
+        ]
+      },
+      "dropout": {
+        "values": [
+          0.0,
+          0.1,
+          0.2
+        ]
+      },
+      "learning_rate": {
+        "values": [
+          0.0001,
+          0.0003,
+          0.001
+        ]
+      },
+      "weight_decay": {
+        "values": [
+          0.0,
+          0.0001
+        ]
+      },
+      "batch_size": {
+        "values": [
+          64,
+          128
+        ]
+      }
+    }
+  },
+  "config": {
+    "model": "ft",
+    "seed": 101,
+    "train_size": 50000,
+    "validation_size": 10000,
+    "device": "mps",
+    "epochs": 30
+  }
+}

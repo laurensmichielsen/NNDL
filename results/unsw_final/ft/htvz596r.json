@@ -1,0 +1,23 @@
+{
+  "model": "ft",
+  "seed": 101,
+  "train_size": 50000,
+  "validation_size": 10000,
+  "device": "mps",
+  "epochs": 30,
+  "run_id": "htvz596r",
+  "params": {
+    "token_dim": 16,
+    "num_heads": 4,
+    "num_layers": 3,
+    "dropout": 0,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 128
+  },
+  "smoke": false,
+  "checkpoint": "results/unsw_final/ft/htvz596r.pt",
+  "sweep_id": "b3275209",
+  "scheduler": "local-bayes",
+  "best_validation_loss": 0.12442458420991898
+}

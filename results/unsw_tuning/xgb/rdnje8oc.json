@@ -1,0 +1,17 @@
+{
+  "seed": 101,
+  "train_size": 50000,
+  "validation_size": 10000,
+  "device": "cpu",
+  "model": "xgb",
+  "run_id": "rdnje8oc",
+  "params": {
+    "n_estimators": 100,
+    "max_depth": 4,
+    "learning_rate": 0.03
+  },
+  "smoke": false,
+  "checkpoint": "results/unsw_tuning/xgb/rdnje8oc.ubj",
+  "sweep_id": "ter1lfga",
+  "validation_loss": 0.14896811544895172
+}

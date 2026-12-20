@@ -1,0 +1,492 @@
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/Kerem2001/.netrc.
+Create sweep with ID: ter1lfga
+Sweep URL: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/sweeps/ter1lfga
+wandb: Agent Starting Run: 48gs35ou with config:
+wandb: 	learning_rate: 0.03
+wandb: 	max_depth: 6
+wandb: 	n_estimators: 600
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/Kerem2001/.netrc.
+wandb: Currently logged in as: cankeremakbulut (cankeremakbulut-personal) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: WARNING Ignoring project 'nndl-xgb-unsw' when running a sweep.
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_tuning/xgb/wandb/run-20261218_154443-48gs35ou
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run fancy-sweep-1
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: 🧹 View sweep at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/sweeps/ter1lfga
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/48gs35ou
+wandb: updating run metadata
+wandb: uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml; uploading wandb-metadata.json
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_tuning/...
+wandb: validation_loss 0.10497
+wandb: 
+wandb: 🚀 View run fancy-sweep-1 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/48gs35ou
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_tuning/xgb/wandb/run-20261218_154443-48gs35ou/logs
+xgb 48gs35ou validation_loss=0.104973
+wandb: Agent Starting Run: rdnje8oc with config:
+wandb: 	learning_rate: 0.03
+wandb: 	max_depth: 4
+wandb: 	n_estimators: 100
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/Kerem2001/.netrc.
+wandb: WARNING Ignoring project 'nndl-xgb-unsw' when running a sweep.
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_tuning/xgb/wandb/run-20261218_154448-rdnje8oc
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run jumping-sweep-1
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: 🧹 View sweep at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/sweeps/ter1lfga
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/rdnje8oc
+wandb: updating run metadata; uploading data
+wandb: uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml; uploading wandb-metadata.json
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_tuning/...
+wandb: validation_loss 0.14897
+wandb: 
+wandb: 🚀 View run jumping-sweep-1 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/rdnje8oc
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_tuning/xgb/wandb/run-20261218_154448-rdnje8oc/logs
+xgb rdnje8oc validation_loss=0.148968
+wandb: Agent Starting Run: e8ulsj3g with config:
+wandb: 	learning_rate: 0.03
+wandb: 	max_depth: 8
+wandb: 	n_estimators: 600
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/Kerem2001/.netrc.
+wandb: WARNING Ignoring project 'nndl-xgb-unsw' when running a sweep.
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_tuning/xgb/wandb/run-20261218_154454-e8ulsj3g
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run fragrant-sweep-2
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: 🧹 View sweep at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/sweeps/ter1lfga
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/e8ulsj3g
+wandb: updating run metadata
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_tuning/...
+wandb: validation_loss 0.1013
+wandb: 
+wandb: 🚀 View run fragrant-sweep-2 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/e8ulsj3g
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_tuning/xgb/wandb/run-20261218_154454-e8ulsj3g/logs
+xgb e8ulsj3g validation_loss=0.101299
+wandb: Agent Starting Run: 6vd6paom with config:
+wandb: 	learning_rate: 0.1
+wandb: 	max_depth: 8
+wandb: 	n_estimators: 600
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/Kerem2001/.netrc.
+wandb: WARNING Ignoring project 'nndl-xgb-unsw' when running a sweep.
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_tuning/xgb/wandb/run-20261218_154459-6vd6paom
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run fancy-sweep-3
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: 🧹 View sweep at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/sweeps/ter1lfga
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/6vd6paom
+wandb: updating run metadata
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_tuning/...
+wandb: validation_loss 0.11047
+wandb: 
+wandb: 🚀 View run fancy-sweep-3 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/6vd6paom
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_tuning/xgb/wandb/run-20261218_154459-6vd6paom/logs
+xgb 6vd6paom validation_loss=0.110467
+wandb: Sweep Agent: Waiting for job.
+wandb: Ctrl + C detected. Stopping sweep.
+Traceback (most recent call last):
+  File "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py", line 150, in <module>
+    main()
+  File "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py", line 144, in main
+    raise RuntimeError(f"Only {len(records)} trials finished. Check W&B and rerun to resume.")
+RuntimeError: Only 4 trials finished. Check W&B and rerun to resume.
+Traceback (most recent call last):
+  File "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py", line 150, in <module>
+    main()
+  File "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py", line 144, in main
+    raise RuntimeError(f"Only {len(records)} trials finished. Check W&B and rerun to resume.")
+RuntimeError: Only 4 trials finished. Check W&B and rerun to resume.
+Traceback (most recent call last):
+  File "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py", line 150, in <module>
+    main()
+  File "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py", line 144, in main
+    raise RuntimeError(f"Only {len(records)} trials finished. Check W&B and rerun to resume.")
+RuntimeError: Only 4 trials finished. Check W&B and rerun to resume.
+Traceback (most recent call last):
+  File "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py", line 150, in <module>
+    main()
+  File "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py", line 144, in main
+    raise RuntimeError(f"Only {len(records)} trials finished. Check W&B and rerun to resume.")
+RuntimeError: Only 4 trials finished. Check W&B and rerun to resume.
+Traceback (most recent call last):
+  File "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py", line 150, in <module>
+    main()
+  File "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py", line 144, in main
+    raise RuntimeError(f"Only {len(records)} trials finished. Check W&B and rerun to resume.")
+RuntimeError: Only 4 trials finished. Check W&B and rerun to resume.
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/Kerem2001/.netrc.
+wandb: Sweep Agent: Waiting for job.
+wandb: Ctrl + C detected. Stopping sweep.
+Traceback (most recent call last):
+  File "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py", line 150, in <module>
+    main()
+  File "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py", line 144, in main
+    raise RuntimeError(f"Only {len(records)} trials finished. Check W&B and rerun to resume.")
+RuntimeError: Only 4 trials finished. Check W&B and rerun to resume.
+/Users/Kerem2001/projects/NNDL/.venv/lib/python3.11/site-packages/pydantic/_internal/_config.py:408: UserWarning: Valid config keys have changed in V2:
+* 'allow_population_by_field_name' has been renamed to 'validate_by_name'
+  warnings.warn(message, UserWarning)
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/Kerem2001/.netrc.
+wandb: Currently logged in as: cankeremakbulut (cankeremakbulut-personal) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_tuning/xgb/wandb/run-20261218_155148-cvalt7l2
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run lively-cherry-6
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/cvalt7l2
+wandb: updating run metadata
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_tuning/...
+wandb: validation_loss 0.1013
+wandb: 
+wandb: 🚀 View run lively-cherry-6 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/cvalt7l2
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_tuning/xgb/wandb/run-20261218_155148-cvalt7l2/logs
+xgb cvalt7l2 validation_loss=0.101299
+/Users/Kerem2001/projects/NNDL/.venv/lib/python3.11/site-packages/pydantic/_internal/_config.py:408: UserWarning: Valid config keys have changed in V2:
+* 'allow_population_by_field_name' has been renamed to 'validate_by_name'
+  warnings.warn(message, UserWarning)
+wandb: setting up run f5xj3asv
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_tuning/xgb/wandb/run-20261218_155152-f5xj3asv
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run easy-firebrand-7
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/f5xj3asv
+wandb: updating run metadata
+wandb: uploading history steps 0-0, summary
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_tuning/...
+wandb: validation_loss 0.1013
+wandb: 
+wandb: 🚀 View run easy-firebrand-7 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/f5xj3asv
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_tuning/xgb/wandb/run-20261218_155152-f5xj3asv/logs
+xgb f5xj3asv validation_loss=0.101299
+/Users/Kerem2001/projects/NNDL/.venv/lib/python3.11/site-packages/pydantic/_internal/_config.py:408: UserWarning: Valid config keys have changed in V2:
+* 'allow_population_by_field_name' has been renamed to 'validate_by_name'
+  warnings.warn(message, UserWarning)
+wandb: setting up run eabzgf5r
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_tuning/xgb/wandb/run-20261218_155156-eabzgf5r
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run dark-monkey-8
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/eabzgf5r
+wandb: updating run metadata
+wandb: uploading history steps 0-0, summary
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_tuning/...
+wandb: validation_loss 0.1013
+wandb: 
+wandb: 🚀 View run dark-monkey-8 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/eabzgf5r
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_tuning/xgb/wandb/run-20261218_155156-eabzgf5r/logs
+xgb eabzgf5r validation_loss=0.101299
+/Users/Kerem2001/projects/NNDL/.venv/lib/python3.11/site-packages/pydantic/_internal/_config.py:408: UserWarning: Valid config keys have changed in V2:
+* 'allow_population_by_field_name' has been renamed to 'validate_by_name'
+  warnings.warn(message, UserWarning)
+wandb: setting up run wbrh8e01
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_tuning/xgb/wandb/run-20261218_155200-wbrh8e01
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run tough-durian-9
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/wbrh8e01
+wandb: updating run metadata
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_tuning/...
+wandb: validation_loss 0.1013
+wandb: 
+wandb: 🚀 View run tough-durian-9 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/wbrh8e01
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_tuning/xgb/wandb/run-20261218_155200-wbrh8e01/logs
+xgb wbrh8e01 validation_loss=0.101299
+/Users/Kerem2001/projects/NNDL/.venv/lib/python3.11/site-packages/pydantic/_internal/_config.py:408: UserWarning: Valid config keys have changed in V2:
+* 'allow_population_by_field_name' has been renamed to 'validate_by_name'
+  warnings.warn(message, UserWarning)
+wandb: setting up run laq0v0fy
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_tuning/xgb/wandb/run-20261218_155205-laq0v0fy
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run drawn-serenity-10
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/laq0v0fy
+wandb: updating run metadata
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_tuning/...
+wandb: validation_loss 0.1013
+wandb: 
+wandb: 🚀 View run drawn-serenity-10 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/laq0v0fy
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_tuning/xgb/wandb/run-20261218_155205-laq0v0fy/logs
+xgb laq0v0fy validation_loss=0.101299
+/Users/Kerem2001/projects/NNDL/.venv/lib/python3.11/site-packages/pydantic/_internal/_config.py:408: UserWarning: Valid config keys have changed in V2:
+* 'allow_population_by_field_name' has been renamed to 'validate_by_name'
+  warnings.warn(message, UserWarning)
+wandb: setting up run wy86kmsw
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_tuning/xgb/wandb/run-20261218_155210-wy86kmsw
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run woven-cosmos-11
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/wy86kmsw
+wandb: updating run metadata
+wandb: uploading history steps 0-0, summary
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_tuning/...
+wandb: validation_loss 0.1013
+wandb: 
+wandb: 🚀 View run woven-cosmos-11 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw/runs/wy86kmsw
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-xgb-unsw
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_tuning/xgb/wandb/run-20261218_155210-wy86kmsw/logs
+xgb wy86kmsw validation_loss=0.101299
+Selected results/unsw_tuning/xgb/best_config.json
+/Users/Kerem2001/projects/NNDL/.venv/lib/python3.11/site-packages/pydantic/_internal/_config.py:408: UserWarning: Valid config keys have changed in V2:
+* 'allow_population_by_field_name' has been renamed to 'validate_by_name'
+  warnings.warn(message, UserWarning)
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/Kerem2001/.netrc.
+wandb: Currently logged in as: cankeremakbulut (cankeremakbulut-personal) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_tuning/mlp/wandb/run-20261218_155217-tj5z1ikq
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run devoted-water-1
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-mlp-unsw
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-mlp-unsw/runs/tj5z1ikq
+Training epoch 1
+Validation loss 0.3035218119621277
+Training epoch 2
+Validation loss 0.195696160197258
+Training epoch 3
+Validation loss 0.15926741063594818
+Training epoch 4
+Validation loss 0.1451990008354187
+Training epoch 5
+Validation loss 0.1391182690858841
+Training epoch 6
+Validation loss 0.13462164998054504
+Training epoch 7
+Validation loss 0.1320231854915619
+Training epoch 8
+Validation loss 0.12990325689315796
+Training epoch 9
+Validation loss 0.12853683531284332
+Training epoch 10
+Validation loss 0.12722332775592804
+Training epoch 11
+Validation loss 0.1257832646369934
+Training epoch 12
+Validation loss 0.12518517673015594
+Training epoch 13
+Validation loss 0.12427116185426712
+Training epoch 14
+Validation loss 0.12355054914951324
+Training epoch 15
+Validation loss 0.12311606854200363
+Training epoch 16
+Validation loss 0.1227288618683815
+Training epoch 17
+Validation loss 0.1220528706908226
+Training epoch 18
+Validation loss 0.12150347977876663
+Training epoch 19
+Validation loss 0.1211111843585968
+Training epoch 20
+Validation loss 0.12100539356470108
+Training epoch 21
+Validation loss 0.12062007188796997
+Training epoch 22
+Validation loss 0.12036056816577911
+Training epoch 23
+Validation loss 0.12009336054325104
+Training epoch 24
+Validation loss 0.11943566799163818
+Training epoch 25
+Validation loss 0.11931794136762619
+Training epoch 26
+Validation loss 0.1190108209848404
+Training epoch 27
+Validation loss 0.11879262328147888
+Training epoch 28
+Validation loss 0.11838144809007645
+Training epoch 29
+Validation loss 0.11806885153055191
+Training epoch 30
+Validation loss 0.1180097684264183
+Training epoch 31
+Validation loss 0.11784233152866364
+Training epoch 32
+Validation loss 0.11757832020521164
+Training epoch 33
+Validation loss 0.11723101884126663
+Training epoch 34
+Validation loss 0.11705323308706284
+Training epoch 35
+Validation loss 0.11741076409816742
+Training epoch 36
+Validation loss 0.11690370738506317
+Training epoch 37
+Validation loss 0.11648774892091751
+Training epoch 38
+Validation loss 0.11662483215332031
+Early stopping at epoch 38
+Best model weights saved to results/unsw_tuning/mlp/tj5z1ikq.pt
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇███
+wandb:      validation_loss █▄▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.11723
+wandb:      checkpoint_path results/unsw_tuning/...
+wandb:                epoch 38
+wandb:      validation_loss 0.11662
+wandb: 
+wandb: 🚀 View run devoted-water-1 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-mlp-unsw/runs/tj5z1ikq
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-mlp-unsw
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_tuning/mlp/wandb/run-20261218_155217-tj5z1ikq/logs
+mlp tj5z1ikq best_validation_loss=0.117231
+/Users/Kerem2001/projects/NNDL/.venv/lib/python3.11/site-packages/pydantic/_internal/_config.py:408: UserWarning: Valid config keys have changed in V2:
+* 'allow_population_by_field_name' has been renamed to 'validate_by_name'
+  warnings.warn(message, UserWarning)
+wandb: setting up run l3tlono8
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_tuning/mlp/wandb/run-20261218_155244-l3tlono8
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run dauntless-terrain-2
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-mlp-unsw
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-mlp-unsw/runs/l3tlono8
+Training epoch 1
+Validation loss 0.12492761760950089
+Training epoch 2
+Validation loss 0.12041152268648148
+Training epoch 3
+Validation loss 0.11840498447418213
+Training epoch 4
+Validation loss 0.11713279783725739
+Training epoch 5
+Validation loss 0.11616161465644836
+Training epoch 6
+Validation loss 0.11693373322486877
+Training epoch 7
+Validation loss 0.11387740075588226
+Training epoch 8
+Validation loss 0.11334528774023056
+Training epoch 9
+Validation loss 0.11360732465982437
+Training epoch 10
+Validation loss 0.11360695213079453
+Training epoch 11
+Validation loss 0.11070243269205093
+Traceback (most recent call last):
+  File "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py", line 109, in trial
+    value = fit(name, SEED, x, y, args.device, path, args.smoke, params,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Kerem2001/projects/NNDL/scripts/unsw_sweep.py", line 129, in fit
+    train_model(model, *loaders, 1 if smoke else epochs, optimizer, loss, device,
+  File "/Users/Kerem2001/projects/NNDL/scripts/train.py", line 24, in train_model
+    train_one_epoch(model, train_dataloader, optimizer, loss_function, device)
+  File "/Users/Kerem2001/projects/NNDL/scripts/train.py", line 51, in train_one_epoch
+    data = data.to(device, dtype=torch.float32)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+wandb: updating run metadata
+wandb: uploading history steps 9-10, summary, console lines 18-33
+wandb: 
+wandb: Run history:
+wandb:           epoch ▁▂▂▃▄▅▅▆▇▇█
+wandb: validation_loss █▆▅▄▄▄▃▂▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:           epoch 11
+wandb: validation_loss 0.1107
+wandb: 
+wandb: 🚀 View run dauntless-terrain-2 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-mlp-unsw/runs/l3tlono8
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-mlp-unsw
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_tuning/mlp/wandb/run-20261218_155244-l3tlono8/logs
+Traceback (most recent call last):
+  File "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py", line 165, in <module>
+    main()
+  File "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py", line 154, in main
+    trial(json.loads(proposal))
+  File "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py", line 109, in trial
+    value = fit(name, SEED, x, y, args.device, path, args.smoke, params,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/Kerem2001/projects/NNDL/scripts/unsw_sweep.py", line 129, in fit
+    train_model(model, *loaders, 1 if smoke else epochs, optimizer, loss, device,
+  File "/Users/Kerem2001/projects/NNDL/scripts/train.py", line 24, in train_model
+    train_one_epoch(model, train_dataloader, optimizer, loss_function, device)
+  File "/Users/Kerem2001/projects/NNDL/scripts/train.py", line 51, in train_one_epoch
+    data = data.to(device, dtype=torch.float32)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

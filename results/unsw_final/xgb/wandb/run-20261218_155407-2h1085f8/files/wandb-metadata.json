@@ -1,0 +1,23 @@
+{
+  "os":  "macOS-15.6.1-arm64-arm-64bit",
+  "python":  "CPython 3.11.15",
+  "startedAt":  "2026-12-18T20:54:07.094976Z",
+  "args":  [
+    "--model",
+    "xgb",
+    "--out",
+    "results/unsw_final"
+  ],
+  "program":  "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py",
+  "codePath":  "scripts/tune_unsw.py",
+  "codePathLocal":  "scripts/tune_unsw.py",
+  "git":  {
+    "remote":  "https://github.com/laurensmichielsen/NNDL.git",
+    "commit":  "f076d0827923a5df8abb29db34cbfe77c85c1126075b090467a13700f3da6c59"
+  },
+  "email":  "cankeremakbulut@gmail.com",
+  "root":  "/Users/Kerem2001/projects/NNDL/results/unsw_final/xgb",
+  "host":  "Mac-522.lan",
+  "executable":  "/Users/Kerem2001/projects/NNDL/.venv/bin/python",
+  "writerId":  "01a28aee-f9fe-7897-93f6-f56f84549343"
+}

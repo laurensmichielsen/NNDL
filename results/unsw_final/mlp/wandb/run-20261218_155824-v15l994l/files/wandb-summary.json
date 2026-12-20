@@ -1,0 +1,1 @@
+{"_wandb":{"runtime":27.519},"best_validation_loss":0.11450961977243423,"checkpoint_path":"results/unsw_final/mlp/v15l994l.pt","epoch":17,"validation_loss":0.11443175375461578,"_timestamp":1.797627532388204e+09,"_step":17,"_runtime":27.519}

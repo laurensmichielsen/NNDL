@@ -1,0 +1,1 @@
+{"best_validation_loss":0.12758348882198334,"checkpoint_path":"results/unsw_final/ft/2p7voeib.pt","validation_loss":0.13857144117355347,"_timestamp":1.7976278743221052e+09,"epoch":19,"_step":19,"_runtime":125.622,"_wandb":{"runtime":125.622}}

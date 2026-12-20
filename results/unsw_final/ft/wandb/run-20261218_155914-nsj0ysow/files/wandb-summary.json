@@ -1,0 +1,1 @@
+{"_timestamp":1.797627747485131e+09,"_runtime":192.97,"_wandb":{"runtime":192.97},"_step":16,"best_validation_loss":0.12300556898117065,"checkpoint_path":"results/unsw_final/ft/nsj0ysow.pt","epoch":16,"validation_loss":0.12409023195505142}

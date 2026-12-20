@@ -1,0 +1,1 @@
+{"best_validation_loss":0.11723101884126663,"checkpoint_path":"results/unsw_tuning/mlp/tj5z1ikq.pt","epoch":38,"validation_loss":0.11662483215332031,"_timestamp":1.7976271627062552e+09,"_wandb":{"runtime":25.489},"_step":38,"_runtime":25.489}

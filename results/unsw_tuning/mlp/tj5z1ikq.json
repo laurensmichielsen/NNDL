@@ -1,0 +1,22 @@
+{
+  "seed": 101,
+  "train_size": 153423,
+  "validation_size": 21918,
+  "device": "mps",
+  "epochs": 100,
+  "model": "mlp",
+  "run_id": "tj5z1ikq",
+  "params": {
+    "num_hidden_layers": 2,
+    "hidden_layer_size": 64,
+    "dropout": 0.2,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "batch_size": 512
+  },
+  "smoke": false,
+  "checkpoint": "results/unsw_tuning/mlp/tj5z1ikq.pt",
+  "sweep_id": "80f0d2ed",
+  "scheduler": "local",
+  "best_validation_loss": 0.11723101884126663
+}

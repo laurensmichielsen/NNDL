@@ -1,0 +1,59 @@
+_wandb:
+    value:
+        cli_version: 0.31.3
+        e:
+            01a28b0a-ef28-7ba4-92af-f53ac79adb4c:
+                args:
+                    - --model
+                    - xgb
+                    - --device
+                    - mps
+                    - --tuning
+                    - results/unsw_final
+                    - --wandb
+                codePath: scripts/unsw_sweep.py
+                codePathLocal: scripts/unsw_sweep.py
+                email: cankeremakbulut@gmail.com
+                executable: /Users/Kerem2001/projects/NNDL/.venv/bin/python
+                git:
+                    commit: f076d0827923a5df8abb29db34cbfe77c85c1126075b090467a13700f3da6c59
+                    remote: https://github.com/laurensmichielsen/NNDL.git
+                host: Mac-522.lan
+                os: macOS-15.6.1-arm64-arm-64bit
+                program: /Users/Kerem2001/projects/NNDL/scripts/unsw_sweep.py
+                python: CPython 3.11.15
+                root: /Users/Kerem2001/projects/NNDL/results/unsw_final/experiments/xgb_103
+                startedAt: "2026-12-18T21:24:39.333351Z"
+                writerId: 01a28b0a-ef28-7ba4-92af-f53ac79adb4c
+        m: []
+        python_version: 3.11.15
+        t:
+            "1":
+                - 5
+                - 6
+                - 53
+            "2":
+                - 5
+                - 6
+                - 53
+            "3":
+                - 2
+                - 13
+                - 16
+                - 41
+                - 62
+                - 78
+            "4": 3.11.15
+            "5": 0.31.3
+            "12": 0.31.3
+            "13": darwin-arm64
+learning_rate:
+    value: 0.03
+max_depth:
+    value: 8
+model:
+    value: xgb
+n_estimators:
+    value: 600
+seed:
+    value: 103

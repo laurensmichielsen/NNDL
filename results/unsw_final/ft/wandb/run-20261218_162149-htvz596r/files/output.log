@@ -1,0 +1,24 @@
+Training epoch 1
+Validation loss 0.15845201909542084
+Training epoch 2
+Validation loss 0.14547909796237946
+Training epoch 3
+Validation loss 0.13020668923854828
+Training epoch 4
+Validation loss 0.13207441568374634
+Training epoch 5
+Validation loss 0.12564212083816528
+Training epoch 6
+Validation loss 0.12442458420991898
+Training epoch 7
+Validation loss 0.12389421463012695
+Training epoch 8
+Validation loss 0.12501387298107147
+Training epoch 9
+Validation loss 0.13732779026031494
+Training epoch 10
+Validation loss 0.12553122639656067
+Training epoch 11
+Validation loss 0.12464698404073715
+Early stopping at epoch 11
+Best model weights saved to results/unsw_final/ft/htvz596r.pt

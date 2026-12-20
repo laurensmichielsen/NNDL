@@ -1,0 +1,91 @@
+_wandb:
+    value:
+        cli_version: 0.31.3
+        e:
+            01a28af3-aa99-7a6b-a504-72ca7ca6b422:
+                apple:
+                    ecpuCores: 4
+                    gpuCores: 16
+                    macModel: Mac16,8
+                    memoryGb: 24
+                    name: Apple M4 Pro
+                    pcpuCores: 8
+                    ramTotalBytes: "25769803776"
+                    swapTotalBytes: "2147483648"
+                args:
+                    - --model
+                    - ft
+                    - --out
+                    - results/unsw_final
+                codePath: scripts/tune_unsw.py
+                codePathLocal: scripts/tune_unsw.py
+                cpu:
+                    model: Apple M4 Pro
+                cpu_count: 12
+                cpu_count_logical: 12
+                disk:
+                    /:
+                        total: "494384795648"
+                        used: "416763576320"
+                email: cankeremakbulut@gmail.com
+                executable: /Users/Kerem2001/projects/NNDL/.venv/bin/python
+                git:
+                    commit: f076d0827923a5df8abb29db34cbfe77c85c1126075b090467a13700f3da6c59
+                    remote: https://github.com/laurensmichielsen/NNDL.git
+                host: Mac-522.lan
+                memory:
+                    total: "25769803776"
+                os: macOS-15.6.1-arm64-arm-64bit
+                program: /Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py
+                python: CPython 3.11.15
+                root: /Users/Kerem2001/projects/NNDL/results/unsw_final/ft
+                startedAt: "2026-12-18T20:59:14.451668Z"
+                writerId: 01a28af3-aa99-7a6b-a504-72ca7ca6b422
+        m: []
+        python_version: 3.11.15
+        t:
+            "1":
+                - 1
+                - 5
+                - 53
+            "2":
+                - 1
+                - 5
+                - 53
+            "3":
+                - 2
+                - 13
+                - 16
+                - 62
+            "4": 3.11.15
+            "5": 0.31.3
+            "8":
+                - 16
+            "12": 0.31.3
+            "13": darwin-arm64
+batch_size:
+    value: 128
+device:
+    value: mps
+dropout:
+    value: 0.1
+epochs:
+    value: 30
+learning_rate:
+    value: 0.001
+model:
+    value: ft
+num_heads:
+    value: 4
+num_layers:
+    value: 3
+seed:
+    value: 101
+token_dim:
+    value: 16
+train_size:
+    value: 50000
+validation_size:
+    value: 10000
+weight_decay:
+    value: 0

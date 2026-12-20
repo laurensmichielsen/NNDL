@@ -1,0 +1,17 @@
+{
+  "seed": 101,
+  "train_size": 50000,
+  "validation_size": 10000,
+  "device": "cpu",
+  "model": "xgb",
+  "run_id": "6vd6paom",
+  "params": {
+    "n_estimators": 600,
+    "max_depth": 8,
+    "learning_rate": 0.1
+  },
+  "smoke": false,
+  "checkpoint": "results/unsw_tuning/xgb/6vd6paom.ubj",
+  "sweep_id": "ter1lfga",
+  "validation_loss": 0.11046655476093292
+}
