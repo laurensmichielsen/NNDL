@@ -26,15 +26,15 @@ NORMALIZE_COLUMNS = [
 ]
 
 SWEEP_CONFIG = {
-    "method": "random",
+    "method": "bayes",
     "metric": {"name": "best_validation_loss", "goal": "minimize"},
     "parameters": {
-        "num_hidden_layers": {"values": [1, 2, 4]},
+        "num_hidden_layers": {"values": [2, 4, 6]},
         "hidden_layer_size": {"values": [64, 128, 256]},
         "dropout": {"values": [0.0, 0.1, 0.2]},
         "learning_rate": {"values": [0.0001, 0.0005, 0.001]},
         "weight_decay": {"values": [0.0, 0.0001]},
-        "batch_size": {"values": [32, 64, 128]},
+        "batch_size": {"values": [128, 256, 512]},
     },
 }
 
@@ -92,7 +92,7 @@ def main():
             run.summary["checkpoint_path"] = str(checkpoint)
 
     sweep_id = wandb.sweep(SWEEP_CONFIG, project=PROJECT)
-    wandb.agent(sweep_id, function=sweep_run, count=20)
+    wandb.agent(sweep_id, function=sweep_run, count=10)
 
 
 if __name__ == "__main__":
