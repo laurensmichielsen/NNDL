@@ -1,0 +1,36 @@
+Training epoch 1
+Validation loss 0.16808626055717468
+Training epoch 2
+Validation loss 0.15051813423633575
+Training epoch 3
+Validation loss 0.15221013128757477
+Training epoch 4
+Validation loss 0.13143129646778107
+Training epoch 5
+Validation loss 0.16867688298225403
+Training epoch 6
+Validation loss 0.14243826270103455
+Training epoch 7
+Validation loss 0.14689306914806366
+Training epoch 8
+Validation loss 0.12969277799129486
+Training epoch 9
+Validation loss 0.1299458146095276
+Training epoch 10
+Validation loss 0.12660256028175354
+Training epoch 11
+Validation loss 0.12637017667293549
+Training epoch 12
+Validation loss 0.12308283895254135
+Training epoch 13
+Validation loss 0.12237898260354996
+Training epoch 14
+Validation loss 0.12290483713150024
+Training epoch 15
+Validation loss 0.12402690201997757
+Training epoch 16
+Validation loss 0.12923091650009155
+Training epoch 17
+Validation loss 0.1237047091126442
+Early stopping at epoch 17
+Best model weights saved to results/unsw_final/ft/35avarmh.pt

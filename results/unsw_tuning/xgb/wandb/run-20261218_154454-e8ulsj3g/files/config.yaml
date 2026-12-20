@@ -1,0 +1,79 @@
+_wandb:
+    value:
+        cli_version: 0.31.3
+        e:
+            01a28ae6-8a06-7436-ab30-5c0222ce82f2:
+                apple:
+                    ecpuCores: 4
+                    gpuCores: 16
+                    macModel: Mac16,8
+                    memoryGb: 24
+                    name: Apple M4 Pro
+                    pcpuCores: 8
+                    ramTotalBytes: "25769803776"
+                    swapTotalBytes: "2147483648"
+                args:
+                    - --model
+                    - xgb
+                    - --out
+                    - results/unsw_tuning
+                codePath: scripts/tune_unsw.py
+                codePathLocal: scripts/tune_unsw.py
+                cpu:
+                    model: Apple M4 Pro
+                cpu_count: 12
+                cpu_count_logical: 12
+                disk:
+                    /:
+                        total: "494384795648"
+                        used: "416588505088"
+                email: cankeremakbulut@gmail.com
+                executable: /Users/Kerem2001/projects/NNDL/.venv/bin/python
+                git:
+                    commit: f076d0827923a5df8abb29db34cbfe77c85c1126075b090467a13700f3da6c59
+                    remote: https://github.com/laurensmichielsen/NNDL.git
+                host: Mac-522.lan
+                memory:
+                    total: "25769803776"
+                os: macOS-15.6.1-arm64-arm-64bit
+                program: /Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py
+                python: CPython 3.11.15
+                root: /Users/Kerem2001/projects/NNDL/results/unsw_tuning/xgb
+                startedAt: "2026-12-18T20:44:54.144173Z"
+                writerId: 01a28ae6-8a06-7436-ab30-5c0222ce82f2
+        m: []
+        python_version: 3.11.15
+        t:
+            "1":
+                - 5
+                - 6
+                - 53
+            "2":
+                - 5
+                - 6
+                - 53
+            "3":
+                - 2
+                - 14
+                - 16
+                - 62
+            "4": 3.11.15
+            "5": 0.31.3
+            "8":
+                - 16
+            "12": 0.31.3
+            "13": darwin-arm64
+device:
+    value: cpu
+learning_rate:
+    value: 0.03
+max_depth:
+    value: 8
+n_estimators:
+    value: 600
+seed:
+    value: 101
+train_size:
+    value: 50000
+validation_size:
+    value: 10000

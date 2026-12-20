@@ -1,0 +1,3404 @@
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/Kerem2001/.netrc.
+wandb: Currently logged in as: cankeremakbulut (cankeremakbulut-personal) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/xgb/wandb/run-20261218_155351-mmhbnzyw
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run xgb-tune-01
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/mmhbnzyw
+wandb: updating run metadata; uploading data
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_final/x...
+wandb: validation_loss 0.1037
+wandb: 
+wandb: 🚀 View run xgb-tune-01 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/mmhbnzyw
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/xgb/wandb/run-20261218_155351-mmhbnzyw/logs
+xgb mmhbnzyw validation_loss=0.103704
+wandb: setting up run x84o6q4p
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/xgb/wandb/run-20261218_155354-x84o6q4p
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run xgb-tune-02
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/x84o6q4p
+wandb: updating run metadata
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_final/x...
+wandb: validation_loss 0.11046
+wandb: 
+wandb: 🚀 View run xgb-tune-02 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/x84o6q4p
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/xgb/wandb/run-20261218_155354-x84o6q4p/logs
+xgb x84o6q4p validation_loss=0.110457
+wandb: setting up run dx9y3wm8
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/xgb/wandb/run-20261218_155356-dx9y3wm8
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run xgb-tune-03
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/dx9y3wm8
+wandb: updating run metadata
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_final/x...
+wandb: validation_loss 0.10584
+wandb: 
+wandb: 🚀 View run xgb-tune-03 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/dx9y3wm8
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/xgb/wandb/run-20261218_155356-dx9y3wm8/logs
+xgb dx9y3wm8 validation_loss=0.105837
+wandb: setting up run vap490b0
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/xgb/wandb/run-20261218_155359-vap490b0
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run xgb-tune-04
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/vap490b0
+wandb: updating run metadata
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_final/x...
+wandb: validation_loss 0.11293
+wandb: 
+wandb: 🚀 View run xgb-tune-04 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/vap490b0
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/xgb/wandb/run-20261218_155359-vap490b0/logs
+xgb vap490b0 validation_loss=0.112932
+wandb: setting up run maf06b9v
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/xgb/wandb/run-20261218_155401-maf06b9v
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run xgb-tune-05
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/maf06b9v
+wandb: updating run metadata; uploading data
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_final/x...
+wandb: validation_loss 0.13079
+wandb: 
+wandb: 🚀 View run xgb-tune-05 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/maf06b9v
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/xgb/wandb/run-20261218_155401-maf06b9v/logs
+xgb maf06b9v validation_loss=0.130788
+wandb: setting up run 04wno7lp
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/xgb/wandb/run-20261218_155403-04wno7lp
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run xgb-tune-06
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/04wno7lp
+wandb: updating run metadata
+wandb: uploading history steps 0-0, summary
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_final/x...
+wandb: validation_loss 0.1013
+wandb: 
+wandb: 🚀 View run xgb-tune-06 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/04wno7lp
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/xgb/wandb/run-20261218_155403-04wno7lp/logs
+xgb 04wno7lp validation_loss=0.101299
+wandb: setting up run 2h1085f8
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/xgb/wandb/run-20261218_155407-2h1085f8
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run xgb-tune-07
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/2h1085f8
+wandb: updating run metadata; uploading data
+wandb: uploading wandb-metadata.json; uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_final/x...
+wandb: validation_loss 0.11022
+wandb: 
+wandb: 🚀 View run xgb-tune-07 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/2h1085f8
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/xgb/wandb/run-20261218_155407-2h1085f8/logs
+xgb 2h1085f8 validation_loss=0.110221
+wandb: setting up run ogd9f0es
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/xgb/wandb/run-20261218_155409-ogd9f0es
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run xgb-tune-08
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/ogd9f0es
+wandb: updating run metadata
+wandb: uploading requirements.txt; uploading wandb-summary.json; uploading config.yaml; uploading wandb-metadata.json
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_final/x...
+wandb: validation_loss 0.10497
+wandb: 
+wandb: 🚀 View run xgb-tune-08 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/ogd9f0es
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/xgb/wandb/run-20261218_155409-ogd9f0es/logs
+xgb ogd9f0es validation_loss=0.104973
+wandb: setting up run ezgcfwix
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/xgb/wandb/run-20261218_155412-ezgcfwix
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run xgb-tune-09
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/ezgcfwix
+wandb: updating run metadata
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_final/x...
+wandb: validation_loss 0.1067
+wandb: 
+wandb: 🚀 View run xgb-tune-09 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/ezgcfwix
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/xgb/wandb/run-20261218_155412-ezgcfwix/logs
+xgb ezgcfwix validation_loss=0.106703
+wandb: setting up run ykke3zs4
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/xgb/wandb/run-20261218_155415-ykke3zs4
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run xgb-tune-10
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/ykke3zs4
+wandb: updating run metadata
+wandb: uploading history steps 0-0, summary
+wandb: 
+wandb: Run history:
+wandb: validation_loss ▁
+wandb: 
+wandb: Run summary:
+wandb: checkpoint_path results/unsw_final/x...
+wandb: validation_loss 0.11111
+wandb: 
+wandb: 🚀 View run xgb-tune-10 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/ykke3zs4
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/xgb/wandb/run-20261218_155415-ykke3zs4/logs
+xgb ykke3zs4 validation_loss=0.111114
+Selected results/unsw_final/xgb/best_config.json
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/Kerem2001/.netrc.
+wandb: Currently logged in as: cankeremakbulut (cankeremakbulut-personal) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/mlp/wandb/run-20261218_155420-74kos8p3
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run mlp-tune-01
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/74kos8p3
+Training epoch 1
+Validation loss 0.12358362972736359
+Training epoch 2
+Validation loss 0.11995028704404831
+Training epoch 3
+Validation loss 0.11896941810846329
+Training epoch 4
+Validation loss 0.11801482737064362
+Training epoch 5
+Validation loss 0.11576419323682785
+Training epoch 6
+Validation loss 0.11416617035865784
+Training epoch 7
+Validation loss 0.11277058720588684
+Training epoch 8
+Validation loss 0.11279882490634918
+Training epoch 9
+Validation loss 0.11310466378927231
+Training epoch 10
+Validation loss 0.1125648096203804
+Training epoch 11
+Validation loss 0.11285407841205597
+Training epoch 12
+Validation loss 0.11085741966962814
+Training epoch 13
+Validation loss 0.1096624806523323
+Training epoch 14
+Validation loss 0.10836634784936905
+Training epoch 15
+Validation loss 0.11067213863134384
+Training epoch 16
+Validation loss 0.10897870361804962
+Training epoch 17
+Validation loss 0.1094312071800232
+Training epoch 18
+Validation loss 0.10945524275302887
+Training epoch 19
+Validation loss 0.10932102054357529
+Early stopping at epoch 19
+Best model weights saved to results/unsw_final/mlp/74kos8p3.pt
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▁▂▂▃▃▃▄▄▅▅▅▆▆▆▇▇██
+wandb:      validation_loss █▆▆▅▄▄▃▃▃▃▃▂▂▁▂▁▁▂▁
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.10837
+wandb:      checkpoint_path results/unsw_final/m...
+wandb:                epoch 19
+wandb:      validation_loss 0.10932
+wandb: 
+wandb: 🚀 View run mlp-tune-01 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/74kos8p3
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/mlp/wandb/run-20261218_155420-74kos8p3/logs
+mlp 74kos8p3 best_validation_loss=0.108366
+wandb: setting up run 0ga6qm3x
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/mlp/wandb/run-20261218_155455-0ga6qm3x
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run mlp-tune-02
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/0ga6qm3x
+Training epoch 1
+Validation loss 0.12670966982841492
+Training epoch 2
+Validation loss 0.12119777500629425
+Training epoch 3
+Validation loss 0.12023705244064331
+Training epoch 4
+Validation loss 0.1182609274983406
+Training epoch 5
+Validation loss 0.11759360134601593
+Training epoch 6
+Validation loss 0.1212238073348999
+Training epoch 7
+Validation loss 0.11678429692983627
+Training epoch 8
+Validation loss 0.11829706281423569
+Training epoch 9
+Validation loss 0.1135237067937851
+Training epoch 10
+Validation loss 0.1129722148180008
+Training epoch 11
+Validation loss 0.11175122112035751
+Training epoch 12
+Validation loss 0.1122807189822197
+Training epoch 13
+Validation loss 0.11132180690765381
+Training epoch 14
+Validation loss 0.11091481894254684
+Training epoch 15
+Validation loss 0.11247982084751129
+Training epoch 16
+Validation loss 0.11132727563381195
+Early stopping at epoch 16
+Best model weights saved to results/unsw_final/mlp/0ga6qm3x.pt
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▁▂▂▃▃▄▄▅▅▆▆▇▇██
+wandb:      validation_loss █▆▅▄▄▆▄▄▂▂▁▂▁▁▂▁
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.11175
+wandb:      checkpoint_path results/unsw_final/m...
+wandb:                epoch 16
+wandb:      validation_loss 0.11133
+wandb: 
+wandb: 🚀 View run mlp-tune-02 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/0ga6qm3x
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/mlp/wandb/run-20261218_155455-0ga6qm3x/logs
+mlp 0ga6qm3x best_validation_loss=0.111751
+wandb: setting up run t74p6ax5
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/mlp/wandb/run-20261218_155508-t74p6ax5
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run mlp-tune-03
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/t74p6ax5
+Training epoch 1
+Validation loss 0.12672211229801178
+Training epoch 2
+Validation loss 0.12142074108123779
+Training epoch 3
+Validation loss 0.12001985311508179
+Training epoch 4
+Validation loss 0.11967523396015167
+Training epoch 5
+Validation loss 0.11560474336147308
+Training epoch 6
+Validation loss 0.1158500611782074
+Training epoch 7
+Validation loss 0.11552164703607559
+Training epoch 8
+Validation loss 0.11453177034854889
+Training epoch 9
+Validation loss 0.11633244156837463
+Training epoch 10
+Validation loss 0.11376282572746277
+Training epoch 11
+Validation loss 0.11304185539484024
+Training epoch 12
+Validation loss 0.11180321872234344
+Training epoch 13
+Validation loss 0.11061519384384155
+Training epoch 14
+Validation loss 0.11055276542901993
+Training epoch 15
+Validation loss 0.11285712569952011
+Training epoch 16
+Validation loss 0.11042579263448715
+Training epoch 17
+Validation loss 0.1132132038474083
+Training epoch 18
+Validation loss 0.11104626953601837
+Early stopping at epoch 18
+Best model weights saved to results/unsw_final/mlp/t74p6ax5.pt
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▁▂▂▃▃▃▄▄▅▅▆▆▆▇▇██
+wandb:      validation_loss █▆▅▅▃▃▃▃▄▂▂▂▁▁▂▁▂▁
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.11062
+wandb:      checkpoint_path results/unsw_final/m...
+wandb:                epoch 18
+wandb:      validation_loss 0.11105
+wandb: 
+wandb: 🚀 View run mlp-tune-03 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/t74p6ax5
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/mlp/wandb/run-20261218_155508-t74p6ax5/logs
+mlp t74p6ax5 best_validation_loss=0.110615
+wandb: setting up run 9un3kkrc
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/mlp/wandb/run-20261218_155527-9un3kkrc
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run mlp-tune-04
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/9un3kkrc
+Training epoch 1
+Validation loss 0.1346263587474823
+Training epoch 2
+Validation loss 0.127243772149086
+Training epoch 3
+Validation loss 0.12368704378604889
+Training epoch 4
+Validation loss 0.12287437170743942
+Training epoch 5
+Validation loss 0.12073824554681778
+Training epoch 6
+Validation loss 0.12010136991739273
+Training epoch 7
+Validation loss 0.11880484223365784
+Training epoch 8
+Validation loss 0.11808604747056961
+Training epoch 9
+Validation loss 0.11747187376022339
+Training epoch 10
+Validation loss 0.1166955903172493
+Training epoch 11
+Validation loss 0.11589998751878738
+Training epoch 12
+Validation loss 0.11539477109909058
+Training epoch 13
+Validation loss 0.11519527435302734
+Training epoch 14
+Validation loss 0.11435333639383316
+Training epoch 15
+Validation loss 0.11441833525896072
+Training epoch 16
+Validation loss 0.11380264908075333
+Training epoch 17
+Validation loss 0.11339574307203293
+Training epoch 18
+Validation loss 0.11289206892251968
+Training epoch 19
+Validation loss 0.11265689879655838
+Training epoch 20
+Validation loss 0.11240193992853165
+Training epoch 21
+Validation loss 0.11242847144603729
+Training epoch 22
+Validation loss 0.11139954626560211
+Training epoch 23
+Validation loss 0.11086635291576385
+Training epoch 24
+Validation loss 0.11103813350200653
+Training epoch 25
+Validation loss 0.11270489543676376
+Training epoch 26
+Validation loss 0.11106161773204803
+Training epoch 27
+Validation loss 0.10996723920106888
+Training epoch 28
+Validation loss 0.10998663306236267
+Training epoch 29
+Validation loss 0.10878609865903854
+Training epoch 30
+Validation loss 0.10929770022630692
+Training epoch 31
+Validation loss 0.10953644663095474
+Training epoch 32
+Validation loss 0.11082413792610168
+Training epoch 33
+Validation loss 0.10945691168308258
+Training epoch 34
+Validation loss 0.10816697031259537
+Early stopping at epoch 34
+Best model weights saved to results/unsw_final/mlp/9un3kkrc.pt
+wandb: updating run metadata
+wandb: uploading history steps 27-34, summary, console lines 54-69
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▁▁▂▂▂▂▂▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▇▇▇▇▇███
+wandb:      validation_loss █▆▅▅▄▄▄▄▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▂▂▁▁▁▁▁▂▁▁
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.10879
+wandb:      checkpoint_path results/unsw_final/m...
+wandb:                epoch 34
+wandb:      validation_loss 0.10817
+wandb: 
+wandb: 🚀 View run mlp-tune-04 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/9un3kkrc
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/mlp/wandb/run-20261218_155527-9un3kkrc/logs
+mlp 9un3kkrc best_validation_loss=0.108786
+wandb: setting up run c79dgszt
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/mlp/wandb/run-20261218_155625-c79dgszt
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run mlp-tune-05
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/c79dgszt
+Training epoch 1
+Validation loss 0.12273124605417252
+Training epoch 2
+Validation loss 0.11974305659532547
+Training epoch 3
+Validation loss 0.11904536932706833
+Training epoch 4
+Validation loss 0.11624818295240402
+Training epoch 5
+Validation loss 0.1134537011384964
+Training epoch 6
+Validation loss 0.11285342276096344
+Training epoch 7
+Validation loss 0.11778990924358368
+Training epoch 8
+Validation loss 0.11176703125238419
+Training epoch 9
+Validation loss 0.11115607619285583
+Training epoch 10
+Validation loss 0.10979143530130386
+Training epoch 11
+Validation loss 0.11305061727762222
+Training epoch 12
+Validation loss 0.10977812856435776
+Training epoch 13
+Validation loss 0.10883507877588272
+Training epoch 14
+Validation loss 0.10800932347774506
+Training epoch 15
+Validation loss 0.10975675284862518
+Training epoch 16
+Validation loss 0.1102987751364708
+Training epoch 17
+Validation loss 0.11060749739408493
+Training epoch 18
+Validation loss 0.10819308459758759
+Training epoch 19
+Validation loss 0.10865018516778946
+Early stopping at epoch 19
+Best model weights saved to results/unsw_final/mlp/c79dgszt.pt
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▁▂▂▃▃▃▄▄▅▅▅▆▆▆▇▇██
+wandb:      validation_loss █▇▆▅▄▃▆▃▂▂▃▂▁▁▂▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.10801
+wandb:      checkpoint_path results/unsw_final/m...
+wandb:                epoch 19
+wandb:      validation_loss 0.10865
+wandb: 
+wandb: 🚀 View run mlp-tune-05 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/c79dgszt
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/mlp/wandb/run-20261218_155625-c79dgszt/logs
+mlp c79dgszt best_validation_loss=0.108009
+wandb: setting up run p97f7d8w
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/mlp/wandb/run-20261218_155658-p97f7d8w
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run mlp-tune-06
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/p97f7d8w
+Training epoch 1
+Validation loss 0.12247674912214279
+Training epoch 2
+Validation loss 0.11956159770488739
+Training epoch 3
+Validation loss 0.11808036267757416
+Training epoch 4
+Validation loss 0.11737104505300522
+Training epoch 5
+Validation loss 0.1149715855717659
+Training epoch 6
+Validation loss 0.1123836413025856
+Training epoch 7
+Validation loss 0.11134425550699234
+Training epoch 8
+Validation loss 0.11240796744823456
+Training epoch 9
+Validation loss 0.11099253594875336
+Training epoch 10
+Validation loss 0.11223457008600235
+Training epoch 11
+Validation loss 0.11247216165065765
+Training epoch 12
+Validation loss 0.10972698777914047
+Training epoch 13
+Validation loss 0.10830660164356232
+Training epoch 14
+Validation loss 0.10674218088388443
+Training epoch 15
+Validation loss 0.10866056382656097
+Training epoch 16
+Validation loss 0.10845079272985458
+Training epoch 17
+Validation loss 0.10875780135393143
+Training epoch 18
+Validation loss 0.10666868835687637
+Training epoch 19
+Validation loss 0.10853740572929382
+Early stopping at epoch 19
+Best model weights saved to results/unsw_final/mlp/p97f7d8w.pt
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▁▂▂▃▃▃▄▄▅▅▅▆▆▆▇▇██
+wandb:      validation_loss █▇▆▆▅▄▃▄▃▃▄▂▂▁▂▂▂▁▂
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.10674
+wandb:      checkpoint_path results/unsw_final/m...
+wandb:                epoch 19
+wandb:      validation_loss 0.10854
+wandb: 
+wandb: 🚀 View run mlp-tune-06 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/p97f7d8w
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/mlp/wandb/run-20261218_155658-p97f7d8w/logs
+mlp p97f7d8w best_validation_loss=0.106742
+wandb: setting up run tpyndxnh
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/mlp/wandb/run-20261218_155731-tpyndxnh
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run mlp-tune-07
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/tpyndxnh
+Training epoch 1
+Validation loss 0.1233251690864563
+Training epoch 2
+Validation loss 0.11618627607822418
+Training epoch 3
+Validation loss 0.11555557698011398
+Training epoch 4
+Validation loss 0.11465831845998764
+Training epoch 5
+Validation loss 0.11327290534973145
+Training epoch 6
+Validation loss 0.11106136441230774
+Training epoch 7
+Validation loss 0.11138346046209335
+Training epoch 8
+Validation loss 0.1140824630856514
+Training epoch 9
+Validation loss 0.11060965061187744
+Training epoch 10
+Validation loss 0.11075087636709213
+Training epoch 11
+Validation loss 0.10976938158273697
+Training epoch 12
+Validation loss 0.1081376001238823
+Training epoch 13
+Validation loss 0.11303098499774933
+Training epoch 14
+Validation loss 0.11006966978311539
+Training epoch 15
+Validation loss 0.1112746000289917
+Training epoch 16
+Validation loss 0.10857026278972626
+Training epoch 17
+Validation loss 0.10830725729465485
+Early stopping at epoch 17
+Best model weights saved to results/unsw_final/mlp/tpyndxnh.pt
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▁▂▂▃▃▄▄▅▅▅▆▆▇▇██
+wandb:      validation_loss █▅▄▄▃▂▂▄▂▂▂▁▃▂▂▁▁
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.10814
+wandb:      checkpoint_path results/unsw_final/m...
+wandb:                epoch 17
+wandb:      validation_loss 0.10831
+wandb: 
+wandb: 🚀 View run mlp-tune-07 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/tpyndxnh
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/mlp/wandb/run-20261218_155731-tpyndxnh/logs
+mlp tpyndxnh best_validation_loss=0.108138
+wandb: setting up run jalj3kn2
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/mlp/wandb/run-20261218_155803-jalj3kn2
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run mlp-tune-08
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/jalj3kn2
+Training epoch 1
+Validation loss 0.12385450303554535
+Training epoch 2
+Validation loss 0.12060757726430893
+Training epoch 3
+Validation loss 0.11823176592588425
+Training epoch 4
+Validation loss 0.11694202572107315
+Training epoch 5
+Validation loss 0.11580636352300644
+Training epoch 6
+Validation loss 0.11384822428226471
+Training epoch 7
+Validation loss 0.11313631385564804
+Training epoch 8
+Validation loss 0.11297214776277542
+Training epoch 9
+Validation loss 0.11296624690294266
+Training epoch 10
+Validation loss 0.11196652054786682
+Training epoch 11
+Validation loss 0.11582350730895996
+Training epoch 12
+Validation loss 0.10985265672206879
+Training epoch 13
+Validation loss 0.11061439663171768
+Training epoch 14
+Validation loss 0.10829796642065048
+Training epoch 15
+Validation loss 0.11102677881717682
+Training epoch 16
+Validation loss 0.10852020978927612
+Training epoch 17
+Validation loss 0.10937083512544632
+Training epoch 18
+Validation loss 0.10852491110563278
+Training epoch 19
+Validation loss 0.10802862793207169
+Early stopping at epoch 19
+Best model weights saved to results/unsw_final/mlp/jalj3kn2.pt
+wandb: updating run metadata
+wandb: uploading history steps 14-19, summary, console lines 29-39
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▁▂▂▃▃▃▄▄▅▅▅▆▆▆▇▇██
+wandb:      validation_loss █▇▆▅▄▄▃▃▃▃▄▂▂▁▂▁▂▁▁
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.1083
+wandb:      checkpoint_path results/unsw_final/m...
+wandb:                epoch 19
+wandb:      validation_loss 0.10803
+wandb: 
+wandb: 🚀 View run mlp-tune-08 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/jalj3kn2
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/mlp/wandb/run-20261218_155803-jalj3kn2/logs
+mlp jalj3kn2 best_validation_loss=0.108298
+wandb: setting up run v15l994l
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/mlp/wandb/run-20261218_155824-v15l994l
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run mlp-tune-09
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/v15l994l
+Training epoch 1
+Validation loss 0.13179050385951996
+Training epoch 2
+Validation loss 0.12526947259902954
+Training epoch 3
+Validation loss 0.12219729274511337
+Training epoch 4
+Validation loss 0.1217932477593422
+Training epoch 5
+Validation loss 0.11975209414958954
+Training epoch 6
+Validation loss 0.11862143129110336
+Training epoch 7
+Validation loss 0.11772098392248154
+Training epoch 8
+Validation loss 0.11727889627218246
+Training epoch 9
+Validation loss 0.11728968471288681
+Training epoch 10
+Validation loss 0.11575932800769806
+Training epoch 11
+Validation loss 0.11606980860233307
+Training epoch 12
+Validation loss 0.11450961977243423
+Training epoch 13
+Validation loss 0.11489669233560562
+Training epoch 14
+Validation loss 0.11409155279397964
+Training epoch 15
+Validation loss 0.11551128327846527
+Training epoch 16
+Validation loss 0.11403817683458328
+Training epoch 17
+Validation loss 0.11443175375461578
+Early stopping at epoch 17
+Best model weights saved to results/unsw_final/mlp/v15l994l.pt
+wandb: updating run metadata
+wandb: uploading history steps 9-17, summary, console lines 18-35
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▁▂▂▃▃▄▄▅▅▅▆▆▇▇██
+wandb:      validation_loss █▅▄▄▃▃▂▂▂▂▂▁▁▁▂▁▁
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.11451
+wandb:      checkpoint_path results/unsw_final/m...
+wandb:                epoch 17
+wandb:      validation_loss 0.11443
+wandb: 
+wandb: 🚀 View run mlp-tune-09 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/v15l994l
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/mlp/wandb/run-20261218_155824-v15l994l/logs
+mlp v15l994l best_validation_loss=0.114510
+wandb: setting up run 9ufmwcst
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/mlp/wandb/run-20261218_155853-9ufmwcst
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run mlp-tune-10
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/9ufmwcst
+Training epoch 1
+Validation loss 0.12172180414199829
+Training epoch 2
+Validation loss 0.11895953863859177
+Training epoch 3
+Validation loss 0.11805547028779984
+Training epoch 4
+Validation loss 0.1171487346291542
+Training epoch 5
+Validation loss 0.11342164129018784
+Training epoch 6
+Validation loss 0.1111854612827301
+Training epoch 7
+Validation loss 0.11063289642333984
+Training epoch 8
+Validation loss 0.11183161288499832
+Training epoch 9
+Validation loss 0.11376850306987762
+Training epoch 10
+Validation loss 0.11675821989774704
+Training epoch 11
+Validation loss 0.11236318945884705
+Early stopping at epoch 11
+Best model weights saved to results/unsw_final/mlp/9ufmwcst.pt
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▂▂▃▄▅▅▆▇▇█
+wandb:      validation_loss █▆▆▅▃▁▁▂▃▅▂
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.11119
+wandb:      checkpoint_path results/unsw_final/m...
+wandb:                epoch 11
+wandb:      validation_loss 0.11236
+wandb: 
+wandb: 🚀 View run mlp-tune-10 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/9ufmwcst
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/mlp/wandb/run-20261218_155853-9ufmwcst/logs
+mlp 9ufmwcst best_validation_loss=0.111185
+Selected results/unsw_final/mlp/best_config.json
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/Kerem2001/.netrc.
+wandb: Currently logged in as: cankeremakbulut (cankeremakbulut-personal) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/ft/wandb/run-20261218_155914-nsj0ysow
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run ft-tune-01
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/nsj0ysow
+Training epoch 1
+Validation loss 0.17653492093086243
+Training epoch 2
+Validation loss 0.15819963812828064
+Training epoch 3
+Validation loss 0.13102741539478302
+Training epoch 4
+Validation loss 0.13205155730247498
+Training epoch 5
+Validation loss 0.12752436101436615
+Training epoch 6
+Validation loss 0.12575487792491913
+Training epoch 7
+Validation loss 0.12539240717887878
+Training epoch 8
+Validation loss 0.12514574825763702
+Training epoch 9
+Validation loss 0.12548407912254333
+Training epoch 10
+Validation loss 0.12686491012573242
+Training epoch 11
+Validation loss 0.12300556898117065
+Training epoch 12
+Validation loss 0.1259784698486328
+Training epoch 13
+Validation loss 0.1266469806432724
+Training epoch 14
+Validation loss 0.1232839822769165
+Training epoch 15
+Validation loss 0.12274172157049179
+Training epoch 16
+Validation loss 0.12409023195505142
+Early stopping at epoch 16
+Best model weights saved to results/unsw_final/ft/nsj0ysow.pt
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▁▂▂▃▃▄▄▅▅▆▆▇▇██
+wandb:      validation_loss █▆▂▂▂▁▁▁▁▂▁▁▂▁▁▁
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.12301
+wandb:      checkpoint_path results/unsw_final/f...
+wandb:                epoch 16
+wandb:      validation_loss 0.12409
+wandb: 
+wandb: 🚀 View run ft-tune-01 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/nsj0ysow
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/ft/wandb/run-20261218_155914-nsj0ysow/logs
+ft nsj0ysow best_validation_loss=0.123006
+wandb: setting up run 2p7voeib
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/ft/wandb/run-20261218_160228-2p7voeib
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run ft-tune-02
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/2p7voeib
+Training epoch 1
+Validation loss 0.16540023684501648
+Training epoch 2
+Validation loss 0.1446024477481842
+Training epoch 3
+Validation loss 0.15366724133491516
+Training epoch 4
+Validation loss 0.13343708217144012
+Training epoch 5
+Validation loss 0.13378235697746277
+Training epoch 6
+Validation loss 0.1543084681034088
+Training epoch 7
+Validation loss 0.13451355695724487
+Training epoch 8
+Validation loss 0.13677623867988586
+Training epoch 9
+Validation loss 0.13053151965141296
+Training epoch 10
+Validation loss 0.1305609792470932
+Training epoch 11
+Validation loss 0.13027089834213257
+Training epoch 12
+Validation loss 0.131133034825325
+Training epoch 13
+Validation loss 0.13701856136322021
+Training epoch 14
+Validation loss 0.12758348882198334
+Training epoch 15
+Validation loss 0.12766218185424805
+Training epoch 16
+Validation loss 0.13591232895851135
+Training epoch 17
+Validation loss 0.12983089685440063
+Training epoch 18
+Validation loss 0.1354341357946396
+Training epoch 19
+Validation loss 0.13857144117355347
+Early stopping at epoch 19
+Best model weights saved to results/unsw_final/ft/2p7voeib.pt
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading output.log
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▁▂▂▃▃▃▄▄▅▅▅▆▆▆▇▇██
+wandb:      validation_loss █▄▆▂▂▆▂▃▂▂▁▂▃▁▁▃▁▂▃
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.12758
+wandb:      checkpoint_path results/unsw_final/f...
+wandb:                epoch 19
+wandb:      validation_loss 0.13857
+wandb: 
+wandb: 🚀 View run ft-tune-02 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/2p7voeib
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/ft/wandb/run-20261218_160228-2p7voeib/logs
+ft 2p7voeib best_validation_loss=0.127583
+wandb: setting up run wlhqcn4p
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/ft/wandb/run-20261218_160435-wlhqcn4p
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run ft-tune-03
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/wlhqcn4p
+Training epoch 1
+Validation loss 0.1774057000875473
+Training epoch 2
+Validation loss 0.147787407040596
+Training epoch 3
+Validation loss 0.14201803505420685
+Training epoch 4
+Validation loss 0.15981198847293854
+Training epoch 5
+Validation loss 0.1606779247522354
+Training epoch 6
+Validation loss 0.1369403600692749
+Training epoch 7
+Validation loss 0.1357758343219757
+Training epoch 8
+Validation loss 0.13504140079021454
+Training epoch 9
+Validation loss 0.13436055183410645
+Training epoch 10
+Validation loss 0.13577450811862946
+Training epoch 11
+Validation loss 0.1349058896303177
+Training epoch 12
+Validation loss 0.13738395273685455
+Training epoch 13
+Validation loss 0.13473255932331085
+Training epoch 14
+Validation loss 0.13213932514190674
+Training epoch 15
+Validation loss 0.13405261933803558
+Training epoch 16
+Validation loss 0.13145332038402557
+Training epoch 17
+Validation loss 0.1372920572757721
+Training epoch 18
+Validation loss 0.13579009473323822
+Training epoch 19
+Validation loss 0.1342097967863083
+Early stopping at epoch 19
+Best model weights saved to results/unsw_final/ft/wlhqcn4p.pt
+wandb: updating run metadata
+wandb: uploading history steps 18-19, summary, console lines 36-39
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▁▂▂▃▃▃▄▄▅▅▅▆▆▆▇▇██
+wandb:      validation_loss █▃▃▅▅▂▂▂▁▂▂▂▁▁▁▁▂▂▁
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.13214
+wandb:      checkpoint_path results/unsw_final/f...
+wandb:                epoch 19
+wandb:      validation_loss 0.13421
+wandb: 
+wandb: 🚀 View run ft-tune-03 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/wlhqcn4p
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/ft/wandb/run-20261218_160435-wlhqcn4p/logs
+ft wlhqcn4p best_validation_loss=0.132139
+wandb: setting up run gj3jm4s7
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/ft/wandb/run-20261218_160628-gj3jm4s7
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run ft-tune-04
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/gj3jm4s7
+Training epoch 1
+Validation loss 0.1547977477312088
+Training epoch 2
+Validation loss 0.1460637003183365
+Training epoch 3
+Validation loss 0.13150425255298615
+Training epoch 4
+Validation loss 0.12771162390708923
+Training epoch 5
+Validation loss 0.12476006150245667
+Training epoch 6
+Validation loss 0.12395418435335159
+Training epoch 7
+Validation loss 0.12817513942718506
+Training epoch 8
+Validation loss 0.12327061593532562
+Training epoch 9
+Validation loss 0.12602601945400238
+Training epoch 10
+Validation loss 0.12555520236492157
+Training epoch 11
+Validation loss 0.12149826437234879
+Training epoch 12
+Validation loss 0.1223939061164856
+Training epoch 13
+Validation loss 0.12667587399482727
+Training epoch 14
+Validation loss 0.1203562393784523
+Training epoch 15
+Validation loss 0.11851465702056885
+Training epoch 16
+Validation loss 0.11885049194097519
+Training epoch 17
+Validation loss 0.13642872869968414
+Training epoch 18
+Validation loss 0.11871876567602158
+Training epoch 19
+Validation loss 0.11781623214483261
+Training epoch 20
+Validation loss 0.11846208572387695
+Early stopping at epoch 20
+Best model weights saved to results/unsw_final/ft/gj3jm4s7.pt
+wandb: updating run metadata
+wandb: uploading history steps 19-20, summary, console lines 38-41
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▁▂▂▂▃▃▄▄▄▅▅▅▆▆▇▇▇██
+wandb:      validation_loss █▆▄▃▂▂▃▂▃▂▂▂▃▁▁▁▅▁▁▁
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.11851
+wandb:      checkpoint_path results/unsw_final/f...
+wandb:                epoch 20
+wandb:      validation_loss 0.11846
+wandb: 
+wandb: 🚀 View run ft-tune-04 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/gj3jm4s7
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/ft/wandb/run-20261218_160628-gj3jm4s7/logs
+ft gj3jm4s7 best_validation_loss=0.118515
+wandb: setting up run 35avarmh
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/ft/wandb/run-20261218_160949-35avarmh
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run ft-tune-05
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/35avarmh
+Training epoch 1
+Validation loss 0.16808626055717468
+Training epoch 2
+Validation loss 0.15051813423633575
+Training epoch 3
+Validation loss 0.15221013128757477
+Training epoch 4
+Validation loss 0.13143129646778107
+Training epoch 5
+Validation loss 0.16867688298225403
+Training epoch 6
+Validation loss 0.14243826270103455
+Training epoch 7
+Validation loss 0.14689306914806366
+Training epoch 8
+Validation loss 0.12969277799129486
+Training epoch 9
+Validation loss 0.1299458146095276
+Training epoch 10
+Validation loss 0.12660256028175354
+Training epoch 11
+Validation loss 0.12637017667293549
+Training epoch 12
+Validation loss 0.12308283895254135
+Training epoch 13
+Validation loss 0.12237898260354996
+Training epoch 14
+Validation loss 0.12290483713150024
+Training epoch 15
+Validation loss 0.12402690201997757
+Training epoch 16
+Validation loss 0.12923091650009155
+Training epoch 17
+Validation loss 0.1237047091126442
+Early stopping at epoch 17
+Best model weights saved to results/unsw_final/ft/35avarmh.pt
+wandb: updating run metadata
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▁▂▂▃▃▄▄▅▅▅▆▆▇▇██
+wandb:      validation_loss █▅▆▂█▄▅▂▂▂▂▁▁▁▁▂▁
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.12308
+wandb:      checkpoint_path results/unsw_final/f...
+wandb:                epoch 17
+wandb:      validation_loss 0.1237
+wandb: 
+wandb: 🚀 View run ft-tune-05 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/35avarmh
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/ft/wandb/run-20261218_160949-35avarmh/logs
+ft 35avarmh best_validation_loss=0.123083
+wandb: setting up run qhwhfuaz
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/ft/wandb/run-20261218_161240-qhwhfuaz
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run ft-tune-06
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/qhwhfuaz
+Training epoch 1
+Validation loss 0.13822853565216064
+Training epoch 2
+Validation loss 0.1276574283838272
+Training epoch 3
+Validation loss 0.12800323963165283
+Training epoch 4
+Validation loss 0.12977814674377441
+Training epoch 5
+Validation loss 0.12884336709976196
+Training epoch 6
+Validation loss 0.1284870058298111
+Training epoch 7
+Validation loss 0.12289582192897797
+Training epoch 8
+Validation loss 0.12169819325208664
+Training epoch 9
+Validation loss 0.12221436947584152
+Training epoch 10
+Validation loss 0.12604168057441711
+Training epoch 11
+Validation loss 0.12445800751447678
+Training epoch 12
+Validation loss 0.12165520340204239
+Training epoch 13
+Validation loss 0.12444638460874557
+Early stopping at epoch 13
+Best model weights saved to results/unsw_final/ft/qhwhfuaz.pt
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▂▂▃▃▄▅▅▆▆▇▇█
+wandb:      validation_loss █▄▄▄▄▄▂▁▁▃▂▁▂
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.1217
+wandb:      checkpoint_path results/unsw_final/f...
+wandb:                epoch 13
+wandb:      validation_loss 0.12445
+wandb: 
+wandb: 🚀 View run ft-tune-06 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/qhwhfuaz
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/ft/wandb/run-20261218_161240-qhwhfuaz/logs
+ft qhwhfuaz best_validation_loss=0.121698
+wandb: setting up run y81eh7ak
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/ft/wandb/run-20261218_161532-y81eh7ak
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run ft-tune-07
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/y81eh7ak
+Training epoch 1
+Validation loss 0.15682554244995117
+Training epoch 2
+Validation loss 0.14751335978507996
+Training epoch 3
+Validation loss 0.1336403638124466
+Training epoch 4
+Validation loss 0.13132372498512268
+Training epoch 5
+Validation loss 0.12644335627555847
+Training epoch 6
+Validation loss 0.12372658401727676
+Training epoch 7
+Validation loss 0.12180295586585999
+Training epoch 8
+Validation loss 0.12697240710258484
+Training epoch 9
+Validation loss 0.121295265853405
+Training epoch 10
+Validation loss 0.1297295093536377
+Training epoch 11
+Validation loss 0.12575241923332214
+Training epoch 12
+Validation loss 0.12241274118423462
+Early stopping at epoch 12
+Best model weights saved to results/unsw_final/ft/y81eh7ak.pt
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▂▂▃▄▄▅▅▆▇▇█
+wandb:      validation_loss █▆▃▃▂▁▁▂▁▃▂▁
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.1218
+wandb:      checkpoint_path results/unsw_final/f...
+wandb:                epoch 12
+wandb:      validation_loss 0.12241
+wandb: 
+wandb: 🚀 View run ft-tune-07 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/y81eh7ak
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/ft/wandb/run-20261218_161532-y81eh7ak/logs
+ft y81eh7ak best_validation_loss=0.121803
+wandb: setting up run xexwaccb
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/ft/wandb/run-20261218_161655-xexwaccb
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run ft-tune-08
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/xexwaccb
+Training epoch 1
+Validation loss 0.14845409989356995
+Training epoch 2
+Validation loss 0.13995510339736938
+Training epoch 3
+Validation loss 0.1319335550069809
+Training epoch 4
+Validation loss 0.12835167348384857
+Training epoch 5
+Validation loss 0.1291433870792389
+Training epoch 6
+Validation loss 0.12409669160842896
+Training epoch 7
+Validation loss 0.1242479458451271
+Training epoch 8
+Validation loss 0.1259312927722931
+Training epoch 9
+Validation loss 0.12422006577253342
+Training epoch 10
+Validation loss 0.12760725617408752
+Training epoch 11
+Validation loss 0.12608982622623444
+Early stopping at epoch 11
+Best model weights saved to results/unsw_final/ft/xexwaccb.pt
+wandb: updating run metadata
+wandb: uploading history steps 10-11, summary, console lines 20-23
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▂▂▃▄▅▅▆▇▇█
+wandb:      validation_loss █▆▃▂▂▁▁▂▁▂▂
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.1241
+wandb:      checkpoint_path results/unsw_final/f...
+wandb:                epoch 11
+wandb:      validation_loss 0.12609
+wandb: 
+wandb: 🚀 View run ft-tune-08 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/xexwaccb
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/ft/wandb/run-20261218_161655-xexwaccb/logs
+ft xexwaccb best_validation_loss=0.124097
+wandb: setting up run unrebz26
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/ft/wandb/run-20261218_161817-unrebz26
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run ft-tune-09
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/unrebz26
+Training epoch 1
+Validation loss 0.13851819932460785
+Training epoch 2
+Validation loss 0.14076992869377136
+Training epoch 3
+Validation loss 0.126043438911438
+Training epoch 4
+Validation loss 0.13324148952960968
+Training epoch 5
+Validation loss 0.1251620054244995
+Training epoch 6
+Validation loss 0.1220226064324379
+Training epoch 7
+Validation loss 0.12406190484762192
+Training epoch 8
+Validation loss 0.12258652597665787
+Training epoch 9
+Validation loss 0.12388342618942261
+Training epoch 10
+Validation loss 0.12044060230255127
+Training epoch 11
+Validation loss 0.11995875090360641
+Training epoch 12
+Validation loss 0.12182536721229553
+Training epoch 13
+Validation loss 0.12239404022693634
+Training epoch 14
+Validation loss 0.11861421912908554
+Training epoch 15
+Validation loss 0.1211249977350235
+Training epoch 16
+Validation loss 0.12010128051042557
+Training epoch 17
+Validation loss 0.12575283646583557
+Training epoch 18
+Validation loss 0.11998557299375534
+Training epoch 19
+Validation loss 0.11952448636293411
+Early stopping at epoch 19
+Best model weights saved to results/unsw_final/ft/unrebz26.pt
+wandb: updating run metadata
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▁▂▂▃▃▃▄▄▅▅▅▆▆▆▇▇██
+wandb:      validation_loss ▇█▃▆▃▂▃▂▃▂▁▂▂▁▂▁▃▁▁
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.11861
+wandb:      checkpoint_path results/unsw_final/f...
+wandb:                epoch 19
+wandb:      validation_loss 0.11952
+wandb: 
+wandb: 🚀 View run ft-tune-09 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/unrebz26
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/ft/wandb/run-20261218_161817-unrebz26/logs
+ft unrebz26 best_validation_loss=0.118614
+wandb: setting up run htvz596r
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/ft/wandb/run-20261218_162149-htvz596r
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run ft-tune-10
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/htvz596r
+Training epoch 1
+Validation loss 0.15845201909542084
+Training epoch 2
+Validation loss 0.14547909796237946
+Training epoch 3
+Validation loss 0.13020668923854828
+Training epoch 4
+Validation loss 0.13207441568374634
+Training epoch 5
+Validation loss 0.12564212083816528
+Training epoch 6
+Validation loss 0.12442458420991898
+Training epoch 7
+Validation loss 0.12389421463012695
+Training epoch 8
+Validation loss 0.12501387298107147
+Training epoch 9
+Validation loss 0.13732779026031494
+Training epoch 10
+Validation loss 0.12553122639656067
+Training epoch 11
+Validation loss 0.12464698404073715
+Early stopping at epoch 11
+Best model weights saved to results/unsw_final/ft/htvz596r.pt
+wandb: updating run metadata
+wandb: uploading history steps 10-11, summary, console lines 20-23
+wandb: 
+wandb: Run history:
+wandb: best_validation_loss ▁
+wandb:                epoch ▁▂▂▃▄▅▅▆▇▇█
+wandb:      validation_loss █▅▂▃▁▁▁▁▄▁▁
+wandb: 
+wandb: Run summary:
+wandb: best_validation_loss 0.12442
+wandb:      checkpoint_path results/unsw_final/f...
+wandb:                epoch 11
+wandb:      validation_loss 0.12465
+wandb: 
+wandb: 🚀 View run ft-tune-10 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/htvz596r
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/ft/wandb/run-20261218_162149-htvz596r/logs
+ft htvz596r best_validation_loss=0.124425
+Selected results/unsw_final/ft/best_config.json
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+xgb 101 A clean 0.0
+{'accuracy': np.float64(0.87205), 'balanced_accuracy': np.float64(0.8591772320716277), 'macro_f1': 0.8659001510918561, 'loss': 0.24255409836769104, 'normal_recall': np.float64(0.7319759679572764), 'attack_recall': np.float64(0.986378496185979), 'tn': np.int64(6579), 'fp': np.int64(2409), 'fn': np.int64(150), 'tp': np.int64(10862)}
+xgb 101 A inference 0.1
+{'accuracy': np.float64(0.81395), 'balanced_accuracy': np.float64(0.8052305402642843), 'macro_f1': 0.808569555916173, 'loss': 0.5057075023651123, 'normal_recall': np.float64(0.7190698709390299), 'attack_recall': np.float64(0.8913912095895387), 'tn': np.int64(6463), 'fp': np.int64(2525), 'fn': np.int64(1196), 'tp': np.int64(9816)}
+xgb 101 A inference 0.3
+{'accuracy': np.float64(0.726), 'balanced_accuracy': np.float64(0.7273773919166711), 'macro_f1': 0.7250100361300682, 'loss': 1.0605697631835938, 'normal_recall': np.float64(0.7409879839786382), 'attack_recall': np.float64(0.7137667998547039), 'tn': np.int64(6660), 'fp': np.int64(2328), 'fn': np.int64(3152), 'tp': np.int64(7860)}
+xgb 101 A inference 0.5
+{'accuracy': np.float64(0.64585), 'balanced_accuracy': np.float64(0.6589795596210858), 'macro_f1': 0.6444365276394163, 'loss': 1.6656230688095093, 'normal_recall': np.float64(0.7887182910547397), 'attack_recall': np.float64(0.5292408281874319), 'tn': np.int64(7089), 'fp': np.int64(1899), 'fn': np.int64(5184), 'tp': np.int64(5828)}
+xgb 101 A training 0.1
+{'accuracy': np.float64(0.87215), 'balanced_accuracy': np.float64(0.8600655699305091), 'macro_f1': 0.8664582360184286, 'loss': 0.24229152500629425, 'normal_recall': np.float64(0.7406542056074766), 'attack_recall': np.float64(0.9794769342535415), 'tn': np.int64(6657), 'fp': np.int64(2331), 'fn': np.int64(226), 'tp': np.int64(10786)}
+xgb 101 A training 0.3
+{'accuracy': np.float64(0.87515), 'balanced_accuracy': np.float64(0.8631886346100407), 'macro_f1': 0.8696422817937156, 'loss': 0.24350464344024658, 'normal_recall': np.float64(0.7449933244325768), 'attack_recall': np.float64(0.9813839447875046), 'tn': np.int64(6696), 'fp': np.int64(2292), 'fn': np.int64(205), 'tp': np.int64(10807)}
+xgb 101 A training 0.5
+{'accuracy': np.float64(0.87085), 'balanced_accuracy': np.float64(0.8586600958520632), 'macro_f1': 0.865047864865609, 'loss': 0.2511332929134369, 'normal_recall': np.float64(0.738206497552292), 'attack_recall': np.float64(0.9791136941518344), 'tn': np.int64(6635), 'fp': np.int64(2353), 'fn': np.int64(230), 'tp': np.int64(10782)}
+xgb 101 B clean 0.0
+{'accuracy': np.float64(0.87195), 'balanced_accuracy': np.float64(0.8591477703410819), 'macro_f1': 0.8658374323354875, 'loss': 0.24144311249256134, 'normal_recall': np.float64(0.7326435246995995), 'attack_recall': np.float64(0.9856520159825645), 'tn': np.int64(6585), 'fp': np.int64(2403), 'fn': np.int64(158), 'tp': np.int64(10854)}
+xgb 101 B inference 0.1
+{'accuracy': np.float64(0.83845), 'balanced_accuracy': np.float64(0.8224791104610402), 'macro_f1': 0.8284840480304226, 'loss': 0.3379652798175812, 'normal_recall': np.float64(0.6646639964396974), 'attack_recall': np.float64(0.9802942244823829), 'tn': np.int64(5974), 'fp': np.int64(3014), 'fn': np.int64(217), 'tp': np.int64(10795)}
+xgb 101 B inference 0.3
+{'accuracy': np.float64(0.7757), 'balanced_accuracy': np.float64(0.7573262715707152), 'macro_f1': 0.7596784238024603, 'loss': 0.5015594959259033, 'normal_recall': np.float64(0.5757676902536716), 'attack_recall': np.float64(0.9388848528877588), 'tn': np.int64(5175), 'fp': np.int64(3813), 'fn': np.int64(673), 'tp': np.int64(10339)}
+xgb 101 B inference 0.5
+{'accuracy': np.float64(0.72075), 'balanced_accuracy': np.float64(0.7071398705559061), 'macro_f1': 0.708368309228512, 'loss': 0.6281449794769287, 'normal_recall': np.float64(0.5726524254561638), 'attack_recall': np.float64(0.8416273156556484), 'tn': np.int64(5147), 'fp': np.int64(3841), 'fn': np.int64(1744), 'tp': np.int64(9268)}
+xgb 101 B training 0.1
+{'accuracy': np.float64(0.8725), 'balanced_accuracy': np.float64(0.8603118320088083), 'macro_f1': 0.8667633285655505, 'loss': 0.24165742099285126, 'normal_recall': np.float64(0.7398753894080997), 'attack_recall': np.float64(0.9807482746095169), 'tn': np.int64(6650), 'fp': np.int64(2338), 'fn': np.int64(212), 'tp': np.int64(10800)}
+xgb 101 B training 0.3
+{'accuracy': np.float64(0.87045), 'balanced_accuracy': np.float64(0.8584809006349994), 'macro_f1': 0.8647581404344528, 'loss': 0.24438905715942383, 'normal_recall': np.float64(0.7402091677792613), 'attack_recall': np.float64(0.9767526334907374), 'tn': np.int64(6653), 'fp': np.int64(2335), 'fn': np.int64(256), 'tp': np.int64(10756)}
+xgb 101 B training 0.5
+{'accuracy': np.float64(0.87795), 'balanced_accuracy': np.float64(0.866610640881954), 'macro_f1': 0.872877816951217, 'loss': 0.24479888379573822, 'normal_recall': np.float64(0.7545616377392078), 'attack_recall': np.float64(0.9786596440247003), 'tn': np.int64(6782), 'fp': np.int64(2206), 'fn': np.int64(235), 'tp': np.int64(10777)}
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/Kerem2001/.netrc.
+wandb: Currently logged in as: cankeremakbulut (cankeremakbulut-personal) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run 1hzsze1b
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/experiments/xgb_101/wandb/run-20261218_162400-1hzsze1b
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run xgb-eval-101
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/1hzsze1b
+wandb: updating run metadata; uploading artifact run-1hzsze1b-scores
+wandb: uploading artifact run-1hzsze1b-scores
+wandb: 
+wandb: Run summary:
+wandb:              A/clean/0.0/accuracy 0.87205
+wandb:         A/clean/0.0/attack_recall 0.98638
+wandb:     A/clean/0.0/balanced_accuracy 0.85918
+wandb:                  A/clean/0.0/loss 0.24255
+wandb:              A/clean/0.0/macro_f1 0.8659
+wandb:         A/clean/0.0/normal_recall 0.73198
+wandb:          A/inference/0.1/accuracy 0.81395
+wandb:     A/inference/0.1/attack_recall 0.89139
+wandb: A/inference/0.1/balanced_accuracy 0.80523
+wandb:              A/inference/0.1/loss 0.50571
+wandb:                               +74 ...
+wandb: 
+wandb: 🚀 View run xgb-eval-101 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/1hzsze1b
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 1 media file(s), 2 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/experiments/xgb_101/wandb/run-20261218_162400-1hzsze1b/logs
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+xgb 102 A clean 0.0
+{'accuracy': np.float64(0.87095), 'balanced_accuracy': np.float64(0.8584134902556437), 'macro_f1': 0.8649517562910289, 'loss': 0.2432856261730194, 'normal_recall': np.float64(0.7345349354695149), 'attack_recall': np.float64(0.9822920450417726), 'tn': np.int64(6602), 'fp': np.int64(2386), 'fn': np.int64(195), 'tp': np.int64(10817)}
+xgb 102 A inference 0.1
+{'accuracy': np.float64(0.80495), 'balanced_accuracy': np.float64(0.7956364024777922), 'macro_f1': 0.7989644680880301, 'loss': 0.6436398029327393, 'normal_recall': np.float64(0.7036048064085447), 'attack_recall': np.float64(0.8876679985470396), 'tn': np.int64(6324), 'fp': np.int64(2664), 'fn': np.int64(1237), 'tp': np.int64(9775)}
+xgb 102 A inference 0.3
+{'accuracy': np.float64(0.70645), 'balanced_accuracy': np.float64(0.7048899885240699), 'macro_f1': 0.7042241201300462, 'loss': 1.3026374578475952, 'normal_recall': np.float64(0.6894748553627058), 'attack_recall': np.float64(0.720305121685434), 'tn': np.int64(6197), 'fp': np.int64(2791), 'fn': np.int64(3080), 'tp': np.int64(7932)}
+xgb 102 A inference 0.5
+{'accuracy': np.float64(0.63865), 'balanced_accuracy': np.float64(0.6463166330180564), 'macro_f1': 0.6386112871376064, 'loss': 1.8479136228561401, 'normal_recall': np.float64(0.7220738762794837), 'attack_recall': np.float64(0.5705593897566291), 'tn': np.int64(6490), 'fp': np.int64(2498), 'fn': np.int64(4729), 'tp': np.int64(6283)}
+xgb 102 A training 0.1
+{'accuracy': np.float64(0.87005), 'balanced_accuracy': np.float64(0.8574019304263456), 'macro_f1': 0.863949771344401, 'loss': 0.2489967793226242, 'normal_recall': np.float64(0.7324210057854917), 'attack_recall': np.float64(0.9823828550671995), 'tn': np.int64(6583), 'fp': np.int64(2405), 'fn': np.int64(194), 'tp': np.int64(10818)}
+xgb 102 A training 0.3
+{'accuracy': np.float64(0.8742), 'balanced_accuracy': np.float64(0.862305489936859), 'macro_f1': 0.8686925670891217, 'loss': 0.24731571972370148, 'normal_recall': np.float64(0.7447708055184691), 'attack_recall': np.float64(0.9798401743552488), 'tn': np.int64(6694), 'fp': np.int64(2294), 'fn': np.int64(222), 'tp': np.int64(10790)}
+xgb 102 A training 0.5
+{'accuracy': np.float64(0.8628), 'balanced_accuracy': np.float64(0.8495298893903984), 'macro_f1': 0.8560135726727782, 'loss': 0.2628374993801117, 'normal_recall': np.float64(0.7184023141967067), 'attack_recall': np.float64(0.9806574645840901), 'tn': np.int64(6457), 'fp': np.int64(2531), 'fn': np.int64(213), 'tp': np.int64(10799)}
+xgb 102 B clean 0.0
+{'accuracy': np.float64(0.87075), 'balanced_accuracy': np.float64(0.8582114207731631), 'macro_f1': 0.8647424602914799, 'loss': 0.24410364031791687, 'normal_recall': np.float64(0.7343124165554072), 'attack_recall': np.float64(0.982110424990919), 'tn': np.int64(6600), 'fp': np.int64(2388), 'fn': np.int64(197), 'tp': np.int64(10815)}
+xgb 102 B inference 0.1
+{'accuracy': np.float64(0.8245), 'balanced_accuracy': np.float64(0.8076639215931611), 'macro_f1': 0.8129887845804383, 'loss': 0.37393641471862793, 'normal_recall': np.float64(0.641299510458389), 'attack_recall': np.float64(0.9740283327279332), 'tn': np.int64(5764), 'fp': np.int64(3224), 'fn': np.int64(286), 'tp': np.int64(10726)}
+xgb 102 B inference 0.3
+{'accuracy': np.float64(0.74275), 'balanced_accuracy': np.float64(0.7232940324355468), 'macro_f1': 0.723249107440046, 'loss': 0.6173285841941833, 'normal_recall': np.float64(0.5310413885180241), 'attack_recall': np.float64(0.9155466763530694), 'tn': np.int64(4773), 'fp': np.int64(4215), 'fn': np.int64(930), 'tp': np.int64(10082)}
+xgb 102 B inference 0.5
+{'accuracy': np.float64(0.65825), 'balanced_accuracy': np.float64(0.6419277646863696), 'macro_f1': 0.6398123308944255, 'loss': 0.8208930492401123, 'normal_recall': np.float64(0.48064085447263016), 'attack_recall': np.float64(0.803214674900109), 'tn': np.int64(4320), 'fp': np.int64(4668), 'fn': np.int64(2167), 'tp': np.int64(8845)}
+xgb 102 B training 0.1
+{'accuracy': np.float64(0.86755), 'balanced_accuracy': np.float64(0.8549987584850997), 'macro_f1': 0.8614059450241647, 'loss': 0.2500036060810089, 'normal_recall': np.float64(0.7309746328437917), 'attack_recall': np.float64(0.9790228841264076), 'tn': np.int64(6570), 'fp': np.int64(2418), 'fn': np.int64(231), 'tp': np.int64(10781)}
+xgb 102 B training 0.3
+{'accuracy': np.float64(0.86955), 'balanced_accuracy': np.float64(0.8572239476261767), 'macro_f1': 0.8636183384134979, 'loss': 0.2507956027984619, 'normal_recall': np.float64(0.7354250111259457), 'attack_recall': np.float64(0.9790228841264076), 'tn': np.int64(6610), 'fp': np.int64(2378), 'fn': np.int64(231), 'tp': np.int64(10781)}
+xgb 102 B training 0.5
+{'accuracy': np.float64(0.8658), 'balanced_accuracy': np.float64(0.8527245270806246), 'macro_f1': 0.8592641939846979, 'loss': 0.2628319263458252, 'normal_recall': np.float64(0.7235202492211839), 'attack_recall': np.float64(0.9819288049400654), 'tn': np.int64(6503), 'fp': np.int64(2485), 'fn': np.int64(199), 'tp': np.int64(10813)}
+wandb: setting up run 1anqrls6
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/experiments/xgb_102/wandb/run-20261218_162419-1anqrls6
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run xgb-eval-102
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/1anqrls6
+wandb: updating run metadata; uploading artifact run-1anqrls6-scores
+wandb: uploading artifact run-1anqrls6-scores
+wandb: 
+wandb: Run summary:
+wandb:              A/clean/0.0/accuracy 0.87095
+wandb:         A/clean/0.0/attack_recall 0.98229
+wandb:     A/clean/0.0/balanced_accuracy 0.85841
+wandb:                  A/clean/0.0/loss 0.24329
+wandb:              A/clean/0.0/macro_f1 0.86495
+wandb:         A/clean/0.0/normal_recall 0.73453
+wandb:          A/inference/0.1/accuracy 0.80495
+wandb:     A/inference/0.1/attack_recall 0.88767
+wandb: A/inference/0.1/balanced_accuracy 0.79564
+wandb:              A/inference/0.1/loss 0.64364
+wandb:                               +74 ...
+wandb: 
+wandb: 🚀 View run xgb-eval-102 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/1anqrls6
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 1 media file(s), 2 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/experiments/xgb_102/wandb/run-20261218_162419-1anqrls6/logs
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+xgb 103 A clean 0.0
+{'accuracy': np.float64(0.87365), 'balanced_accuracy': np.float64(0.8611312035533192), 'macro_f1': 0.8677714184132476, 'loss': 0.24274086952209473, 'normal_recall': np.float64(0.737427681352915), 'attack_recall': np.float64(0.9848347257537232), 'tn': np.int64(6628), 'fp': np.int64(2360), 'fn': np.int64(167), 'tp': np.int64(10845)}
+xgb 103 A inference 0.1
+{'accuracy': np.float64(0.80295), 'balanced_accuracy': np.float64(0.7927568315246498), 'macro_f1': 0.7962796029005101, 'loss': 0.5858930945396423, 'normal_recall': np.float64(0.6920338228749444), 'attack_recall': np.float64(0.8934798401743552), 'tn': np.int64(6220), 'fp': np.int64(2768), 'fn': np.int64(1173), 'tp': np.int64(9839)}
+xgb 103 A inference 0.3
+{'accuracy': np.float64(0.70215), 'balanced_accuracy': np.float64(0.6981529111503719), 'macro_f1': 0.6984917941545424, 'loss': 1.2100228071212769, 'normal_recall': np.float64(0.6586559857587895), 'attack_recall': np.float64(0.7376498365419543), 'tn': np.int64(5920), 'fp': np.int64(3068), 'fn': np.int64(2889), 'tp': np.int64(8123)}
+xgb 103 A inference 0.5
+{'accuracy': np.float64(0.6268), 'balanced_accuracy': np.float64(0.6340628364962057), 'macro_f1': 0.6267784427228517, 'loss': 1.852491021156311, 'normal_recall': np.float64(0.7058299955496217), 'attack_recall': np.float64(0.5622956774427896), 'tn': np.int64(6344), 'fp': np.int64(2644), 'fn': np.int64(4820), 'tp': np.int64(6192)}
+xgb 103 A training 0.1
+{'accuracy': np.float64(0.8737), 'balanced_accuracy': np.float64(0.8616878443567086), 'macro_f1': 0.8681084842491299, 'loss': 0.2397119104862213, 'normal_recall': np.float64(0.7429906542056075), 'attack_recall': np.float64(0.9803850345078097), 'tn': np.int64(6678), 'fp': np.int64(2310), 'fn': np.int64(216), 'tp': np.int64(10796)}
+xgb 103 A training 0.3
+{'accuracy': np.float64(0.8754), 'balanced_accuracy': np.float64(0.8642336369386894), 'macro_f1': 0.8703265468950202, 'loss': 0.24200449883937836, 'normal_recall': np.float64(0.7538940809968847), 'attack_recall': np.float64(0.974573192880494), 'tn': np.int64(6776), 'fp': np.int64(2212), 'fn': np.int64(280), 'tp': np.int64(10732)}
+xgb 103 A training 0.5
+{'accuracy': np.float64(0.88255), 'balanced_accuracy': np.float64(0.872178463402226), 'macro_f1': 0.8781151512167957, 'loss': 0.23529179394245148, 'normal_recall': np.float64(0.7696929238985314), 'attack_recall': np.float64(0.9746640029059208), 'tn': np.int64(6918), 'fp': np.int64(2070), 'fn': np.int64(279), 'tp': np.int64(10733)}
+xgb 103 B clean 0.0
+{'accuracy': np.float64(0.87405), 'balanced_accuracy': np.float64(0.8615353425182803), 'macro_f1': 0.8681900288812705, 'loss': 0.24395722150802612, 'normal_recall': np.float64(0.7378727191811304), 'attack_recall': np.float64(0.9851979658554304), 'tn': np.int64(6632), 'fp': np.int64(2356), 'fn': np.int64(163), 'tp': np.int64(10849)}
+xgb 103 B inference 0.1
+{'accuracy': np.float64(0.8317), 'balanced_accuracy': np.float64(0.8148157263727025), 'macro_f1': 0.8205469020290899, 'loss': 0.36004185676574707, 'normal_recall': np.float64(0.6479750778816199), 'attack_recall': np.float64(0.981656374863785), 'tn': np.int64(5824), 'fp': np.int64(3164), 'fn': np.int64(202), 'tp': np.int64(10810)}
+xgb 103 B inference 0.3
+{'accuracy': np.float64(0.76505), 'balanced_accuracy': np.float64(0.7451908473517016), 'macro_f1': 0.7463308058824942, 'loss': 0.532430112361908, 'normal_recall': np.float64(0.5489541611036938), 'attack_recall': np.float64(0.9414275335997094), 'tn': np.int64(4934), 'fp': np.int64(4054), 'fn': np.int64(645), 'tp': np.int64(10367)}
+xgb 103 B inference 0.5
+{'accuracy': np.float64(0.7147), 'balanced_accuracy': np.float64(0.6995906961390665), 'macro_f1': 0.7001752886869012, 'loss': 0.6436303853988647, 'normal_recall': np.float64(0.55028927458834), 'attack_recall': np.float64(0.848892117689793), 'tn': np.int64(4946), 'fp': np.int64(4042), 'fn': np.int64(1664), 'tp': np.int64(9348)}
+xgb 103 B training 0.1
+{'accuracy': np.float64(0.87315), 'balanced_accuracy': np.float64(0.8612906363749964), 'macro_f1': 0.8676220389852782, 'loss': 0.24127821624279022, 'normal_recall': np.float64(0.744103248776146), 'attack_recall': np.float64(0.9784780239738468), 'tn': np.int64(6688), 'fp': np.int64(2300), 'fn': np.int64(237), 'tp': np.int64(10775)}
+xgb 103 B training 0.3
+{'accuracy': np.float64(0.87425), 'balanced_accuracy': np.float64(0.8629541531825702), 'macro_f1': 0.869067549246135, 'loss': 0.2475501000881195, 'normal_recall': np.float64(0.7513351134846462), 'attack_recall': np.float64(0.974573192880494), 'tn': np.int64(6753), 'fp': np.int64(2235), 'fn': np.int64(280), 'tp': np.int64(10732)}
+xgb 103 B training 0.5
+{'accuracy': np.float64(0.88415), 'balanced_accuracy': np.float64(0.8744698505057638), 'macro_f1': 0.8800834843565917, 'loss': 0.23365390300750732, 'normal_recall': np.float64(0.778816199376947), 'attack_recall': np.float64(0.9701235016345805), 'tn': np.int64(7000), 'fp': np.int64(1988), 'fn': np.int64(329), 'tp': np.int64(10683)}
+wandb: setting up run 6xqwlskd
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/experiments/xgb_103/wandb/run-20261218_162439-6xqwlskd
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run xgb-eval-103
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/6xqwlskd
+wandb: updating run metadata; uploading artifact run-6xqwlskd-scores
+wandb: uploading artifact run-6xqwlskd-scores
+wandb: uploading history steps 0-0, summary
+wandb: 
+wandb: Run summary:
+wandb:              A/clean/0.0/accuracy 0.87365
+wandb:         A/clean/0.0/attack_recall 0.98483
+wandb:     A/clean/0.0/balanced_accuracy 0.86113
+wandb:                  A/clean/0.0/loss 0.24274
+wandb:              A/clean/0.0/macro_f1 0.86777
+wandb:         A/clean/0.0/normal_recall 0.73743
+wandb:          A/inference/0.1/accuracy 0.80295
+wandb:     A/inference/0.1/attack_recall 0.89348
+wandb: A/inference/0.1/balanced_accuracy 0.79276
+wandb:              A/inference/0.1/loss 0.58589
+wandb:                               +74 ...
+wandb: 
+wandb: 🚀 View run xgb-eval-103 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/6xqwlskd
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 1 media file(s), 2 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/experiments/xgb_103/wandb/run-20261218_162439-6xqwlskd/logs
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+mlp 101 A clean 0.0
+Training epoch 1
+Validation loss 0.14127913117408752
+Training epoch 2
+Validation loss 0.13465574383735657
+Training epoch 3
+Validation loss 0.1270139217376709
+Training epoch 4
+Validation loss 0.1274190992116928
+Training epoch 5
+Validation loss 0.13045404851436615
+Training epoch 6
+Validation loss 0.1266503483057022
+Training epoch 7
+Validation loss 0.1250545233488083
+Training epoch 8
+Validation loss 0.12548379600048065
+Training epoch 9
+Validation loss 0.12338121235370636
+Training epoch 10
+Validation loss 0.12417426705360413
+Training epoch 11
+Validation loss 0.13008128106594086
+Training epoch 12
+Validation loss 0.12399385124444962
+Training epoch 13
+Validation loss 0.12541675567626953
+Training epoch 14
+Validation loss 0.12184955179691315
+Training epoch 15
+Validation loss 0.12211918830871582
+Training epoch 16
+Validation loss 0.1202598363161087
+Training epoch 17
+Validation loss 0.12153437733650208
+Training epoch 18
+Validation loss 0.12021128088235855
+Training epoch 19
+Validation loss 0.11859354376792908
+Training epoch 20
+Validation loss 0.12314315140247345
+Training epoch 21
+Validation loss 0.12243122607469559
+Training epoch 22
+Validation loss 0.12008519470691681
+Training epoch 23
+Validation loss 0.12133552134037018
+Training epoch 24
+Validation loss 0.12110380828380585
+Early stopping at epoch 24
+Best model weights saved to results/unsw_final/experiments/mlp_101/A_clean.pt
+{'accuracy': np.float64(0.84905), 'balanced_accuracy': np.float64(0.8337409276864451), 'macro_f1': 0.8401747568066886, 'loss': 0.26756927371025085, 'normal_recall': np.float64(0.6824655095683133), 'attack_recall': np.float64(0.9850163458045769), 'tn': np.int64(6134), 'fp': np.int64(2854), 'fn': np.int64(165), 'tp': np.int64(10847)}
+mlp 101 A inference 0.1
+{'accuracy': np.float64(0.8167), 'balanced_accuracy': np.float64(0.8057851199589524), 'macro_f1': 0.80987994494173, 'loss': 0.5137757062911987, 'normal_recall': np.float64(0.6979305740987984), 'attack_recall': np.float64(0.9136396658191064), 'tn': np.int64(6273), 'fp': np.int64(2715), 'fn': np.int64(951), 'tp': np.int64(10061)}
+mlp 101 A inference 0.3
+{'accuracy': np.float64(0.7598), 'balanced_accuracy': np.float64(0.7593901688508761), 'macro_f1': 0.7582175799997583, 'loss': 1.1883585453033447, 'normal_recall': np.float64(0.7553404539385847), 'attack_recall': np.float64(0.7634398837631674), 'tn': np.int64(6789), 'fp': np.int64(2199), 'fn': np.int64(2605), 'tp': np.int64(8407)}
+mlp 101 A inference 0.5
+{'accuracy': np.float64(0.70085), 'balanced_accuracy': np.float64(0.7107041741573824), 'macro_f1': 0.7006561142168186, 'loss': 2.0606133937835693, 'normal_recall': np.float64(0.8080774365821095), 'attack_recall': np.float64(0.6133309117326553), 'tn': np.int64(7263), 'fp': np.int64(1725), 'fn': np.int64(4258), 'tp': np.int64(6754)}
+mlp 101 A training 0.1
+Training epoch 1
+Validation loss 0.14965766668319702
+Training epoch 2
+Validation loss 0.13422194123268127
+Training epoch 3
+Validation loss 0.13016784191131592
+Training epoch 4
+Validation loss 0.130232036113739
+Training epoch 5
+Validation loss 0.1337217092514038
+Training epoch 6
+Validation loss 0.12679260969161987
+Training epoch 7
+Validation loss 0.12707717716693878
+Training epoch 8
+Validation loss 0.12737442553043365
+Training epoch 9
+Validation loss 0.12447487562894821
+Training epoch 10
+Validation loss 0.12496372312307358
+Training epoch 11
+Validation loss 0.13002227246761322
+Training epoch 12
+Validation loss 0.12525638937950134
+Training epoch 13
+Validation loss 0.12604695558547974
+Training epoch 14
+Validation loss 0.12309253215789795
+Training epoch 15
+Validation loss 0.12494063377380371
+Training epoch 16
+Validation loss 0.12116949260234833
+Training epoch 17
+Validation loss 0.12285998463630676
+Training epoch 18
+Validation loss 0.12301833182573318
+Training epoch 19
+Validation loss 0.12140852957963943
+Training epoch 20
+Validation loss 0.12460535019636154
+Training epoch 21
+Validation loss 0.1229410171508789
+Early stopping at epoch 21
+Best model weights saved to results/unsw_final/experiments/mlp_101/A_train_0.1.pt
+{'accuracy': np.float64(0.84945), 'balanced_accuracy': np.float64(0.8339098981876953), 'macro_f1': 0.8404142208695115, 'loss': 0.2691081762313843, 'normal_recall': np.float64(0.6803515798842902), 'attack_recall': np.float64(0.9874682164911006), 'tn': np.int64(6115), 'fp': np.int64(2873), 'fn': np.int64(138), 'tp': np.int64(10874)}
+mlp 101 A training 0.3
+Training epoch 1
+Validation loss 0.15831340849399567
+Training epoch 2
+Validation loss 0.14394326508045197
+Training epoch 3
+Validation loss 0.13446643948554993
+Training epoch 4
+Validation loss 0.13515977561473846
+Training epoch 5
+Validation loss 0.13629834353923798
+Training epoch 6
+Validation loss 0.12967084348201752
+Training epoch 7
+Validation loss 0.13166272640228271
+Training epoch 8
+Validation loss 0.13213492929935455
+Training epoch 9
+Validation loss 0.12877313792705536
+Training epoch 10
+Validation loss 0.1328163892030716
+Training epoch 11
+Validation loss 0.1346559077501297
+Early stopping at epoch 11
+Best model weights saved to results/unsw_final/experiments/mlp_101/A_train_0.3.pt
+{'accuracy': np.float64(0.8346), 'balanced_accuracy': np.float64(0.8175719136998421), 'macro_f1': 0.8234790005112065, 'loss': 0.2948010563850403, 'normal_recall': np.float64(0.6493101913662661), 'attack_recall': np.float64(0.9858336360334181), 'tn': np.int64(5836), 'fp': np.int64(3152), 'fn': np.int64(156), 'tp': np.int64(10856)}
+mlp 101 A training 0.5
+Training epoch 1
+Validation loss 0.15558074414730072
+Training epoch 2
+Validation loss 0.1518288105726242
+Training epoch 3
+Validation loss 0.1381290704011917
+Training epoch 4
+Validation loss 0.16490568220615387
+Training epoch 5
+Validation loss 0.13821834325790405
+Training epoch 6
+Validation loss 0.13245990872383118
+Training epoch 7
+Validation loss 0.1345570981502533
+Training epoch 8
+Validation loss 0.1377115249633789
+Training epoch 9
+Validation loss 0.13290193676948547
+Training epoch 10
+Validation loss 0.1377469003200531
+Training epoch 11
+Validation loss 0.13968060910701752
+Early stopping at epoch 11
+Best model weights saved to results/unsw_final/experiments/mlp_101/A_train_0.5.pt
+{'accuracy': np.float64(0.83305), 'balanced_accuracy': np.float64(0.8155304259252882), 'macro_f1': 0.8213756630535789, 'loss': 0.2950671315193176, 'normal_recall': np.float64(0.6424121050289274), 'attack_recall': np.float64(0.9886487468216492), 'tn': np.int64(5774), 'fp': np.int64(3214), 'fn': np.int64(125), 'tp': np.int64(10887)}
+mlp 101 B clean 0.0
+{'accuracy': np.float64(0.84905), 'balanced_accuracy': np.float64(0.8337409276864451), 'macro_f1': 0.8401747568066886, 'loss': 0.26756927371025085, 'normal_recall': np.float64(0.6824655095683133), 'attack_recall': np.float64(0.9850163458045769), 'tn': np.int64(6134), 'fp': np.int64(2854), 'fn': np.int64(165), 'tp': np.int64(10847)}
+mlp 101 B inference 0.1
+{'accuracy': np.float64(0.8182), 'balanced_accuracy': np.float64(0.8071268209087274), 'macro_f1': 0.8113091595733839, 'loss': 0.5236871242523193, 'normal_recall': np.float64(0.6977080551846907), 'attack_recall': np.float64(0.9165455866327643), 'tn': np.int64(6271), 'fp': np.int64(2717), 'fn': np.int64(919), 'tp': np.int64(10093)}
+mlp 101 B inference 0.3
+{'accuracy': np.float64(0.76865), 'balanced_accuracy': np.float64(0.7659749464556285), 'macro_f1': 0.7661228161171425, 'loss': 1.087707757949829, 'normal_recall': np.float64(0.7395416110369382), 'attack_recall': np.float64(0.7924082818743189), 'tn': np.int64(6647), 'fp': np.int64(2341), 'fn': np.int64(2286), 'tp': np.int64(8726)}
+mlp 101 B inference 0.5
+{'accuracy': np.float64(0.7179), 'balanced_accuracy': np.float64(0.722557509378853), 'macro_f1': 0.7176926706742699, 'loss': 1.6906481981277466, 'normal_recall': np.float64(0.7685803293279929), 'attack_recall': np.float64(0.6765346894297131), 'tn': np.int64(6908), 'fp': np.int64(2080), 'fn': np.int64(3562), 'tp': np.int64(7450)}
+mlp 101 B training 0.1
+Training epoch 1
+Validation loss 0.14759233593940735
+Training epoch 2
+Validation loss 0.1335429698228836
+Training epoch 3
+Validation loss 0.1304866522550583
+Training epoch 4
+Validation loss 0.13066725432872772
+Training epoch 5
+Validation loss 0.13300777971744537
+Training epoch 6
+Validation loss 0.12627243995666504
+Training epoch 7
+Validation loss 0.12660692632198334
+Training epoch 8
+Validation loss 0.12628395855426788
+Training epoch 9
+Validation loss 0.12533676624298096
+Training epoch 10
+Validation loss 0.12575264275074005
+Training epoch 11
+Validation loss 0.12842589616775513
+Early stopping at epoch 11
+Best model weights saved to results/unsw_final/experiments/mlp_101/B_train_0.1.pt
+{'accuracy': np.float64(0.83565), 'balanced_accuracy': np.float64(0.8185969919775182), 'macro_f1': 0.8245666803007764, 'loss': 0.29304781556129456, 'normal_recall': np.float64(0.650089007565643), 'attack_recall': np.float64(0.9871049763893934), 'tn': np.int64(5843), 'fp': np.int64(3145), 'fn': np.int64(142), 'tp': np.int64(10870)}
+mlp 101 B training 0.3
+Training epoch 1
+Validation loss 0.1542583554983139
+Training epoch 2
+Validation loss 0.13962170481681824
+Training epoch 3
+Validation loss 0.13227634131908417
+Training epoch 4
+Validation loss 0.13593019545078278
+Training epoch 5
+Validation loss 0.13234031200408936
+Training epoch 6
+Validation loss 0.13029587268829346
+Training epoch 7
+Validation loss 0.13353334367275238
+Training epoch 8
+Validation loss 0.12956875562667847
+Training epoch 9
+Validation loss 0.12974543869495392
+Training epoch 10
+Validation loss 0.1326805055141449
+Training epoch 11
+Validation loss 0.13267090916633606
+Early stopping at epoch 11
+Best model weights saved to results/unsw_final/experiments/mlp_101/B_train_0.3.pt
+{'accuracy': np.float64(0.83535), 'balanced_accuracy': np.float64(0.8185597303649488), 'macro_f1': 0.8244900474517779, 'loss': 0.30444854497909546, 'normal_recall': np.float64(0.6526479750778816), 'attack_recall': np.float64(0.984471485652016), 'tn': np.int64(5866), 'fp': np.int64(3122), 'fn': np.int64(171), 'tp': np.int64(10841)}
+mlp 101 B training 0.5
+Training epoch 1
+Validation loss 0.15470492839813232
+Training epoch 2
+Validation loss 0.14589981734752655
+Training epoch 3
+Validation loss 0.13954223692417145
+Training epoch 4
+Validation loss 0.14585882425308228
+Training epoch 5
+Validation loss 0.13566967844963074
+Training epoch 6
+Validation loss 0.13206306099891663
+Training epoch 7
+Validation loss 0.13651533424854279
+Training epoch 8
+Validation loss 0.13254395127296448
+Training epoch 9
+Validation loss 0.13297492265701294
+Training epoch 10
+Validation loss 0.13428963720798492
+Training epoch 11
+Validation loss 0.13469721376895905
+Early stopping at epoch 11
+Best model weights saved to results/unsw_final/experiments/mlp_101/B_train_0.5.pt
+{'accuracy': np.float64(0.83235), 'balanced_accuracy': np.float64(0.8157945307388905), 'macro_f1': 0.82153695583099, 'loss': 0.2935468256473541, 'normal_recall': np.float64(0.6522029372496663), 'attack_recall': np.float64(0.9793861242281148), 'tn': np.int64(5862), 'fp': np.int64(3126), 'fn': np.int64(227), 'tp': np.int64(10785)}
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/Kerem2001/.netrc.
+wandb: Currently logged in as: cankeremakbulut (cankeremakbulut-personal) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/experiments/mlp_101/wandb/run-20261218_162534-2f41cqg8
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run mlp-eval-101
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/2f41cqg8
+wandb: updating run metadata; uploading artifact run-2f41cqg8-scores
+wandb: uploading artifact run-2f41cqg8-scores
+wandb: 
+wandb: Run summary:
+wandb:              A/clean/0.0/accuracy 0.84905
+wandb:         A/clean/0.0/attack_recall 0.98502
+wandb:     A/clean/0.0/balanced_accuracy 0.83374
+wandb:                  A/clean/0.0/loss 0.26757
+wandb:              A/clean/0.0/macro_f1 0.84017
+wandb:         A/clean/0.0/normal_recall 0.68247
+wandb:          A/inference/0.1/accuracy 0.8167
+wandb:     A/inference/0.1/attack_recall 0.91364
+wandb: A/inference/0.1/balanced_accuracy 0.80579
+wandb:              A/inference/0.1/loss 0.51378
+wandb:                               +74 ...
+wandb: 
+wandb: 🚀 View run mlp-eval-101 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/2f41cqg8
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 1 media file(s), 2 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/experiments/mlp_101/wandb/run-20261218_162534-2f41cqg8/logs
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+mlp 102 A clean 0.0
+Training epoch 1
+Validation loss 0.1292775571346283
+Training epoch 2
+Validation loss 0.126493901014328
+Training epoch 3
+Validation loss 0.11834339797496796
+Training epoch 4
+Validation loss 0.1182822734117508
+Training epoch 5
+Validation loss 0.11888188123703003
+Training epoch 6
+Validation loss 0.11660319566726685
+Training epoch 7
+Validation loss 0.11380752921104431
+Training epoch 8
+Validation loss 0.11577241122722626
+Training epoch 9
+Validation loss 0.11279880255460739
+Training epoch 10
+Validation loss 0.11285213381052017
+Training epoch 11
+Validation loss 0.11792787164449692
+Training epoch 12
+Validation loss 0.11299204081296921
+Training epoch 13
+Validation loss 0.11258513480424881
+Training epoch 14
+Validation loss 0.1116638034582138
+Training epoch 15
+Validation loss 0.1118786409497261
+Training epoch 16
+Validation loss 0.11705434322357178
+Training epoch 17
+Validation loss 0.11370974034070969
+Training epoch 18
+Validation loss 0.1130237951874733
+Training epoch 19
+Validation loss 0.1111568957567215
+Early stopping at epoch 19
+Best model weights saved to results/unsw_final/experiments/mlp_102/A_clean.pt
+{'accuracy': np.float64(0.8481), 'balanced_accuracy': np.float64(0.8332463222141773), 'macro_f1': 0.8395297306247178, 'loss': 0.26253390312194824, 'normal_recall': np.float64(0.6864708500222519), 'attack_recall': np.float64(0.9800217944061025), 'tn': np.int64(6170), 'fp': np.int64(2818), 'fn': np.int64(220), 'tp': np.int64(10792)}
+mlp 102 A inference 0.1
+{'accuracy': np.float64(0.82425), 'balanced_accuracy': np.float64(0.8121709399512544), 'macro_f1': 0.8168083135795758, 'loss': 0.4624333083629608, 'normal_recall': np.float64(0.6928126390743213), 'attack_recall': np.float64(0.9315292408281874), 'tn': np.int64(6227), 'fp': np.int64(2761), 'fn': np.int64(754), 'tp': np.int64(10258)}
+mlp 102 A inference 0.3
+{'accuracy': np.float64(0.7623), 'balanced_accuracy': np.float64(0.7587974990587603), 'macro_f1': 0.7593130850124814, 'loss': 1.111589789390564, 'normal_recall': np.float64(0.7241878059635068), 'attack_recall': np.float64(0.7934071921540138), 'tn': np.int64(6509), 'fp': np.int64(2479), 'fn': np.int64(2275), 'tp': np.int64(8737)}
+mlp 102 A inference 0.5
+{'accuracy': np.float64(0.7028), 'balanced_accuracy': np.float64(0.709765419962622), 'macro_f1': 0.7027973251759265, 'loss': 1.9236494302749634, 'normal_recall': np.float64(0.7785936804628394), 'attack_recall': np.float64(0.6409371594624047), 'tn': np.int64(6998), 'fp': np.int64(1990), 'fn': np.int64(3954), 'tp': np.int64(7058)}
+mlp 102 A training 0.1
+Training epoch 1
+Validation loss 0.1360950618982315
+Training epoch 2
+Validation loss 0.13448920845985413
+Training epoch 3
+Validation loss 0.12064959853887558
+Training epoch 4
+Validation loss 0.12048781663179398
+Training epoch 5
+Validation loss 0.12105468660593033
+Training epoch 6
+Validation loss 0.11749566346406937
+Training epoch 7
+Validation loss 0.11713656038045883
+Training epoch 8
+Validation loss 0.11833500862121582
+Training epoch 9
+Validation loss 0.11434867978096008
+Training epoch 10
+Validation loss 0.11603274941444397
+Training epoch 11
+Validation loss 0.11681601405143738
+Training epoch 12
+Validation loss 0.1150372102856636
+Training epoch 13
+Validation loss 0.11466553062200546
+Training epoch 14
+Validation loss 0.11434613913297653
+Early stopping at epoch 14
+Best model weights saved to results/unsw_final/experiments/mlp_102/A_train_0.1.pt
+{'accuracy': np.float64(0.85095), 'balanced_accuracy': np.float64(0.8370818232680908), 'macro_f1': 0.8432417150571105, 'loss': 0.26690444350242615, 'normal_recall': np.float64(0.7000445037828216), 'attack_recall': np.float64(0.97411914275336), 'tn': np.int64(6292), 'fp': np.int64(2696), 'fn': np.int64(285), 'tp': np.int64(10727)}
+mlp 102 A training 0.3
+Training epoch 1
+Validation loss 0.14295202493667603
+Training epoch 2
+Validation loss 0.13709762692451477
+Training epoch 3
+Validation loss 0.12558728456497192
+Training epoch 4
+Validation loss 0.12273719161748886
+Training epoch 5
+Validation loss 0.12386983633041382
+Training epoch 6
+Validation loss 0.11959969252347946
+Training epoch 7
+Validation loss 0.11984289437532425
+Training epoch 8
+Validation loss 0.11934231221675873
+Training epoch 9
+Validation loss 0.11786238104104996
+Training epoch 10
+Validation loss 0.11782490462064743
+Training epoch 11
+Validation loss 0.11863530427217484
+Training epoch 12
+Validation loss 0.11728869378566742
+Training epoch 13
+Validation loss 0.11832831799983978
+Training epoch 14
+Validation loss 0.11718088388442993
+Early stopping at epoch 14
+Best model weights saved to results/unsw_final/experiments/mlp_102/A_train_0.3.pt
+{'accuracy': np.float64(0.84775), 'balanced_accuracy': np.float64(0.8331841050205213), 'macro_f1': 0.8393821196298589, 'loss': 0.2631075084209442, 'normal_recall': np.float64(0.6892523364485982), 'attack_recall': np.float64(0.9771158735924446), 'tn': np.int64(6195), 'fp': np.int64(2793), 'fn': np.int64(252), 'tp': np.int64(10760)}
+mlp 102 A training 0.5
+Training epoch 1
+Validation loss 0.15130051970481873
+Training epoch 2
+Validation loss 0.14108075201511383
+Training epoch 3
+Validation loss 0.13026933372020721
+Training epoch 4
+Validation loss 0.1257326900959015
+Training epoch 5
+Validation loss 0.1310783177614212
+Training epoch 6
+Validation loss 0.12477216869592667
+Training epoch 7
+Validation loss 0.12374348193407059
+Training epoch 8
+Validation loss 0.12452353537082672
+Training epoch 9
+Validation loss 0.12024394422769547
+Training epoch 10
+Validation loss 0.12194522470235825
+Training epoch 11
+Validation loss 0.12171871215105057
+Training epoch 12
+Validation loss 0.11854826658964157
+Training epoch 13
+Validation loss 0.1397610306739807
+Training epoch 14
+Validation loss 0.11910253763198853
+Training epoch 15
+Validation loss 0.12008999288082123
+Training epoch 16
+Validation loss 0.11958962678909302
+Training epoch 17
+Validation loss 0.12432423233985901
+Early stopping at epoch 17
+Best model weights saved to results/unsw_final/experiments/mlp_102/A_train_0.5.pt
+{'accuracy': np.float64(0.8354), 'balanced_accuracy': np.float64(0.8184722140720864), 'macro_f1': 0.8244173003831383, 'loss': 0.2882011830806732, 'normal_recall': np.float64(0.6512016021361816), 'attack_recall': np.float64(0.9857428260079912), 'tn': np.int64(5853), 'fp': np.int64(3135), 'fn': np.int64(157), 'tp': np.int64(10855)}
+mlp 102 B clean 0.0
+{'accuracy': np.float64(0.8481), 'balanced_accuracy': np.float64(0.8332463222141773), 'macro_f1': 0.8395297306247178, 'loss': 0.26253390312194824, 'normal_recall': np.float64(0.6864708500222519), 'attack_recall': np.float64(0.9800217944061025), 'tn': np.int64(6170), 'fp': np.int64(2818), 'fn': np.int64(220), 'tp': np.int64(10792)}
+mlp 102 B inference 0.1
+{'accuracy': np.float64(0.8272), 'balanced_accuracy': np.float64(0.8154224197869024), 'macro_f1': 0.8200822355373631, 'loss': 0.48105454444885254, 'normal_recall': np.float64(0.6990431686693369), 'attack_recall': np.float64(0.9318016709044679), 'tn': np.int64(6283), 'fp': np.int64(2705), 'fn': np.int64(751), 'tp': np.int64(10261)}
+mlp 102 B inference 0.3
+{'accuracy': np.float64(0.7728), 'balanced_accuracy': np.float64(0.7676270463374422), 'macro_f1': 0.7689672968327694, 'loss': 1.0666019916534424, 'normal_recall': np.float64(0.7165109034267912), 'attack_recall': np.float64(0.818743189248093), 'tn': np.int64(6440), 'fp': np.int64(2548), 'fn': np.int64(1996), 'tp': np.int64(9016)}
+mlp 102 B inference 0.5
+{'accuracy': np.float64(0.7213), 'balanced_accuracy': np.float64(0.7236103317964737), 'macro_f1': 0.7205902545409748, 'loss': 1.667072057723999, 'normal_recall': np.float64(0.7464396973742768), 'attack_recall': np.float64(0.7007809662186706), 'tn': np.int64(6709), 'fp': np.int64(2279), 'fn': np.int64(3295), 'tp': np.int64(7717)}
+mlp 102 B training 0.1
+Training epoch 1
+Validation loss 0.13485851883888245
+Training epoch 2
+Validation loss 0.12897519767284393
+Training epoch 3
+Validation loss 0.12073652446269989
+Training epoch 4
+Validation loss 0.11973508447408676
+Training epoch 5
+Validation loss 0.12013520300388336
+Training epoch 6
+Validation loss 0.1171337142586708
+Training epoch 7
+Validation loss 0.11749374121427536
+Training epoch 8
+Validation loss 0.1175648644566536
+Training epoch 9
+Validation loss 0.11500470340251923
+Training epoch 10
+Validation loss 0.11620378494262695
+Training epoch 11
+Validation loss 0.11671057343482971
+Training epoch 12
+Validation loss 0.11491312086582184
+Training epoch 13
+Validation loss 0.11482857912778854
+Training epoch 14
+Validation loss 0.11387492716312408
+Training epoch 15
+Validation loss 0.11390724778175354
+Training epoch 16
+Validation loss 0.11891119182109833
+Training epoch 17
+Validation loss 0.11487563699483871
+Training epoch 18
+Validation loss 0.11476787179708481
+Training epoch 19
+Validation loss 0.11551284044981003
+Early stopping at epoch 19
+Best model weights saved to results/unsw_final/experiments/mlp_102/B_train_0.1.pt
+{'accuracy': np.float64(0.84775), 'balanced_accuracy': np.float64(0.8327035433772858), 'macro_f1': 0.8390139805625481, 'loss': 0.26865577697753906, 'normal_recall': np.float64(0.6840231419670671), 'attack_recall': np.float64(0.9813839447875046), 'tn': np.int64(6148), 'fp': np.int64(2840), 'fn': np.int64(205), 'tp': np.int64(10807)}
+mlp 102 B training 0.3
+Training epoch 1
+Validation loss 0.14145837724208832
+Training epoch 2
+Validation loss 0.12895981967449188
+Training epoch 3
+Validation loss 0.12511125206947327
+Training epoch 4
+Validation loss 0.12181206047534943
+Training epoch 5
+Validation loss 0.1230432391166687
+Training epoch 6
+Validation loss 0.11864880472421646
+Training epoch 7
+Validation loss 0.11911479383707047
+Training epoch 8
+Validation loss 0.1180894523859024
+Training epoch 9
+Validation loss 0.11706499010324478
+Training epoch 10
+Validation loss 0.11773454397916794
+Training epoch 11
+Validation loss 0.11900144070386887
+Training epoch 12
+Validation loss 0.11678972095251083
+Training epoch 13
+Validation loss 0.1175927221775055
+Training epoch 14
+Validation loss 0.11562314629554749
+Training epoch 15
+Validation loss 0.1161431148648262
+Training epoch 16
+Validation loss 0.12006592005491257
+Training epoch 17
+Validation loss 0.11783105134963989
+Training epoch 18
+Validation loss 0.11659575253725052
+Training epoch 19
+Validation loss 0.11743896454572678
+Early stopping at epoch 19
+Best model weights saved to results/unsw_final/experiments/mlp_102/B_train_0.3.pt
+{'accuracy': np.float64(0.8478), 'balanced_accuracy': np.float64(0.8332908583281159), 'macro_f1': 0.8394773348272137, 'loss': 0.25887370109558105, 'normal_recall': np.float64(0.6899198931909212), 'attack_recall': np.float64(0.9766618234653106), 'tn': np.int64(6201), 'fp': np.int64(2787), 'fn': np.int64(257), 'tp': np.int64(10755)}
+mlp 102 B training 0.5
+Training epoch 1
+Validation loss 0.14787201583385468
+Training epoch 2
+Validation loss 0.1361580193042755
+Training epoch 3
+Validation loss 0.13159091770648956
+Training epoch 4
+Validation loss 0.1289484053850174
+Training epoch 5
+Validation loss 0.13254757225513458
+Training epoch 6
+Validation loss 0.12625108659267426
+Training epoch 7
+Validation loss 0.1268775463104248
+Training epoch 8
+Validation loss 0.12416574358940125
+Training epoch 9
+Validation loss 0.12214731425046921
+Training epoch 10
+Validation loss 0.1255916953086853
+Training epoch 11
+Validation loss 0.12366695702075958
+Training epoch 12
+Validation loss 0.12478186190128326
+Training epoch 13
+Validation loss 0.1262771487236023
+Training epoch 14
+Validation loss 0.12268213927745819
+Early stopping at epoch 14
+Best model weights saved to results/unsw_final/experiments/mlp_102/B_train_0.5.pt
+{'accuracy': np.float64(0.83295), 'balanced_accuracy': np.float64(0.8172493905988547), 'macro_f1': 0.8229328467839593, 'loss': 0.31027647852897644, 'normal_recall': np.float64(0.6621050289274588), 'attack_recall': np.float64(0.9723937522702506), 'tn': np.int64(5951), 'fp': np.int64(3037), 'fn': np.int64(304), 'tp': np.int64(10708)}
+wandb: setting up run mjpkss8v
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/experiments/mlp_102/wandb/run-20261218_162633-mjpkss8v
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run mlp-eval-102
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/mjpkss8v
+wandb: updating run metadata; uploading artifact run-mjpkss8v-scores
+wandb: uploading artifact run-mjpkss8v-scores
+wandb: 
+wandb: Run summary:
+wandb:              A/clean/0.0/accuracy 0.8481
+wandb:         A/clean/0.0/attack_recall 0.98002
+wandb:     A/clean/0.0/balanced_accuracy 0.83325
+wandb:                  A/clean/0.0/loss 0.26253
+wandb:              A/clean/0.0/macro_f1 0.83953
+wandb:         A/clean/0.0/normal_recall 0.68647
+wandb:          A/inference/0.1/accuracy 0.82425
+wandb:     A/inference/0.1/attack_recall 0.93153
+wandb: A/inference/0.1/balanced_accuracy 0.81217
+wandb:              A/inference/0.1/loss 0.46243
+wandb:                               +74 ...
+wandb: 
+wandb: 🚀 View run mlp-eval-102 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/mjpkss8v
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 1 media file(s), 2 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/experiments/mlp_102/wandb/run-20261218_162633-mjpkss8v/logs
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+mlp 103 A clean 0.0
+Training epoch 1
+Validation loss 0.1384524405002594
+Training epoch 2
+Validation loss 0.1305019110441208
+Training epoch 3
+Validation loss 0.1272779107093811
+Training epoch 4
+Validation loss 0.1285782903432846
+Training epoch 5
+Validation loss 0.1259525865316391
+Training epoch 6
+Validation loss 0.12536591291427612
+Training epoch 7
+Validation loss 0.1231294795870781
+Training epoch 8
+Validation loss 0.1218445673584938
+Training epoch 9
+Validation loss 0.12320549041032791
+Training epoch 10
+Validation loss 0.1205865815281868
+Training epoch 11
+Validation loss 0.12213929742574692
+Training epoch 12
+Validation loss 0.1218213140964508
+Training epoch 13
+Validation loss 0.1201152577996254
+Training epoch 14
+Validation loss 0.1203557625412941
+Training epoch 15
+Validation loss 0.12588728964328766
+Early stopping at epoch 15
+Best model weights saved to results/unsw_final/experiments/mlp_103/A_clean.pt
+{'accuracy': np.float64(0.84325), 'balanced_accuracy': np.float64(0.8288011371177229), 'macro_f1': 0.8347616702344134, 'loss': 0.2701813876628876, 'normal_recall': np.float64(0.6860258121940365), 'attack_recall': np.float64(0.9715764620414093), 'tn': np.int64(6166), 'fp': np.int64(2822), 'fn': np.int64(313), 'tp': np.int64(10699)}
+mlp 103 A inference 0.1
+{'accuracy': np.float64(0.8193), 'balanced_accuracy': np.float64(0.8074304505131029), 'macro_f1': 0.8118490335787522, 'loss': 0.48265331983566284, 'normal_recall': np.float64(0.6901424121050289), 'attack_recall': np.float64(0.9247184889211769), 'tn': np.int64(6203), 'fp': np.int64(2785), 'fn': np.int64(829), 'tp': np.int64(10183)}
+mlp 103 A inference 0.3
+{'accuracy': np.float64(0.761), 'balanced_accuracy': np.float64(0.7561650590826918), 'macro_f1': 0.7572493840355474, 'loss': 1.0808937549591064, 'normal_recall': np.float64(0.7083889630618603), 'attack_recall': np.float64(0.8039411551035234), 'tn': np.int64(6367), 'fp': np.int64(2621), 'fn': np.int64(2159), 'tp': np.int64(8853)}
+mlp 103 A inference 0.5
+{'accuracy': np.float64(0.7074), 'balanced_accuracy': np.float64(0.7121022322858213), 'macro_f1': 0.7072081159108433, 'loss': 1.7987191677093506, 'normal_recall': np.float64(0.7585669781931464), 'attack_recall': np.float64(0.6656374863784962), 'tn': np.int64(6818), 'fp': np.int64(2170), 'fn': np.int64(3682), 'tp': np.int64(7330)}
+mlp 103 A training 0.1
+Training epoch 1
+Validation loss 0.14155960083007812
+Training epoch 2
+Validation loss 0.13392841815948486
+Training epoch 3
+Validation loss 0.12863139808177948
+Training epoch 4
+Validation loss 0.1318758726119995
+Training epoch 5
+Validation loss 0.1263347715139389
+Training epoch 6
+Validation loss 0.13279008865356445
+Training epoch 7
+Validation loss 0.12370321154594421
+Training epoch 8
+Validation loss 0.12577353417873383
+Training epoch 9
+Validation loss 0.12738950550556183
+Training epoch 10
+Validation loss 0.12277905642986298
+Training epoch 11
+Validation loss 0.12375114858150482
+Training epoch 12
+Validation loss 0.1293322741985321
+Early stopping at epoch 12
+Best model weights saved to results/unsw_final/experiments/mlp_103/A_train_0.1.pt
+{'accuracy': np.float64(0.8383), 'balanced_accuracy': np.float64(0.8220361539484943), 'macro_f1': 0.8280725135061693, 'loss': 0.2841213345527649, 'normal_recall': np.float64(0.6613262127280819), 'attack_recall': np.float64(0.9827460951689067), 'tn': np.int64(5944), 'fp': np.int64(3044), 'fn': np.int64(190), 'tp': np.int64(10822)}
+mlp 103 A training 0.3
+Training epoch 1
+Validation loss 0.14582045376300812
+Training epoch 2
+Validation loss 0.1429462879896164
+Training epoch 3
+Validation loss 0.1369457244873047
+Training epoch 4
+Validation loss 0.13224491477012634
+Training epoch 5
+Validation loss 0.1293177455663681
+Training epoch 6
+Validation loss 0.13355238735675812
+Training epoch 7
+Validation loss 0.1299050748348236
+Training epoch 8
+Validation loss 0.12880189716815948
+Training epoch 9
+Validation loss 0.14037172496318817
+Training epoch 10
+Validation loss 0.13269957900047302
+Early stopping at epoch 10
+Best model weights saved to results/unsw_final/experiments/mlp_103/A_train_0.3.pt
+{'accuracy': np.float64(0.8305), 'balanced_accuracy': np.float64(0.8134397140248022), 'macro_f1': 0.8191130179622694, 'loss': 0.29368409514427185, 'normal_recall': np.float64(0.6448598130841121), 'attack_recall': np.float64(0.9820196149654922), 'tn': np.int64(5796), 'fp': np.int64(3192), 'fn': np.int64(198), 'tp': np.int64(10814)}
+mlp 103 A training 0.5
+Training epoch 1
+Validation loss 0.15237101912498474
+Training epoch 2
+Validation loss 0.15957829356193542
+Training epoch 3
+Validation loss 0.14107806980609894
+Training epoch 4
+Validation loss 0.13857156038284302
+Training epoch 5
+Validation loss 0.13417452573776245
+Training epoch 6
+Validation loss 0.14228835701942444
+Training epoch 7
+Validation loss 0.13237698376178741
+Training epoch 8
+Validation loss 0.13501134514808655
+Training epoch 9
+Validation loss 0.13773296773433685
+Training epoch 10
+Validation loss 0.1388557404279709
+Training epoch 11
+Validation loss 0.1290159970521927
+Training epoch 12
+Validation loss 0.1327512413263321
+Training epoch 13
+Validation loss 0.12866081297397614
+Training epoch 14
+Validation loss 0.13629788160324097
+Training epoch 15
+Validation loss 0.13311783969402313
+Training epoch 16
+Validation loss 0.13155820965766907
+Early stopping at epoch 16
+Best model weights saved to results/unsw_final/experiments/mlp_103/A_train_0.5.pt
+{'accuracy': np.float64(0.8257), 'balanced_accuracy': np.float64(0.8068927436202219), 'macro_f1': 0.8122664943352789, 'loss': 0.31230422854423523, 'normal_recall': np.float64(0.6210502892745884), 'attack_recall': np.float64(0.9927351979658554), 'tn': np.int64(5582), 'fp': np.int64(3406), 'fn': np.int64(80), 'tp': np.int64(10932)}
+mlp 103 B clean 0.0
+{'accuracy': np.float64(0.84325), 'balanced_accuracy': np.float64(0.8288011371177229), 'macro_f1': 0.8347616702344134, 'loss': 0.2701813876628876, 'normal_recall': np.float64(0.6860258121940365), 'attack_recall': np.float64(0.9715764620414093), 'tn': np.int64(6166), 'fp': np.int64(2822), 'fn': np.int64(313), 'tp': np.int64(10699)}
+mlp 103 B inference 0.1
+{'accuracy': np.float64(0.8238), 'balanced_accuracy': np.float64(0.8131528561874726), 'macro_f1': 0.8173797570850203, 'loss': 0.4531462788581848, 'normal_recall': np.float64(0.7079439252336449), 'attack_recall': np.float64(0.9183617871413003), 'tn': np.int64(6363), 'fp': np.int64(2625), 'fn': np.int64(899), 'tp': np.int64(10113)}
+mlp 103 B inference 0.3
+{'accuracy': np.float64(0.7728), 'balanced_accuracy': np.float64(0.7696924389317734), 'macro_f1': 0.7700884321654217, 'loss': 0.9410660266876221, 'normal_recall': np.float64(0.7389853137516689), 'attack_recall': np.float64(0.800399564111878), 'tn': np.int64(6642), 'fp': np.int64(2346), 'fn': np.int64(2198), 'tp': np.int64(8814)}
+mlp 103 B inference 0.5
+{'accuracy': np.float64(0.71945), 'balanced_accuracy': np.float64(0.7245478735743391), 'macro_f1': 0.7193021557436856, 'loss': 1.4935320615768433, 'normal_recall': np.float64(0.7749221183800623), 'attack_recall': np.float64(0.6741736287686161), 'tn': np.int64(6965), 'fp': np.int64(2023), 'fn': np.int64(3588), 'tp': np.int64(7424)}
+mlp 103 B training 0.1
+Training epoch 1
+Validation loss 0.14002229273319244
+Training epoch 2
+Validation loss 0.133195698261261
+Training epoch 3
+Validation loss 0.12925811111927032
+Training epoch 4
+Validation loss 0.12927524745464325
+Training epoch 5
+Validation loss 0.1272478550672531
+Training epoch 6
+Validation loss 0.1343589425086975
+Training epoch 7
+Validation loss 0.12505269050598145
+Training epoch 8
+Validation loss 0.12623921036720276
+Training epoch 9
+Validation loss 0.12768679857254028
+Training epoch 10
+Validation loss 0.12413952499628067
+Training epoch 11
+Validation loss 0.12418317794799805
+Training epoch 12
+Validation loss 0.1260118931531906
+Early stopping at epoch 12
+Best model weights saved to results/unsw_final/experiments/mlp_103/B_train_0.1.pt
+{'accuracy': np.float64(0.83735), 'balanced_accuracy': np.float64(0.8208973913799745), 'macro_f1': 0.8269047538832099, 'loss': 0.28338685631752014, 'normal_recall': np.float64(0.6583222073876279), 'attack_recall': np.float64(0.9834725753723211), 'tn': np.int64(5917), 'fp': np.int64(3071), 'fn': np.int64(182), 'tp': np.int64(10830)}
+mlp 103 B training 0.3
+Training epoch 1
+Validation loss 0.14302292466163635
+Training epoch 2
+Validation loss 0.1385173350572586
+Training epoch 3
+Validation loss 0.13672120869159698
+Training epoch 4
+Validation loss 0.1312958151102066
+Training epoch 5
+Validation loss 0.13030113279819489
+Training epoch 6
+Validation loss 0.13321244716644287
+Training epoch 7
+Validation loss 0.1292206346988678
+Training epoch 8
+Validation loss 0.12975354492664337
+Training epoch 9
+Validation loss 0.1287001669406891
+Training epoch 10
+Validation loss 0.13438262045383453
+Training epoch 11
+Validation loss 0.1269964724779129
+Training epoch 12
+Validation loss 0.12889966368675232
+Training epoch 13
+Validation loss 0.12751926481723785
+Training epoch 14
+Validation loss 0.1266523003578186
+Training epoch 15
+Validation loss 0.12726028263568878
+Training epoch 16
+Validation loss 0.12816254794597626
+Early stopping at epoch 16
+Best model weights saved to results/unsw_final/experiments/mlp_103/B_train_0.3.pt
+{'accuracy': np.float64(0.84565), 'balanced_accuracy': np.float64(0.8308067575591365), 'macro_f1': 0.8369693408487457, 'loss': 0.2752809226512909, 'normal_recall': np.float64(0.6841344014241211), 'attack_recall': np.float64(0.9774791136941519), 'tn': np.int64(6149), 'fp': np.int64(2839), 'fn': np.int64(248), 'tp': np.int64(10764)}
+mlp 103 B training 0.5
+Training epoch 1
+Validation loss 0.15097710490226746
+Training epoch 2
+Validation loss 0.15339921414852142
+Training epoch 3
+Validation loss 0.13947562873363495
+Training epoch 4
+Validation loss 0.1365327686071396
+Training epoch 5
+Validation loss 0.135079488158226
+Training epoch 6
+Validation loss 0.14102132618427277
+Training epoch 7
+Validation loss 0.13354232907295227
+Training epoch 8
+Validation loss 0.13677333295345306
+Training epoch 9
+Validation loss 0.13340681791305542
+Training epoch 10
+Validation loss 0.18358178436756134
+Training epoch 11
+Validation loss 0.13014230132102966
+Training epoch 12
+Validation loss 0.13074854016304016
+Training epoch 13
+Validation loss 0.1314537227153778
+Training epoch 14
+Validation loss 0.13151195645332336
+Training epoch 15
+Validation loss 0.13298429548740387
+Training epoch 16
+Validation loss 0.13041701912879944
+Early stopping at epoch 16
+Best model weights saved to results/unsw_final/experiments/mlp_103/B_train_0.5.pt
+{'accuracy': np.float64(0.8401), 'balanced_accuracy': np.float64(0.8248772508721722), 'macro_f1': 0.8308457019876392, 'loss': 0.297186940908432, 'normal_recall': np.float64(0.6744548286604362), 'attack_recall': np.float64(0.9752996730839084), 'tn': np.int64(6062), 'fp': np.int64(2926), 'fn': np.int64(272), 'tp': np.int64(10740)}
+wandb: setting up run gin5kehz
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/experiments/mlp_103/wandb/run-20261218_162723-gin5kehz
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run mlp-eval-103
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/gin5kehz
+wandb: updating run metadata; uploading artifact run-gin5kehz-scores
+wandb: uploading artifact run-gin5kehz-scores
+wandb: 
+wandb: Run summary:
+wandb:              A/clean/0.0/accuracy 0.84325
+wandb:         A/clean/0.0/attack_recall 0.97158
+wandb:     A/clean/0.0/balanced_accuracy 0.8288
+wandb:                  A/clean/0.0/loss 0.27018
+wandb:              A/clean/0.0/macro_f1 0.83476
+wandb:         A/clean/0.0/normal_recall 0.68603
+wandb:          A/inference/0.1/accuracy 0.8193
+wandb:     A/inference/0.1/attack_recall 0.92472
+wandb: A/inference/0.1/balanced_accuracy 0.80743
+wandb:              A/inference/0.1/loss 0.48265
+wandb:                               +74 ...
+wandb: 
+wandb: 🚀 View run mlp-eval-103 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/gin5kehz
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 1 media file(s), 2 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/experiments/mlp_103/wandb/run-20261218_162723-gin5kehz/logs
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+ft 101 A clean 0.0
+{'accuracy': np.float64(0.8592), 'balanced_accuracy': np.float64(0.844645223376497), 'macro_f1': 0.8513861058527159, 'loss': 0.27041974663734436, 'normal_recall': np.float64(0.7008233199821985), 'attack_recall': np.float64(0.9884671267707955), 'tn': np.int64(6299), 'fp': np.int64(2689), 'fn': np.int64(127), 'tp': np.int64(10885)}
+ft 101 A inference 0.1
+{'accuracy': np.float64(0.8272), 'balanced_accuracy': np.float64(0.812886690265149), 'macro_f1': 0.8180972805006569, 'loss': 0.506083071231842, 'normal_recall': np.float64(0.6714508233199822), 'attack_recall': np.float64(0.954322557210316), 'tn': np.int64(6035), 'fp': np.int64(2953), 'fn': np.int64(503), 'tp': np.int64(10509)}
+ft 101 A inference 0.3
+{'accuracy': np.float64(0.7655), 'balanced_accuracy': np.float64(0.7571431966195876), 'macro_f1': 0.7594021336936987, 'loss': 1.0981552600860596, 'normal_recall': np.float64(0.67456608811749), 'attack_recall': np.float64(0.8397203051216854), 'tn': np.int64(6063), 'fp': np.int64(2925), 'fn': np.int64(1765), 'tp': np.int64(9247)}
+ft 101 A inference 0.5
+{'accuracy': np.float64(0.69735), 'balanced_accuracy': np.float64(0.7007059378198255), 'macro_f1': 0.6969180893346825, 'loss': 1.9032597541809082, 'normal_recall': np.float64(0.7338673787271918), 'attack_recall': np.float64(0.6675444969124591), 'tn': np.int64(6596), 'fp': np.int64(2392), 'fn': np.int64(3661), 'tp': np.int64(7351)}
+ft 101 A training 0.1
+Training epoch 1
+Validation loss 0.1637279987335205
+Training epoch 2
+Validation loss 0.14695315062999725
+Training epoch 3
+Validation loss 0.13399292528629303
+Training epoch 4
+Validation loss 0.14022934436798096
+Training epoch 5
+Validation loss 0.1355580985546112
+Training epoch 6
+Validation loss 0.1308365762233734
+Training epoch 7
+Validation loss 0.13032858073711395
+Training epoch 8
+Validation loss 0.12959739565849304
+Training epoch 9
+Validation loss 0.12383464723825455
+Training epoch 10
+Validation loss 0.12784802913665771
+Training epoch 11
+Validation loss 0.12217775732278824
+Training epoch 12
+Validation loss 0.12411730736494064
+Training epoch 13
+Validation loss 0.12455535680055618
+Training epoch 14
+Validation loss 0.12422985583543777
+Training epoch 15
+Validation loss 0.12204514443874359
+Training epoch 16
+Validation loss 0.12208562344312668
+Early stopping at epoch 16
+Best model weights saved to results/unsw_final/experiments/ft_101/A_train_0.1.pt
+{'accuracy': np.float64(0.86395), 'balanced_accuracy': np.float64(0.8511672381999908), 'macro_f1': 0.8575191253672485, 'loss': 0.24364420771598816, 'normal_recall': np.float64(0.72485536270583), 'attack_recall': np.float64(0.9774791136941519), 'tn': np.int64(6515), 'fp': np.int64(2473), 'fn': np.int64(248), 'tp': np.int64(10764)}
+ft 101 A training 0.3
+Training epoch 1
+Validation loss 0.16227565705776215
+Training epoch 2
+Validation loss 0.1431398242712021
+Training epoch 3
+Validation loss 0.13417750597000122
+Training epoch 4
+Validation loss 0.14383310079574585
+Training epoch 5
+Validation loss 0.13931973278522491
+Training epoch 6
+Validation loss 0.13227833807468414
+Training epoch 7
+Validation loss 0.13508811593055725
+Training epoch 8
+Validation loss 0.1314813792705536
+Training epoch 9
+Validation loss 0.12272187322378159
+Training epoch 10
+Validation loss 0.12763193249702454
+Training epoch 11
+Validation loss 0.1221831664443016
+Training epoch 12
+Validation loss 0.12600208818912506
+Training epoch 13
+Validation loss 0.12229146808385849
+Training epoch 14
+Validation loss 0.12087874859571457
+Training epoch 15
+Validation loss 0.12132856249809265
+Training epoch 16
+Validation loss 0.12384966760873795
+Training epoch 17
+Validation loss 0.13364151120185852
+Training epoch 18
+Validation loss 0.1214873418211937
+Training epoch 19
+Validation loss 0.12122370302677155
+Early stopping at epoch 19
+Best model weights saved to results/unsw_final/experiments/ft_101/A_train_0.3.pt
+{'accuracy': np.float64(0.86035), 'balanced_accuracy': np.float64(0.8473868414939498), 'macro_f1': 0.8536574903232588, 'loss': 0.2535260319709778, 'normal_recall': np.float64(0.7192923898531375), 'attack_recall': np.float64(0.9754812931347621), 'tn': np.int64(6465), 'fp': np.int64(2523), 'fn': np.int64(270), 'tp': np.int64(10742)}
+ft 101 A training 0.5
+Training epoch 1
+Validation loss 0.15894874930381775
+Training epoch 2
+Validation loss 0.15094733238220215
+Training epoch 3
+Validation loss 0.14026004076004028
+Training epoch 4
+Validation loss 0.13408087193965912
+Training epoch 5
+Validation loss 0.13793295621871948
+Training epoch 6
+Validation loss 0.1316850781440735
+Training epoch 7
+Validation loss 0.13330085575580597
+Training epoch 8
+Validation loss 0.13115043938159943
+Training epoch 9
+Validation loss 0.12779860198497772
+Training epoch 10
+Validation loss 0.13312695920467377
+Training epoch 11
+Validation loss 0.12758639454841614
+Training epoch 12
+Validation loss 0.12716034054756165
+Training epoch 13
+Validation loss 0.12828730046749115
+Training epoch 14
+Validation loss 0.12798459827899933
+Early stopping at epoch 14
+Best model weights saved to results/unsw_final/experiments/ft_101/A_train_0.5.pt
+{'accuracy': np.float64(0.852), 'balanced_accuracy': np.float64(0.8377081376290395), 'macro_f1': 0.8440338741564128, 'loss': 0.24741224944591522, 'normal_recall': np.float64(0.6964842011570983), 'attack_recall': np.float64(0.9789320741009807), 'tn': np.int64(6260), 'fp': np.int64(2728), 'fn': np.int64(232), 'tp': np.int64(10780)}
+ft 101 B clean 0.0
+{'accuracy': np.float64(0.8592), 'balanced_accuracy': np.float64(0.844645223376497), 'macro_f1': 0.8513861058527159, 'loss': 0.27041974663734436, 'normal_recall': np.float64(0.7008233199821985), 'attack_recall': np.float64(0.9884671267707955), 'tn': np.int64(6299), 'fp': np.int64(2689), 'fn': np.int64(127), 'tp': np.int64(10885)}
+ft 101 B inference 0.1
+{'accuracy': np.float64(0.8226), 'balanced_accuracy': np.float64(0.8076051597876557), 'macro_f1': 0.8127004686996563, 'loss': 0.5454238057136536, 'normal_recall': np.float64(0.6594348019581664), 'attack_recall': np.float64(0.955775517617145), 'tn': np.int64(5927), 'fp': np.int64(3061), 'fn': np.int64(487), 'tp': np.int64(10525)}
+ft 101 B inference 0.3
+{'accuracy': np.float64(0.7614), 'balanced_accuracy': np.float64(0.7524179634273636), 'macro_f1': 0.7547306329176018, 'loss': 1.189244031906128, 'normal_recall': np.float64(0.6636626613262128), 'attack_recall': np.float64(0.8411732655285143), 'tn': np.int64(5965), 'fp': np.int64(3023), 'fn': np.int64(1749), 'tp': np.int64(9263)}
+ft 101 B inference 0.5
+{'accuracy': np.float64(0.69675), 'balanced_accuracy': np.float64(0.6997623137505373), 'macro_f1': 0.6962381301136498, 'loss': 2.009899139404297, 'normal_recall': np.float64(0.7295282599020917), 'attack_recall': np.float64(0.669996367598983), 'tn': np.int64(6557), 'fp': np.int64(2431), 'fn': np.int64(3634), 'tp': np.int64(7378)}
+ft 101 B training 0.1
+Training epoch 1
+Validation loss 0.15299145877361298
+Training epoch 2
+Validation loss 0.1437162309885025
+Training epoch 3
+Validation loss 0.13282175362110138
+Training epoch 4
+Validation loss 0.13062120974063873
+Training epoch 5
+Validation loss 0.1328759342432022
+Training epoch 6
+Validation loss 0.12949606776237488
+Training epoch 7
+Validation loss 0.13106422126293182
+Training epoch 8
+Validation loss 0.13640129566192627
+Training epoch 9
+Validation loss 0.1325165331363678
+Training epoch 10
+Validation loss 0.12734580039978027
+Training epoch 11
+Validation loss 0.1249331682920456
+Training epoch 12
+Validation loss 0.1259370595216751
+Training epoch 13
+Validation loss 0.12724751234054565
+Training epoch 14
+Validation loss 0.1277579516172409
+Training epoch 15
+Validation loss 0.12535065412521362
+Training epoch 16
+Validation loss 0.12434666603803635
+Early stopping at epoch 16
+Best model weights saved to results/unsw_final/experiments/ft_101/B_train_0.1.pt
+{'accuracy': np.float64(0.84405), 'balanced_accuracy': np.float64(0.8273395281370438), 'macro_f1': 0.8337550623788823, 'loss': 0.2526302635669708, 'normal_recall': np.float64(0.6622162883845126), 'attack_recall': np.float64(0.992462767889575), 'tn': np.int64(5952), 'fp': np.int64(3036), 'fn': np.int64(83), 'tp': np.int64(10929)}
+ft 101 B training 0.3
+Training epoch 1
+Validation loss 0.16117942333221436
+Training epoch 2
+Validation loss 0.15687942504882812
+Training epoch 3
+Validation loss 0.1364148110151291
+Training epoch 4
+Validation loss 0.13814763724803925
+Training epoch 5
+Validation loss 0.136976420879364
+Training epoch 6
+Validation loss 0.13173553347587585
+Training epoch 7
+Validation loss 0.13612475991249084
+Training epoch 8
+Validation loss 0.13294607400894165
+Training epoch 9
+Validation loss 0.12528634071350098
+Training epoch 10
+Validation loss 0.12948018312454224
+Training epoch 11
+Validation loss 0.126892551779747
+Training epoch 12
+Validation loss 0.1284678727388382
+Training epoch 13
+Validation loss 0.12414123862981796
+Training epoch 14
+Validation loss 0.12220440804958344
+Training epoch 15
+Validation loss 0.12195413559675217
+Training epoch 16
+Validation loss 0.12452956289052963
+Training epoch 17
+Validation loss 0.1281348317861557
+Training epoch 18
+Validation loss 0.12139353156089783
+Training epoch 19
+Validation loss 0.12113019824028015
+Training epoch 20
+Validation loss 0.12233183532953262
+Training epoch 21
+Validation loss 0.1222662627696991
+Training epoch 22
+Validation loss 0.1208593025803566
+Training epoch 23
+Validation loss 0.12348181009292603
+Training epoch 24
+Validation loss 0.12312758713960648
+Early stopping at epoch 24
+Best model weights saved to results/unsw_final/experiments/ft_101/B_train_0.3.pt
+{'accuracy': np.float64(0.8827), 'balanced_accuracy': np.float64(0.8720283863975877), 'macro_f1': 0.8781273769642103, 'loss': 0.22971583902835846, 'normal_recall': np.float64(0.7665776591010236), 'attack_recall': np.float64(0.9774791136941519), 'tn': np.int64(6890), 'fp': np.int64(2098), 'fn': np.int64(248), 'tp': np.int64(10764)}
+ft 101 B training 0.5
+Training epoch 1
+Validation loss 0.16955207288265228
+Training epoch 2
+Validation loss 0.17243508994579315
+Training epoch 3
+Validation loss 0.14754971861839294
+Training epoch 4
+Validation loss 0.13890929520130157
+Training epoch 5
+Validation loss 0.13499152660369873
+Training epoch 6
+Validation loss 0.1328059583902359
+Training epoch 7
+Validation loss 0.13269926607608795
+Training epoch 8
+Validation loss 0.13317900896072388
+Training epoch 9
+Validation loss 0.13174012303352356
+Training epoch 10
+Validation loss 0.13126984238624573
+Training epoch 11
+Validation loss 0.13290148973464966
+Training epoch 12
+Validation loss 0.13508926331996918
+Training epoch 13
+Validation loss 0.12842623889446259
+Training epoch 14
+Validation loss 0.13044607639312744
+Training epoch 15
+Validation loss 0.13080163300037384
+Training epoch 16
+Validation loss 0.13061277568340302
+Training epoch 17
+Validation loss 0.14020532369613647
+Training epoch 18
+Validation loss 0.12974309921264648
+Early stopping at epoch 18
+Best model weights saved to results/unsw_final/experiments/ft_101/B_train_0.5.pt
+{'accuracy': np.float64(0.83385), 'balanced_accuracy': np.float64(0.8161853331180081), 'macro_f1': 0.8220851830176608, 'loss': 0.26946282386779785, 'normal_recall': np.float64(0.6416332888295505), 'attack_recall': np.float64(0.9907373774064657), 'tn': np.int64(5767), 'fp': np.int64(3221), 'fn': np.int64(102), 'tp': np.int64(10910)}
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/Kerem2001/.netrc.
+wandb: Currently logged in as: cankeremakbulut (cankeremakbulut-personal) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/experiments/ft_101/wandb/run-20261218_164549-d15bi6il
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run ft-eval-101
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/d15bi6il
+wandb: updating run metadata; uploading artifact run-d15bi6il-scores
+wandb: uploading artifact run-d15bi6il-scores
+wandb: uploading history steps 0-0, summary
+wandb: 
+wandb: Run summary:
+wandb:              A/clean/0.0/accuracy 0.8592
+wandb:         A/clean/0.0/attack_recall 0.98847
+wandb:     A/clean/0.0/balanced_accuracy 0.84465
+wandb:                  A/clean/0.0/loss 0.27042
+wandb:              A/clean/0.0/macro_f1 0.85139
+wandb:         A/clean/0.0/normal_recall 0.70082
+wandb:          A/inference/0.1/accuracy 0.8272
+wandb:     A/inference/0.1/attack_recall 0.95432
+wandb: A/inference/0.1/balanced_accuracy 0.81289
+wandb:              A/inference/0.1/loss 0.50608
+wandb:                               +74 ...
+wandb: 
+wandb: 🚀 View run ft-eval-101 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/d15bi6il
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 1 media file(s), 2 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/experiments/ft_101/wandb/run-20261218_164549-d15bi6il/logs
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+ft 102 A clean 0.0
+Training epoch 1
+Validation loss 0.1403246819972992
+Training epoch 2
+Validation loss 0.12611418962478638
+Training epoch 3
+Validation loss 0.12826581299304962
+Training epoch 4
+Validation loss 0.1162923127412796
+Training epoch 5
+Validation loss 0.11501677334308624
+Training epoch 6
+Validation loss 0.11740424484014511
+Training epoch 7
+Validation loss 0.11536860466003418
+Training epoch 8
+Validation loss 0.11258696019649506
+Training epoch 9
+Validation loss 0.11566177010536194
+Training epoch 10
+Validation loss 0.11400336772203445
+Training epoch 11
+Validation loss 0.11490464955568314
+Training epoch 12
+Validation loss 0.1115122064948082
+Training epoch 13
+Validation loss 0.11434756219387054
+Training epoch 14
+Validation loss 0.10996165871620178
+Training epoch 15
+Validation loss 0.10942962765693665
+Training epoch 16
+Validation loss 0.10817695409059525
+Training epoch 17
+Validation loss 0.10971996933221817
+Training epoch 18
+Validation loss 0.1136348620057106
+Training epoch 19
+Validation loss 0.11204537004232407
+Training epoch 20
+Validation loss 0.10924430936574936
+Training epoch 21
+Validation loss 0.10992123931646347
+Early stopping at epoch 21
+Best model weights saved to results/unsw_final/experiments/ft_102/A_clean.pt
+{'accuracy': np.float64(0.8779), 'balanced_accuracy': np.float64(0.8663607415529703), 'macro_f1': 0.8727219615628454, 'loss': 0.24370136857032776, 'normal_recall': np.float64(0.7523364485981309), 'attack_recall': np.float64(0.9803850345078097), 'tn': np.int64(6762), 'fp': np.int64(2226), 'fn': np.int64(216), 'tp': np.int64(10796)}
+ft 102 A inference 0.1
+{'accuracy': np.float64(0.8491), 'balanced_accuracy': np.float64(0.8369968934646042), 'macro_f1': 0.8425273284742492, 'loss': 0.4130661189556122, 'normal_recall': np.float64(0.7174009790832221), 'attack_recall': np.float64(0.9565928078459862), 'tn': np.int64(6448), 'fp': np.int64(2540), 'fn': np.int64(478), 'tp': np.int64(10534)}
+ft 102 A inference 0.3
+{'accuracy': np.float64(0.78445), 'balanced_accuracy': np.float64(0.7761103475578932), 'macro_f1': 0.7787177036890898, 'loss': 0.9405881762504578, 'normal_recall': np.float64(0.6937027147307521), 'attack_recall': np.float64(0.8585179803850345), 'tn': np.int64(6235), 'fp': np.int64(2753), 'fn': np.int64(1558), 'tp': np.int64(9454)}
+ft 102 A inference 0.5
+{'accuracy': np.float64(0.70725), 'balanced_accuracy': np.float64(0.7093075911361655), 'macro_f1': 0.7064730039549516, 'loss': 1.736590027809143, 'normal_recall': np.float64(0.7296395193591455), 'attack_recall': np.float64(0.6889756629131856), 'tn': np.int64(6558), 'fp': np.int64(2430), 'fn': np.int64(3425), 'tp': np.int64(7587)}
+ft 102 A training 0.1
+Training epoch 1
+Validation loss 0.16509385406970978
+Training epoch 2
+Validation loss 0.14124314486980438
+Training epoch 3
+Validation loss 0.1313886046409607
+Training epoch 4
+Validation loss 0.12473132461309433
+Training epoch 5
+Validation loss 0.11721362173557281
+Training epoch 6
+Validation loss 0.11808197945356369
+Training epoch 7
+Validation loss 0.11893250793218613
+Training epoch 8
+Validation loss 0.11723019927740097
+Training epoch 9
+Validation loss 0.11750543117523193
+Training epoch 10
+Validation loss 0.11652085930109024
+Early stopping at epoch 10
+Best model weights saved to results/unsw_final/experiments/ft_102/A_train_0.1.pt
+{'accuracy': np.float64(0.8442), 'balanced_accuracy': np.float64(0.828375518166774), 'macro_f1': 0.8346605696106806, 'loss': 0.2922987639904022, 'normal_recall': np.float64(0.6720071206052515), 'attack_recall': np.float64(0.9847439157282964), 'tn': np.int64(6040), 'fp': np.int64(2948), 'fn': np.int64(168), 'tp': np.int64(10844)}
+ft 102 A training 0.3
+Training epoch 1
+Validation loss 0.15008525550365448
+Training epoch 2
+Validation loss 0.12890832126140594
+Training epoch 3
+Validation loss 0.1366373598575592
+Training epoch 4
+Validation loss 0.1224377453327179
+Training epoch 5
+Validation loss 0.1227850615978241
+Training epoch 6
+Validation loss 0.11923053860664368
+Training epoch 7
+Validation loss 0.12153323739767075
+Training epoch 8
+Validation loss 0.12127568572759628
+Training epoch 9
+Validation loss 0.12016744166612625
+Training epoch 10
+Validation loss 0.11447066813707352
+Training epoch 11
+Validation loss 0.11470704525709152
+Training epoch 12
+Validation loss 0.11800174415111542
+Training epoch 13
+Validation loss 0.11812226474285126
+Training epoch 14
+Validation loss 0.11368115246295929
+Training epoch 15
+Validation loss 0.11582814902067184
+Early stopping at epoch 15
+Best model weights saved to results/unsw_final/experiments/ft_102/A_train_0.3.pt
+{'accuracy': np.float64(0.84695), 'balanced_accuracy': np.float64(0.83153740039389), 'macro_f1': 0.837886458445354, 'loss': 0.2659951448440552, 'normal_recall': np.float64(0.6792389853137517), 'attack_recall': np.float64(0.9838358154740283), 'tn': np.int64(6105), 'fp': np.int64(2883), 'fn': np.int64(178), 'tp': np.int64(10834)}
+ft 102 A training 0.5
+Training epoch 1
+Validation loss 0.172249898314476
+Training epoch 2
+Validation loss 0.13746292889118195
+Training epoch 3
+Validation loss 0.14056774973869324
+Training epoch 4
+Validation loss 0.13101644814014435
+Training epoch 5
+Validation loss 0.12797583639621735
+Training epoch 6
+Validation loss 0.12361437827348709
+Training epoch 7
+Validation loss 0.12528294324874878
+Training epoch 8
+Validation loss 0.12286486476659775
+Training epoch 9
+Validation loss 0.12523683905601501
+Training epoch 10
+Validation loss 0.11953724175691605
+Training epoch 11
+Validation loss 0.11981417238712311
+Training epoch 12
+Validation loss 0.11792696267366409
+Training epoch 13
+Validation loss 0.1180020272731781
+Training epoch 14
+Validation loss 0.11306965351104736
+Training epoch 15
+Validation loss 0.11573553830385208
+Training epoch 16
+Validation loss 0.11393508315086365
+Training epoch 17
+Validation loss 0.11598557233810425
+Training epoch 18
+Validation loss 0.11466149985790253
+Training epoch 19
+Validation loss 0.11583729088306427
+Early stopping at epoch 19
+Best model weights saved to results/unsw_final/experiments/ft_102/A_train_0.5.pt
+{'accuracy': np.float64(0.8496), 'balanced_accuracy': np.float64(0.8363262248522509), 'macro_f1': 0.842253817048578, 'loss': 0.2530805170536041, 'normal_recall': np.float64(0.7051624388072987), 'attack_recall': np.float64(0.9674900108972031), 'tn': np.int64(6338), 'fp': np.int64(2650), 'fn': np.int64(358), 'tp': np.int64(10654)}
+ft 102 B clean 0.0
+{'accuracy': np.float64(0.8779), 'balanced_accuracy': np.float64(0.8663607415529703), 'macro_f1': 0.8727219615628454, 'loss': 0.24370136857032776, 'normal_recall': np.float64(0.7523364485981309), 'attack_recall': np.float64(0.9803850345078097), 'tn': np.int64(6762), 'fp': np.int64(2226), 'fn': np.int64(216), 'tp': np.int64(10796)}
+ft 102 B inference 0.1
+{'accuracy': np.float64(0.8482), 'balanced_accuracy': np.float64(0.8358319628981031), 'macro_f1': 0.8414180460998366, 'loss': 0.39632895588874817, 'normal_recall': np.float64(0.7136181575433912), 'attack_recall': np.float64(0.9580457682528151), 'tn': np.int64(6414), 'fp': np.int64(2574), 'fn': np.int64(462), 'tp': np.int64(10550)}
+ft 102 B inference 0.3
+{'accuracy': np.float64(0.7857), 'balanced_accuracy': np.float64(0.7757219902195138), 'macro_f1': 0.7787609683018151, 'loss': 0.8134468197822571, 'normal_recall': np.float64(0.6771250556297286), 'attack_recall': np.float64(0.874318924809299), 'tn': np.int64(6086), 'fp': np.int64(2902), 'fn': np.int64(1384), 'tp': np.int64(9628)}
+ft 102 B inference 0.5
+{'accuracy': np.float64(0.7127), 'balanced_accuracy': np.float64(0.7094817952370122), 'macro_f1': 0.7095829655863193, 'loss': 1.2651185989379883, 'normal_recall': np.float64(0.6776813529149978), 'attack_recall': np.float64(0.7412822375590266), 'tn': np.int64(6091), 'fp': np.int64(2897), 'fn': np.int64(2849), 'tp': np.int64(8163)}
+ft 102 B training 0.1
+Training epoch 1
+Validation loss 0.15769365429878235
+Training epoch 2
+Validation loss 0.14018943905830383
+Training epoch 3
+Validation loss 0.12866336107254028
+Training epoch 4
+Validation loss 0.12382245808839798
+Training epoch 5
+Validation loss 0.12532572448253632
+Training epoch 6
+Validation loss 0.12061164528131485
+Training epoch 7
+Validation loss 0.12052929401397705
+Training epoch 8
+Validation loss 0.12051694095134735
+Training epoch 9
+Validation loss 0.11893056333065033
+Training epoch 10
+Validation loss 0.11928147077560425
+Training epoch 11
+Validation loss 0.12087446451187134
+Training epoch 12
+Validation loss 0.11911832541227341
+Training epoch 13
+Validation loss 0.11969846487045288
+Training epoch 14
+Validation loss 0.11977237462997437
+Early stopping at epoch 14
+Best model weights saved to results/unsw_final/experiments/ft_102/B_train_0.1.pt
+{'accuracy': np.float64(0.82595), 'balanced_accuracy': np.float64(0.8073447124316864), 'macro_f1': 0.8127454046849513, 'loss': 0.2899066209793091, 'normal_recall': np.float64(0.6234979973297731), 'attack_recall': np.float64(0.9911914275335997), 'tn': np.int64(5604), 'fp': np.int64(3384), 'fn': np.int64(97), 'tp': np.int64(10915)}
+ft 102 B training 0.3
+Training epoch 1
+Validation loss 0.1761503964662552
+Training epoch 2
+Validation loss 0.1428467184305191
+Training epoch 3
+Validation loss 0.14755643904209137
+Training epoch 4
+Validation loss 0.12606695294380188
+Training epoch 5
+Validation loss 0.12793931365013123
+Training epoch 6
+Validation loss 0.12372346222400665
+Training epoch 7
+Validation loss 0.12322758883237839
+Training epoch 8
+Validation loss 0.12136703729629517
+Training epoch 9
+Validation loss 0.12055975198745728
+Training epoch 10
+Validation loss 0.11683549731969833
+Training epoch 11
+Validation loss 0.11543690413236618
+Training epoch 12
+Validation loss 0.12423515319824219
+Training epoch 13
+Validation loss 0.11791669577360153
+Training epoch 14
+Validation loss 0.11888868361711502
+Training epoch 15
+Validation loss 0.12126950919628143
+Training epoch 16
+Validation loss 0.11208867281675339
+Training epoch 17
+Validation loss 0.11309753358364105
+Training epoch 18
+Validation loss 0.11364467442035675
+Training epoch 19
+Validation loss 0.1157926395535469
+Training epoch 20
+Validation loss 0.11439643800258636
+Training epoch 21
+Validation loss 0.11318371444940567
+Early stopping at epoch 21
+Best model weights saved to results/unsw_final/experiments/ft_102/B_train_0.3.pt
+{'accuracy': np.float64(0.85545), 'balanced_accuracy': np.float64(0.8413727687285675), 'macro_f1': 0.8477959533913935, 'loss': 0.2657507061958313, 'normal_recall': np.float64(0.7022696929238985), 'attack_recall': np.float64(0.9804758445332364), 'tn': np.int64(6312), 'fp': np.int64(2676), 'fn': np.int64(215), 'tp': np.int64(10797)}
+ft 102 B training 0.5
+Training epoch 1
+Validation loss 0.18087947368621826
+Training epoch 2
+Validation loss 0.14453864097595215
+Training epoch 3
+Validation loss 0.13603703677654266
+Training epoch 4
+Validation loss 0.13152913749217987
+Training epoch 5
+Validation loss 0.1314430832862854
+Training epoch 6
+Validation loss 0.1292608082294464
+Training epoch 7
+Validation loss 0.12455323338508606
+Training epoch 8
+Validation loss 0.12345178425312042
+Training epoch 9
+Validation loss 0.12856228649616241
+Training epoch 10
+Validation loss 0.12959977984428406
+Training epoch 11
+Validation loss 0.12140902131795883
+Training epoch 12
+Validation loss 0.12042784690856934
+Training epoch 13
+Validation loss 0.12209144234657288
+Training epoch 14
+Validation loss 0.12186087667942047
+Training epoch 15
+Validation loss 0.1190626248717308
+Training epoch 16
+Validation loss 0.11902019381523132
+Training epoch 17
+Validation loss 0.11811836063861847
+Training epoch 18
+Validation loss 0.1211065948009491
+Training epoch 19
+Validation loss 0.12294761091470718
+Training epoch 20
+Validation loss 0.1189495101571083
+Early stopping at epoch 20
+Best model weights saved to results/unsw_final/experiments/ft_102/B_train_0.5.pt
+{'accuracy': np.float64(0.8339), 'balanced_accuracy': np.float64(0.8166499514790759), 'macro_f1': 0.8225314327977662, 'loss': 0.2815493047237396, 'normal_recall': np.float64(0.6461949265687583), 'attack_recall': np.float64(0.9871049763893934), 'tn': np.int64(5808), 'fp': np.int64(3180), 'fn': np.int64(142), 'tp': np.int64(10870)}
+wandb: setting up run bsssf9l6
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/experiments/ft_102/wandb/run-20261218_170712-bsssf9l6
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run ft-eval-102
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/bsssf9l6
+wandb: updating run metadata; uploading artifact run-bsssf9l6-scores
+wandb: uploading artifact run-bsssf9l6-scores
+wandb: uploading history steps 0-0, summary
+wandb: 
+wandb: Run summary:
+wandb:              A/clean/0.0/accuracy 0.8779
+wandb:         A/clean/0.0/attack_recall 0.98039
+wandb:     A/clean/0.0/balanced_accuracy 0.86636
+wandb:                  A/clean/0.0/loss 0.2437
+wandb:              A/clean/0.0/macro_f1 0.87272
+wandb:         A/clean/0.0/normal_recall 0.75234
+wandb:          A/inference/0.1/accuracy 0.8491
+wandb:     A/inference/0.1/attack_recall 0.95659
+wandb: A/inference/0.1/balanced_accuracy 0.837
+wandb:              A/inference/0.1/loss 0.41307
+wandb:                               +74 ...
+wandb: 
+wandb: 🚀 View run ft-eval-102 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/bsssf9l6
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 1 media file(s), 2 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/experiments/ft_102/wandb/run-20261218_170712-bsssf9l6/logs
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+ft 103 A clean 0.0
+Training epoch 1
+Validation loss 0.15472246706485748
+Training epoch 2
+Validation loss 0.13844498991966248
+Training epoch 3
+Validation loss 0.12956778705120087
+Training epoch 4
+Validation loss 0.1318793147802353
+Training epoch 5
+Validation loss 0.12439240515232086
+Training epoch 6
+Validation loss 0.12761645019054413
+Training epoch 7
+Validation loss 0.12401428073644638
+Training epoch 8
+Validation loss 0.14119477570056915
+Training epoch 9
+Validation loss 0.12605486810207367
+Training epoch 10
+Validation loss 0.12569135427474976
+Early stopping at epoch 10
+Best model weights saved to results/unsw_final/experiments/ft_103/A_clean.pt
+{'accuracy': np.float64(0.82515), 'balanced_accuracy': np.float64(0.8063932884803744), 'macro_f1': 0.8117337107445237, 'loss': 0.2839851677417755, 'normal_recall': np.float64(0.6210502892745884), 'attack_recall': np.float64(0.9917362876861605), 'tn': np.int64(5582), 'fp': np.int64(3406), 'fn': np.int64(91), 'tp': np.int64(10921)}
+ft 103 A inference 0.1
+{'accuracy': np.float64(0.8131), 'balanced_accuracy': np.float64(0.797546747158216), 'macro_f1': 0.8022340756211184, 'loss': 0.38511189818382263, 'normal_recall': np.float64(0.6438584779706275), 'attack_recall': np.float64(0.9512350163458045), 'tn': np.int64(5787), 'fp': np.int64(3201), 'fn': np.int64(537), 'tp': np.int64(10475)}
+ft 103 A inference 0.3
+{'accuracy': np.float64(0.76545), 'balanced_accuracy': np.float64(0.7587541955686647), 'macro_f1': 0.7605570546459666, 'loss': 0.7805594801902771, 'normal_recall': np.float64(0.6925901201602136), 'attack_recall': np.float64(0.8249182709771159), 'tn': np.int64(6225), 'fp': np.int64(2763), 'fn': np.int64(1928), 'tp': np.int64(9084)}
+ft 103 A inference 0.5
+{'accuracy': np.float64(0.69745), 'balanced_accuracy': np.float64(0.7034653986725813), 'macro_f1': 0.6974082234228463, 'loss': 1.4317458868026733, 'normal_recall': np.float64(0.7629060970182465), 'attack_recall': np.float64(0.644024700326916), 'tn': np.int64(6857), 'fp': np.int64(2131), 'fn': np.int64(3920), 'tp': np.int64(7092)}
+ft 103 A training 0.1
+Training epoch 1
+Validation loss 0.1545126736164093
+Training epoch 2
+Validation loss 0.138160839676857
+Training epoch 3
+Validation loss 0.13408495485782623
+Training epoch 4
+Validation loss 0.13089701533317566
+Training epoch 5
+Validation loss 0.13278336822986603
+Training epoch 6
+Validation loss 0.1347898244857788
+Training epoch 7
+Validation loss 0.1278645396232605
+Training epoch 8
+Validation loss 0.13661068677902222
+Training epoch 9
+Validation loss 0.12924204766750336
+Training epoch 10
+Validation loss 0.12819476425647736
+Training epoch 11
+Validation loss 0.12756916880607605
+Training epoch 12
+Validation loss 0.12500381469726562
+Training epoch 13
+Validation loss 0.1274978518486023
+Training epoch 14
+Validation loss 0.13032123446464539
+Training epoch 15
+Validation loss 0.1251172572374344
+Training epoch 16
+Validation loss 0.1225108876824379
+Training epoch 17
+Validation loss 0.12783369421958923
+Training epoch 18
+Validation loss 0.12131213396787643
+Training epoch 19
+Validation loss 0.11980090290307999
+Training epoch 20
+Validation loss 0.11950622498989105
+Training epoch 21
+Validation loss 0.11884497106075287
+Training epoch 22
+Validation loss 0.12340019643306732
+Training epoch 23
+Validation loss 0.1196698471903801
+Training epoch 24
+Validation loss 0.11892525851726532
+Early stopping at epoch 24
+Best model weights saved to results/unsw_final/experiments/ft_103/A_train_0.1.pt
+{'accuracy': np.float64(0.8468), 'balanced_accuracy': np.float64(0.8338346677193678), 'macro_f1': 0.8395549009982, 'loss': 0.2775661051273346, 'normal_recall': np.float64(0.7057187360925679), 'attack_recall': np.float64(0.9619505993461678), 'tn': np.int64(6343), 'fp': np.int64(2645), 'fn': np.int64(419), 'tp': np.int64(10593)}
+ft 103 A training 0.3
+Training epoch 1
+Validation loss 0.16242197155952454
+Training epoch 2
+Validation loss 0.13800668716430664
+Training epoch 3
+Validation loss 0.1362917125225067
+Training epoch 4
+Validation loss 0.1332923322916031
+Training epoch 5
+Validation loss 0.1366582214832306
+Training epoch 6
+Validation loss 0.1369469314813614
+Training epoch 7
+Validation loss 0.13003726303577423
+Training epoch 8
+Validation loss 0.1380039006471634
+Training epoch 9
+Validation loss 0.13082610070705414
+Training epoch 10
+Validation loss 0.13130298256874084
+Training epoch 11
+Validation loss 0.13062410056591034
+Training epoch 12
+Validation loss 0.12952908873558044
+Early stopping at epoch 12
+Best model weights saved to results/unsw_final/experiments/ft_103/A_train_0.3.pt
+{'accuracy': np.float64(0.81935), 'balanced_accuracy': np.float64(0.7998277680973025), 'macro_f1': 0.80470400696324, 'loss': 0.3070002794265747, 'normal_recall': np.float64(0.6069203382287495), 'attack_recall': np.float64(0.9927351979658554), 'tn': np.int64(5455), 'fp': np.int64(3533), 'fn': np.int64(80), 'tp': np.int64(10932)}
+ft 103 A training 0.5
+Training epoch 1
+Validation loss 0.16011789441108704
+Training epoch 2
+Validation loss 0.14474815130233765
+Training epoch 3
+Validation loss 0.14354538917541504
+Training epoch 4
+Validation loss 0.1365143358707428
+Training epoch 5
+Validation loss 0.1363268494606018
+Training epoch 6
+Validation loss 0.14062590897083282
+Training epoch 7
+Validation loss 0.1341889649629593
+Training epoch 8
+Validation loss 0.15660323202610016
+Training epoch 9
+Validation loss 0.12839648127555847
+Training epoch 10
+Validation loss 0.12616920471191406
+Training epoch 11
+Validation loss 0.12962058186531067
+Training epoch 12
+Validation loss 0.12650080025196075
+Training epoch 13
+Validation loss 0.12388444691896439
+Training epoch 14
+Validation loss 0.12505026161670685
+Training epoch 15
+Validation loss 0.122841477394104
+Training epoch 16
+Validation loss 0.1225462406873703
+Training epoch 17
+Validation loss 0.12207753956317902
+Training epoch 18
+Validation loss 0.12201005965471268
+Training epoch 19
+Validation loss 0.12455053627490997
+Training epoch 20
+Validation loss 0.12185265123844147
+Early stopping at epoch 20
+Best model weights saved to results/unsw_final/experiments/ft_103/A_train_0.5.pt
+{'accuracy': np.float64(0.8316), 'balanced_accuracy': np.float64(0.81351839988128), 'macro_f1': 0.819289843423878, 'loss': 0.2716830372810364, 'normal_recall': np.float64(0.6348464619492656), 'attack_recall': np.float64(0.9921903378132946), 'tn': np.int64(5706), 'fp': np.int64(3282), 'fn': np.int64(86), 'tp': np.int64(10926)}
+ft 103 B clean 0.0
+{'accuracy': np.float64(0.82515), 'balanced_accuracy': np.float64(0.8063932884803744), 'macro_f1': 0.8117337107445237, 'loss': 0.2839851677417755, 'normal_recall': np.float64(0.6210502892745884), 'attack_recall': np.float64(0.9917362876861605), 'tn': np.int64(5582), 'fp': np.int64(3406), 'fn': np.int64(91), 'tp': np.int64(10921)}
+ft 103 B inference 0.1
+{'accuracy': np.float64(0.8219), 'balanced_accuracy': np.float64(0.8036873558335277), 'macro_f1': 0.8088486257241173, 'loss': 0.33579179644584656, 'normal_recall': np.float64(0.6237205162438807), 'attack_recall': np.float64(0.9836541954231747), 'tn': np.int64(5606), 'fp': np.int64(3382), 'fn': np.int64(180), 'tp': np.int64(10832)}
+ft 103 B inference 0.3
+{'accuracy': np.float64(0.8072), 'balanced_accuracy': np.float64(0.7904507539697359), 'macro_f1': 0.7948346319779702, 'loss': 0.4565700590610504, 'normal_recall': np.float64(0.6249443702714731), 'attack_recall': np.float64(0.9559571376679985), 'tn': np.int64(5617), 'fp': np.int64(3371), 'fn': np.int64(485), 'tp': np.int64(10527)}
+ft 103 B inference 0.5
+{'accuracy': np.float64(0.77795), 'balanced_accuracy': np.float64(0.7645432033444601), 'macro_f1': 0.7677211301836215, 'loss': 0.6431248784065247, 'normal_recall': np.float64(0.6320649755229194), 'attack_recall': np.float64(0.8970214311660007), 'tn': np.int64(5681), 'fp': np.int64(3307), 'fn': np.int64(1134), 'tp': np.int64(9878)}
+ft 103 B training 0.1
+Training epoch 1
+Validation loss 0.1535118669271469
+Training epoch 2
+Validation loss 0.16010428965091705
+Training epoch 3
+Validation loss 0.1347130686044693
+Training epoch 4
+Validation loss 0.1284410059452057
+Training epoch 5
+Validation loss 0.13153193891048431
+Training epoch 6
+Validation loss 0.13038483262062073
+Training epoch 7
+Validation loss 0.12256620824337006
+Training epoch 8
+Validation loss 0.1398744434118271
+Training epoch 9
+Validation loss 0.13323916494846344
+Training epoch 10
+Validation loss 0.12351270765066147
+Training epoch 11
+Validation loss 0.12471044063568115
+Training epoch 12
+Validation loss 0.1218826025724411
+Early stopping at epoch 12
+Best model weights saved to results/unsw_final/experiments/ft_103/B_train_0.1.pt
+{'accuracy': np.float64(0.871), 'balanced_accuracy': np.float64(0.8586838390162546), 'macro_f1': 0.8651313300923869, 'loss': 0.25662359595298767, 'normal_recall': np.float64(0.7369826435246996), 'attack_recall': np.float64(0.9803850345078097), 'tn': np.int64(6624), 'fp': np.int64(2364), 'fn': np.int64(216), 'tp': np.int64(10796)}
+ft 103 B training 0.3
+Training epoch 1
+Validation loss 0.1622396856546402
+Training epoch 2
+Validation loss 0.14364981651306152
+Training epoch 3
+Validation loss 0.13702216744422913
+Training epoch 4
+Validation loss 0.13326019048690796
+Training epoch 5
+Validation loss 0.13072839379310608
+Training epoch 6
+Validation loss 0.12977385520935059
+Training epoch 7
+Validation loss 0.12793520092964172
+Training epoch 8
+Validation loss 0.14502611756324768
+Training epoch 9
+Validation loss 0.12880028784275055
+Training epoch 10
+Validation loss 0.12699627876281738
+Training epoch 11
+Validation loss 0.1259782910346985
+Training epoch 12
+Validation loss 0.12753786146640778
+Training epoch 13
+Validation loss 0.12340966612100601
+Training epoch 14
+Validation loss 0.1273786425590515
+Training epoch 15
+Validation loss 0.12070831656455994
+Training epoch 16
+Validation loss 0.12237253785133362
+Training epoch 17
+Validation loss 0.11969675123691559
+Training epoch 18
+Validation loss 0.12043002992868423
+Training epoch 19
+Validation loss 0.12293259054422379
+Training epoch 20
+Validation loss 0.11932352185249329
+Training epoch 21
+Validation loss 0.11911474913358688
+Training epoch 22
+Validation loss 0.121364526450634
+Early stopping at epoch 22
+Best model weights saved to results/unsw_final/experiments/ft_103/B_train_0.3.pt
+{'accuracy': np.float64(0.8709), 'balanced_accuracy': np.float64(0.858245388653168), 'macro_f1': 0.8648306799051352, 'loss': 0.2501283884048462, 'normal_recall': np.float64(0.7331998219848687), 'attack_recall': np.float64(0.9832909553214675), 'tn': np.int64(6590), 'fp': np.int64(2398), 'fn': np.int64(184), 'tp': np.int64(10828)}
+ft 103 B training 0.5
+Training epoch 1
+Validation loss 0.17411531507968903
+Training epoch 2
+Validation loss 0.1463940143585205
+Training epoch 3
+Validation loss 0.14065033197402954
+Training epoch 4
+Validation loss 0.1408979445695877
+Training epoch 5
+Validation loss 0.13432054221630096
+Training epoch 6
+Validation loss 0.13319453597068787
+Training epoch 7
+Validation loss 0.12823444604873657
+Training epoch 8
+Validation loss 0.1314568668603897
+Training epoch 9
+Validation loss 0.12697461247444153
+Training epoch 10
+Validation loss 0.1289064884185791
+Training epoch 11
+Validation loss 0.13259069621562958
+Training epoch 12
+Validation loss 0.12663359940052032
+Training epoch 13
+Validation loss 0.12577834725379944
+Training epoch 14
+Validation loss 0.1241132840514183
+Training epoch 15
+Validation loss 0.12228608131408691
+Training epoch 16
+Validation loss 0.12119599431753159
+Training epoch 17
+Validation loss 0.1207246333360672
+Training epoch 18
+Validation loss 0.12188464403152466
+Training epoch 19
+Validation loss 0.12269248068332672
+Training epoch 20
+Validation loss 0.1212736964225769
+Training epoch 21
+Validation loss 0.12229255586862564
+Early stopping at epoch 21
+Best model weights saved to results/unsw_final/experiments/ft_103/B_train_0.5.pt
+{'accuracy': np.float64(0.83845), 'balanced_accuracy': np.float64(0.8218247286489748), 'macro_f1': 0.8279128449343817, 'loss': 0.25884678959846497, 'normal_recall': np.float64(0.657543391188251), 'attack_recall': np.float64(0.9861060661096985), 'tn': np.int64(5910), 'fp': np.int64(3078), 'fn': np.int64(153), 'tp': np.int64(10859)}
+wandb: setting up run 1orwhfdf
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/experiments/ft_103/wandb/run-20261218_172904-1orwhfdf
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run ft-eval-103
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/1orwhfdf
+wandb: updating run metadata; uploading artifact run-1orwhfdf-scores
+wandb: uploading artifact run-1orwhfdf-scores
+wandb: uploading history steps 0-0, summary
+wandb: 
+wandb: Run summary:
+wandb:              A/clean/0.0/accuracy 0.82515
+wandb:         A/clean/0.0/attack_recall 0.99174
+wandb:     A/clean/0.0/balanced_accuracy 0.80639
+wandb:                  A/clean/0.0/loss 0.28399
+wandb:              A/clean/0.0/macro_f1 0.81173
+wandb:         A/clean/0.0/normal_recall 0.62105
+wandb:          A/inference/0.1/accuracy 0.8131
+wandb:     A/inference/0.1/attack_recall 0.95124
+wandb: A/inference/0.1/balanced_accuracy 0.79755
+wandb:              A/inference/0.1/loss 0.38511
+wandb:                               +74 ...
+wandb: 
+wandb: 🚀 View run ft-eval-103 at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/1orwhfdf
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 1 media file(s), 2 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/experiments/ft_103/wandb/run-20261218_172904-1orwhfdf/logs
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/Kerem2001/.netrc.
+wandb: Currently logged in as: cankeremakbulut (cankeremakbulut-personal) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.31.3
+wandb: Run data is saved locally in /Users/Kerem2001/projects/NNDL/results/unsw_final/experiments/wandb/run-20261218_172909-h4a8v9uy
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run summary
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/h4a8v9uy
+wandb: updating run metadata; uploading artifact run-h4a8v9uy-all; uploading artifact run-h4a8v9uy-means; uploading artifact run-h4a8v9uy-B_minus_A; uploading artifact run-h4a8v9uy-timing
+wandb: uploading artifact run-h4a8v9uy-all; uploading artifact run-h4a8v9uy-means; uploading artifact run-h4a8v9uy-B_minus_A; uploading artifact run-h4a8v9uy-timing
+wandb: 🚀 View run summary at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final/runs/h4a8v9uy
+wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/cankeremakbulut-personal/nndl-unsw-final
+wandb: Synced 4 W&B file(s), 4 media file(s), 8 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./results/unsw_final/experiments/wandb/run-20261218_172909-h4a8v9uy/logs

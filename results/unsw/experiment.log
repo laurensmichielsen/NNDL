@@ -1,0 +1,1819 @@
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+xgb 101 A clean 0.0
+{'accuracy': np.float64(0.86695), 'balanced_accuracy': np.float64(0.854770864522758), 'macro_f1': 0.8610027347855578, 'loss': 0.3848000168800354, 'normal_recall': np.float64(0.7344236760124611), 'attack_recall': np.float64(0.9751180530330549), 'tn': np.int64(6601), 'fp': np.int64(2387), 'fn': np.int64(274), 'tp': np.int64(10738)}
+xgb 101 A inference 0.1
+{'accuracy': np.float64(0.826), 'balanced_accuracy': np.float64(0.817400114225837), 'macro_f1': 0.8209649452346688, 'loss': 0.5755788087844849, 'normal_recall': np.float64(0.7324210057854917), 'attack_recall': np.float64(0.9023792226661823), 'tn': np.int64(6583), 'fp': np.int64(2405), 'fn': np.int64(1075), 'tp': np.int64(9937)}
+xgb 101 A inference 0.3
+{'accuracy': np.float64(0.74095), 'balanced_accuracy': np.float64(0.7416896702565523), 'macro_f1': 0.7397554613020929, 'loss': 1.0616471767425537, 'normal_recall': np.float64(0.7489986648865153), 'attack_recall': np.float64(0.7343806756265892), 'tn': np.int64(6732), 'fp': np.int64(2256), 'fn': np.int64(2925), 'tp': np.int64(8087)}
+xgb 101 A inference 0.5
+{'accuracy': np.float64(0.65455), 'balanced_accuracy': np.float64(0.6682910426154839), 'macro_f1': 0.6529380978929613, 'loss': 1.7687888145446777, 'normal_recall': np.float64(0.8040720961281709), 'attack_recall': np.float64(0.5325099891027969), 'tn': np.int64(7227), 'fp': np.int64(1761), 'fn': np.int64(5148), 'tp': np.int64(5864)}
+xgb 101 A training 0.1
+{'accuracy': np.float64(0.8677), 'balanced_accuracy': np.float64(0.85568710817717), 'macro_f1': 0.8618784400607397, 'loss': 0.3826884925365448, 'normal_recall': np.float64(0.7369826435246996), 'attack_recall': np.float64(0.9743915728296404), 'tn': np.int64(6624), 'fp': np.int64(2364), 'fn': np.int64(282), 'tp': np.int64(10730)}
+xgb 101 A training 0.3
+{'accuracy': np.float64(0.8693), 'balanced_accuracy': np.float64(0.8571298438681854), 'macro_f1': 0.8634489228972231, 'loss': 0.39341601729393005, 'normal_recall': np.float64(0.7368713840676457), 'attack_recall': np.float64(0.977388303668725), 'tn': np.int64(6623), 'fp': np.int64(2365), 'fn': np.int64(249), 'tp': np.int64(10763)}
+xgb 101 A training 0.5
+{'accuracy': np.float64(0.8646), 'balanced_accuracy': np.float64(0.8519722223973492), 'macro_f1': 0.858290972381392, 'loss': 0.39069637656211853, 'normal_recall': np.float64(0.7271918113039608), 'attack_recall': np.float64(0.9767526334907374), 'tn': np.int64(6536), 'fp': np.int64(2452), 'fn': np.int64(256), 'tp': np.int64(10756)}
+xgb 101 B clean 0.0
+{'accuracy': np.float64(0.8663), 'balanced_accuracy': np.float64(0.8539352061779593), 'macro_f1': 0.860217510336063, 'loss': 0.3833305537700653, 'normal_recall': np.float64(0.7317534490431686), 'attack_recall': np.float64(0.9761169633127498), 'tn': np.int64(6577), 'fp': np.int64(2411), 'fn': np.int64(263), 'tp': np.int64(10749)}
+xgb 101 B inference 0.1
+{'accuracy': np.float64(0.84085), 'balanced_accuracy': np.float64(0.8262229325907522), 'macro_f1': 0.8321109692376423, 'loss': 0.48180294036865234, 'normal_recall': np.float64(0.6816866933689364), 'attack_recall': np.float64(0.9707591718125681), 'tn': np.int64(6127), 'fp': np.int64(2861), 'fn': np.int64(322), 'tp': np.int64(10690)}
+xgb 101 B inference 0.3
+{'accuracy': np.float64(0.78275), 'balanced_accuracy': np.float64(0.7668571414022426), 'macro_f1': 0.7700910712655744, 'loss': 0.6743325591087341, 'normal_recall': np.float64(0.6098130841121495), 'attack_recall': np.float64(0.9239011986923357), 'tn': np.int64(5481), 'fp': np.int64(3507), 'fn': np.int64(838), 'tp': np.int64(10174)}
+xgb 101 B inference 0.5
+{'accuracy': np.float64(0.71835), 'balanced_accuracy': np.float64(0.709909192399407), 'macro_f1': 0.7113938522868598, 'loss': 0.8845589756965637, 'normal_recall': np.float64(0.6265020026702269), 'attack_recall': np.float64(0.793316382128587), 'tn': np.int64(5631), 'fp': np.int64(3357), 'fn': np.int64(2276), 'tp': np.int64(8736)}
+xgb 101 B training 0.1
+{'accuracy': np.float64(0.86635), 'balanced_accuracy': np.float64(0.8544611728339081), 'macro_f1': 0.8605494712371664, 'loss': 0.39273467659950256, 'normal_recall': np.float64(0.7369826435246996), 'attack_recall': np.float64(0.9719397021431166), 'tn': np.int64(6624), 'fp': np.int64(2364), 'fn': np.int64(309), 'tp': np.int64(10703)}
+xgb 101 B training 0.3
+{'accuracy': np.float64(0.86765), 'balanced_accuracy': np.float64(0.8553451864058645), 'macro_f1': 0.8616560516431739, 'loss': 0.3951965868473053, 'normal_recall': np.float64(0.733756119270138), 'attack_recall': np.float64(0.976934253541591), 'tn': np.int64(6595), 'fp': np.int64(2393), 'fn': np.int64(254), 'tp': np.int64(10758)}
+xgb 101 B training 0.5
+{'accuracy': np.float64(0.8692), 'balanced_accuracy': np.float64(0.8570901574218261), 'macro_f1': 0.8633798504748866, 'loss': 0.3847895562648773, 'normal_recall': np.float64(0.737427681352915), 'attack_recall': np.float64(0.9767526334907374), 'tn': np.int64(6628), 'fp': np.int64(2360), 'fn': np.int64(256), 'tp': np.int64(10756)}
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+xgb 102 A clean 0.0
+{'accuracy': np.float64(0.86775), 'balanced_accuracy': np.float64(0.8559165580745267), 'macro_f1': 0.862033697009813, 'loss': 0.3852832615375519, 'normal_recall': np.float64(0.7389853137516689), 'attack_recall': np.float64(0.9728478023973847), 'tn': np.int64(6642), 'fp': np.int64(2346), 'fn': np.int64(299), 'tp': np.int64(10713)}
+xgb 102 A inference 0.1
+{'accuracy': np.float64(0.81175), 'balanced_accuracy': np.float64(0.8033349668630296), 'macro_f1': 0.8065174974128267, 'loss': 0.7135106325149536, 'normal_recall': np.float64(0.7201824655095683), 'attack_recall': np.float64(0.886487468216491), 'tn': np.int64(6473), 'fp': np.int64(2515), 'fn': np.int64(1250), 'tp': np.int64(9762)}
+xgb 102 A inference 0.3
+{'accuracy': np.float64(0.7173), 'balanced_accuracy': np.float64(0.7171150103516155), 'macro_f1': 0.7157264435264385, 'loss': 1.385608196258545, 'normal_recall': np.float64(0.715287049399199), 'attack_recall': np.float64(0.718942971304032), 'tn': np.int64(6429), 'fp': np.int64(2559), 'fn': np.int64(3095), 'tp': np.int64(7917)}
+xgb 102 A inference 0.5
+{'accuracy': np.float64(0.6367), 'balanced_accuracy': np.float64(0.6482880835099825), 'macro_f1': 0.6358291911200983, 'loss': 2.1732776165008545, 'normal_recall': np.float64(0.7627948375611927), 'attack_recall': np.float64(0.5337813294587722), 'tn': np.int64(6856), 'fp': np.int64(2132), 'fn': np.int64(5134), 'tp': np.int64(5878)}
+xgb 102 A training 0.1
+{'accuracy': np.float64(0.869), 'balanced_accuracy': np.float64(0.8568267396444644), 'macro_f1': 0.8631354927278977, 'loss': 0.39493441581726074, 'normal_recall': np.float64(0.7365376056964842), 'attack_recall': np.float64(0.9771158735924446), 'tn': np.int64(6620), 'fp': np.int64(2368), 'fn': np.int64(252), 'tp': np.int64(10760)}
+xgb 102 A training 0.3
+{'accuracy': np.float64(0.8675), 'balanced_accuracy': np.float64(0.8553521173891137), 'macro_f1': 0.861592265144846, 'loss': 0.38420432806015015, 'normal_recall': np.float64(0.7353137516688919), 'attack_recall': np.float64(0.9753904831093353), 'tn': np.int64(6609), 'fp': np.int64(2379), 'fn': np.int64(271), 'tp': np.int64(10741)}
+xgb 102 A training 0.5
+{'accuracy': np.float64(0.8608), 'balanced_accuracy': np.float64(0.847570542860473), 'macro_f1': 0.8539545197377791, 'loss': 0.4005519151687622, 'normal_recall': np.float64(0.7168446817979528), 'attack_recall': np.float64(0.9782964039229931), 'tn': np.int64(6443), 'fp': np.int64(2545), 'fn': np.int64(239), 'tp': np.int64(10773)}
+xgb 102 B clean 0.0
+{'accuracy': np.float64(0.86925), 'balanced_accuracy': np.float64(0.85734005675081), 'macro_f1': 0.863546260644556, 'loss': 0.38495194911956787, 'normal_recall': np.float64(0.739652870493992), 'attack_recall': np.float64(0.975027243007628), 'tn': np.int64(6648), 'fp': np.int64(2340), 'fn': np.int64(275), 'tp': np.int64(10737)}
+xgb 102 B inference 0.1
+{'accuracy': np.float64(0.83815), 'balanced_accuracy': np.float64(0.8235052192930769), 'macro_f1': 0.8292709268095777, 'loss': 0.5233553647994995, 'normal_recall': np.float64(0.6787939474855362), 'attack_recall': np.float64(0.9682164911006175), 'tn': np.int64(6101), 'fp': np.int64(2887), 'fn': np.int64(350), 'tp': np.int64(10662)}
+xgb 102 B inference 0.3
+{'accuracy': np.float64(0.75955), 'balanced_accuracy': np.float64(0.7451041595437174), 'macro_f1': 0.7475353532599758, 'loss': 0.776832103729248, 'normal_recall': np.float64(0.6023587004895417), 'attack_recall': np.float64(0.8878496185978932), 'tn': np.int64(5414), 'fp': np.int64(3574), 'fn': np.int64(1235), 'tp': np.int64(9777)}
+xgb 102 B inference 0.5
+{'accuracy': np.float64(0.66155), 'balanced_accuracy': np.float64(0.6559160650249896), 'macro_f1': 0.656432143639158, 'loss': 1.0453917980194092, 'normal_recall': np.float64(0.6002447708055185), 'attack_recall': np.float64(0.7115873592444606), 'tn': np.int64(5395), 'fp': np.int64(3593), 'fn': np.int64(3176), 'tp': np.int64(7836)}
+xgb 102 B training 0.1
+{'accuracy': np.float64(0.86655), 'balanced_accuracy': np.float64(0.8541315570940856), 'macro_f1': 0.8604453605796067, 'loss': 0.39693939685821533, 'normal_recall': np.float64(0.7314196706720071), 'attack_recall': np.float64(0.9768434435161641), 'tn': np.int64(6574), 'fp': np.int64(2414), 'fn': np.int64(255), 'tp': np.int64(10757)}
+xgb 102 B training 0.3
+{'accuracy': np.float64(0.8657), 'balanced_accuracy': np.float64(0.8534107954570254), 'macro_f1': 0.8596390983642093, 'loss': 0.3922824561595917, 'normal_recall': np.float64(0.7319759679572764), 'attack_recall': np.float64(0.9748456229567745), 'tn': np.int64(6579), 'fp': np.int64(2409), 'fn': np.int64(277), 'tp': np.int64(10735)}
+xgb 102 B training 0.5
+{'accuracy': np.float64(0.86035), 'balanced_accuracy': np.float64(0.8469267292823414), 'macro_f1': 0.8533586195996349, 'loss': 0.4185563027858734, 'normal_recall': np.float64(0.7142857142857143), 'attack_recall': np.float64(0.9795677442789684), 'tn': np.int64(6420), 'fp': np.int64(2568), 'fn': np.int64(225), 'tp': np.int64(10787)}
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+xgb 103 A clean 0.0
+{'accuracy': np.float64(0.86765), 'balanced_accuracy': np.float64(0.8552633886793564), 'macro_f1': 0.8616077815576025, 'loss': 0.3783552646636963, 'normal_recall': np.float64(0.7328660436137072), 'attack_recall': np.float64(0.9776607337450054), 'tn': np.int64(6587), 'fp': np.int64(2401), 'fn': np.int64(246), 'tp': np.int64(10766)}
+xgb 103 A inference 0.1
+{'accuracy': np.float64(0.81155), 'balanced_accuracy': np.float64(0.8018854820512995), 'macro_f1': 0.8054799588347286, 'loss': 0.6487289071083069, 'normal_recall': np.float64(0.706386292834891), 'attack_recall': np.float64(0.8973846712677079), 'tn': np.int64(6349), 'fp': np.int64(2639), 'fn': np.int64(1130), 'tp': np.int64(9882)}
+xgb 103 A inference 0.3
+{'accuracy': np.float64(0.7205), 'balanced_accuracy': np.float64(0.7174136286328254), 'macro_f1': 0.7174971043958572, 'loss': 1.287299633026123, 'normal_recall': np.float64(0.6869158878504673), 'attack_recall': np.float64(0.7479113694151834), 'tn': np.int64(6174), 'fp': np.int64(2814), 'fn': np.int64(2776), 'tp': np.int64(8236)}
+xgb 103 A inference 0.5
+{'accuracy': np.float64(0.6374), 'balanced_accuracy': np.float64(0.6460812826918112), 'macro_f1': 0.6372490375594708, 'loss': 2.1941134929656982, 'normal_recall': np.float64(0.7318647085002226), 'attack_recall': np.float64(0.5602978568834), 'tn': np.int64(6578), 'fp': np.int64(2410), 'fn': np.int64(4842), 'tp': np.int64(6170)}
+xgb 103 A training 0.1
+{'accuracy': np.float64(0.87135), 'balanced_accuracy': np.float64(0.8595538087591786), 'macro_f1': 0.8657893014768427, 'loss': 0.3720090389251709, 'normal_recall': np.float64(0.7429906542056075), 'attack_recall': np.float64(0.9761169633127498), 'tn': np.int64(6678), 'fp': np.int64(2310), 'fn': np.int64(263), 'tp': np.int64(10749)}
+xgb 103 A training 0.3
+{'accuracy': np.float64(0.8685), 'balanced_accuracy': np.float64(0.856679430991736), 'macro_f1': 0.8628190272617191, 'loss': 0.3849174380302429, 'normal_recall': np.float64(0.7398753894080997), 'attack_recall': np.float64(0.9734834725753723), 'tn': np.int64(6650), 'fp': np.int64(2338), 'fn': np.int64(292), 'tp': np.int64(10720)}
+xgb 103 A training 0.5
+{'accuracy': np.float64(0.8732), 'balanced_accuracy': np.float64(0.8622051422318591), 'macro_f1': 0.8681396192202894, 'loss': 0.3391350209712982, 'normal_recall': np.float64(0.7535603026257232), 'attack_recall': np.float64(0.9708499818379949), 'tn': np.int64(6773), 'fp': np.int64(2215), 'fn': np.int64(321), 'tp': np.int64(10691)}
+xgb 103 B clean 0.0
+{'accuracy': np.float64(0.8644), 'balanced_accuracy': np.float64(0.8519235236520712), 'macro_f1': 0.8581752774720685, 'loss': 0.38501864671707153, 'normal_recall': np.float64(0.7286381842456608), 'attack_recall': np.float64(0.9752088630584816), 'tn': np.int64(6549), 'fp': np.int64(2439), 'fn': np.int64(273), 'tp': np.int64(10739)}
+xgb 103 B inference 0.1
+{'accuracy': np.float64(0.83055), 'balanced_accuracy': np.float64(0.8143746693132918), 'macro_f1': 0.8199858588773324, 'loss': 0.5162999033927917, 'normal_recall': np.float64(0.654539385847797), 'attack_recall': np.float64(0.9742099527787867), 'tn': np.int64(5883), 'fp': np.int64(3105), 'fn': np.int64(284), 'tp': np.int64(10728)}
+xgb 103 B inference 0.3
+{'accuracy': np.float64(0.7693), 'balanced_accuracy': np.float64(0.750583980804369), 'macro_f1': 0.7524495343910531, 'loss': 0.7256975769996643, 'normal_recall': np.float64(0.5656430796617713), 'attack_recall': np.float64(0.9355248819469669), 'tn': np.int64(5084), 'fp': np.int64(3904), 'fn': np.int64(710), 'tp': np.int64(10302)}
+xgb 103 B inference 0.5
+{'accuracy': np.float64(0.70615), 'balanced_accuracy': np.float64(0.6940554270124221), 'macro_f1': 0.6951747477408303, 'loss': 0.8890822529792786, 'normal_recall': np.float64(0.5745438362260792), 'attack_recall': np.float64(0.813567017798765), 'tn': np.int64(5164), 'fp': np.int64(3824), 'fn': np.int64(2053), 'tp': np.int64(8959)}
+xgb 103 B training 0.1
+{'accuracy': np.float64(0.8705), 'balanced_accuracy': np.float64(0.8587512493956102), 'macro_f1': 0.8649340680085649, 'loss': 0.3727579712867737, 'normal_recall': np.float64(0.742656875834446), 'attack_recall': np.float64(0.9748456229567745), 'tn': np.int64(6675), 'fp': np.int64(2313), 'fn': np.int64(277), 'tp': np.int64(10735)}
+xgb 103 B training 0.3
+{'accuracy': np.float64(0.8691), 'balanced_accuracy': np.float64(0.8575514820503296), 'macro_f1': 0.8635945662035749, 'loss': 0.38164880871772766, 'normal_recall': np.float64(0.7434356920338229), 'attack_recall': np.float64(0.9716672720668362), 'tn': np.int64(6682), 'fp': np.int64(2306), 'fn': np.int64(312), 'tp': np.int64(10700)}
+xgb 103 B training 0.5
+{'accuracy': np.float64(0.8766), 'balanced_accuracy': np.float64(0.8656812222972843), 'macro_f1': 0.8716961965564362, 'loss': 0.3534528613090515, 'normal_recall': np.float64(0.7577881619937694), 'attack_recall': np.float64(0.9735742826007991), 'tn': np.int64(6811), 'fp': np.int64(2177), 'fn': np.int64(291), 'tp': np.int64(10721)}
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+mlp 101 A clean 0.0
+Training epoch 1
+Validation loss 0.13481420278549194
+Training epoch 2
+Validation loss 0.12827114760875702
+Training epoch 3
+Validation loss 0.12732890248298645
+Training epoch 4
+Validation loss 0.13225847482681274
+Training epoch 5
+Validation loss 0.127050518989563
+Training epoch 6
+Validation loss 0.12514573335647583
+Training epoch 7
+Validation loss 0.12327839434146881
+Training epoch 8
+Validation loss 0.12458410859107971
+Training epoch 9
+Validation loss 0.12547799944877625
+Training epoch 10
+Validation loss 0.12407690286636353
+Training epoch 11
+Validation loss 0.12231257557868958
+Training epoch 12
+Validation loss 0.12566621601581573
+Early stopping at epoch 12
+Best model weights saved to results/unsw/mlp_101/A_clean.pt
+{'accuracy': np.float64(0.83735), 'balanced_accuracy': np.float64(0.8212348070018207), 'macro_f1': 0.8272009001829135, 'loss': 0.2808113396167755, 'normal_recall': np.float64(0.661993769470405), 'attack_recall': np.float64(0.9804758445332364), 'tn': np.int64(5950), 'fp': np.int64(3038), 'fn': np.int64(215), 'tp': np.int64(10797)}
+mlp 101 A inference 0.1
+{'accuracy': np.float64(0.7951), 'balanced_accuracy': np.float64(0.7838900428403468), 'macro_f1': 0.7874176986686652, 'loss': 0.542046308517456, 'normal_recall': np.float64(0.67311971517579), 'attack_recall': np.float64(0.8946603705049038), 'tn': np.int64(6050), 'fp': np.int64(2938), 'fn': np.int64(1160), 'tp': np.int64(9852)}
+mlp 101 A inference 0.3
+{'accuracy': np.float64(0.7277), 'balanced_accuracy': np.float64(0.7269682416285443), 'macro_f1': 0.725910568775732, 'loss': 1.174690842628479, 'normal_recall': np.float64(0.719737427681353), 'attack_recall': np.float64(0.7341990555757356), 'tn': np.int64(6469), 'fp': np.int64(2519), 'fn': np.int64(2927), 'tp': np.int64(8085)}
+mlp 101 A inference 0.5
+{'accuracy': np.float64(0.6634), 'balanced_accuracy': np.float64(0.6737102026174949), 'macro_f1': 0.6630172921084747, 'loss': 1.952240228652954, 'normal_recall': np.float64(0.7755896751223854), 'attack_recall': np.float64(0.5718307301126044), 'tn': np.int64(6971), 'fp': np.int64(2017), 'fn': np.int64(4715), 'tp': np.int64(6297)}
+mlp 101 A training 0.1
+Training epoch 1
+Validation loss 0.14293669164180756
+Training epoch 2
+Validation loss 0.13288749754428864
+Training epoch 3
+Validation loss 0.12935659289360046
+Training epoch 4
+Validation loss 0.13306504487991333
+Training epoch 5
+Validation loss 0.12742556631565094
+Training epoch 6
+Validation loss 0.1276908814907074
+Training epoch 7
+Validation loss 0.12729907035827637
+Training epoch 8
+Validation loss 0.12760788202285767
+Training epoch 9
+Validation loss 0.12513628602027893
+Training epoch 10
+Validation loss 0.12767089903354645
+Training epoch 11
+Validation loss 0.12413954734802246
+Training epoch 12
+Validation loss 0.12601347267627716
+Training epoch 13
+Validation loss 0.12287924438714981
+Training epoch 14
+Validation loss 0.12268722802400589
+Training epoch 15
+Validation loss 0.12235177308320999
+Training epoch 16
+Validation loss 0.12277719378471375
+Training epoch 17
+Validation loss 0.12167070060968399
+Training epoch 18
+Validation loss 0.1214965358376503
+Training epoch 19
+Validation loss 0.12496720254421234
+Training epoch 20
+Validation loss 0.12322692573070526
+Training epoch 21
+Validation loss 0.12144996225833893
+Training epoch 22
+Validation loss 0.12161225825548172
+Early stopping at epoch 22
+Best model weights saved to results/unsw/mlp_101/A_train_0.1.pt
+{'accuracy': np.float64(0.84505), 'balanced_accuracy': np.float64(0.8293109988359182), 'macro_f1': 0.8356253662775637, 'loss': 0.2729245126247406, 'normal_recall': np.float64(0.673787271918113), 'attack_recall': np.float64(0.9848347257537232), 'tn': np.int64(6056), 'fp': np.int64(2932), 'fn': np.int64(167), 'tp': np.int64(10845)}
+mlp 101 A training 0.3
+Training epoch 1
+Validation loss 0.14499349892139435
+Training epoch 2
+Validation loss 0.14148907363414764
+Training epoch 3
+Validation loss 0.13118071854114532
+Training epoch 4
+Validation loss 0.135220006108284
+Training epoch 5
+Validation loss 0.13042594492435455
+Training epoch 6
+Validation loss 0.13138097524642944
+Training epoch 7
+Validation loss 0.13188351690769196
+Training epoch 8
+Validation loss 0.12942279875278473
+Training epoch 9
+Validation loss 0.12916608154773712
+Training epoch 10
+Validation loss 0.129751518368721
+Training epoch 11
+Validation loss 0.12945593893527985
+Training epoch 12
+Validation loss 0.12760205566883087
+Training epoch 13
+Validation loss 0.12755699455738068
+Training epoch 14
+Validation loss 0.1280975490808487
+Training epoch 15
+Validation loss 0.12820987403392792
+Training epoch 16
+Validation loss 0.12681376934051514
+Training epoch 17
+Validation loss 0.12675203382968903
+Early stopping at epoch 17
+Best model weights saved to results/unsw/mlp_101/A_train_0.3.pt
+{'accuracy': np.float64(0.8467), 'balanced_accuracy': np.float64(0.8331917230400109), 'macro_f1': 0.8390657896112632, 'loss': 0.2820265293121338, 'normal_recall': np.float64(0.69971072541166), 'attack_recall': np.float64(0.9666727206683617), 'tn': np.int64(6289), 'fp': np.int64(2699), 'fn': np.int64(367), 'tp': np.int64(10645)}
+mlp 101 A training 0.5
+Training epoch 1
+Validation loss 0.15073584020137787
+Training epoch 2
+Validation loss 0.14971835911273956
+Training epoch 3
+Validation loss 0.14732149243354797
+Training epoch 4
+Validation loss 0.13924004137516022
+Training epoch 5
+Validation loss 0.13561679422855377
+Training epoch 6
+Validation loss 0.134245365858078
+Training epoch 7
+Validation loss 0.13557912409305573
+Training epoch 8
+Validation loss 0.14748944342136383
+Training epoch 9
+Validation loss 0.1315687596797943
+Training epoch 10
+Validation loss 0.1363641619682312
+Training epoch 11
+Validation loss 0.136163592338562
+Training epoch 12
+Validation loss 0.13423681259155273
+Training epoch 13
+Validation loss 0.13553835451602936
+Training epoch 14
+Validation loss 0.1311580091714859
+Early stopping at epoch 14
+Best model weights saved to results/unsw/mlp_101/A_train_0.5.pt
+{'accuracy': np.float64(0.8363), 'balanced_accuracy': np.float64(0.8195144480488252), 'macro_f1': 0.8254980798606065, 'loss': 0.28331947326660156, 'normal_recall': np.float64(0.6536493101913663), 'attack_recall': np.float64(0.985379585906284), 'tn': np.int64(5875), 'fp': np.int64(3113), 'fn': np.int64(161), 'tp': np.int64(10851)}
+mlp 101 B clean 0.0
+{'accuracy': np.float64(0.83735), 'balanced_accuracy': np.float64(0.8212348070018207), 'macro_f1': 0.8272009001829135, 'loss': 0.2808113396167755, 'normal_recall': np.float64(0.661993769470405), 'attack_recall': np.float64(0.9804758445332364), 'tn': np.int64(5950), 'fp': np.int64(3038), 'fn': np.int64(215), 'tp': np.int64(10797)}
+mlp 101 B inference 0.1
+{'accuracy': np.float64(0.8051), 'balanced_accuracy': np.float64(0.7938401462271769), 'macro_f1': 0.7976724420440029, 'loss': 0.47704052925109863, 'normal_recall': np.float64(0.6825767690253671), 'attack_recall': np.float64(0.9051035234289866), 'tn': np.int64(6135), 'fp': np.int64(2853), 'fn': np.int64(1045), 'tp': np.int64(9967)}
+mlp 101 B inference 0.3
+{'accuracy': np.float64(0.74725), 'balanced_accuracy': np.float64(0.7461428370975645), 'macro_f1': 0.7453468233825993, 'loss': 0.9840658903121948, 'normal_recall': np.float64(0.735202492211838), 'attack_recall': np.float64(0.7570831819832909), 'tn': np.int64(6608), 'fp': np.int64(2380), 'fn': np.int64(2675), 'tp': np.int64(8337)}
+mlp 101 B inference 0.5
+{'accuracy': np.float64(0.68525), 'balanced_accuracy': np.float64(0.6942679232801987), 'macro_f1': 0.6851381224905286, 'loss': 1.6123608350753784, 'normal_recall': np.float64(0.7833778371161548), 'attack_recall': np.float64(0.6051580094442427), 'tn': np.int64(7041), 'fp': np.int64(1947), 'fn': np.int64(4348), 'tp': np.int64(6664)}
+mlp 101 B training 0.1
+Training epoch 1
+Validation loss 0.13566023111343384
+Training epoch 2
+Validation loss 0.13105854392051697
+Training epoch 3
+Validation loss 0.128714919090271
+Training epoch 4
+Validation loss 0.13408315181732178
+Training epoch 5
+Validation loss 0.1273435801267624
+Training epoch 6
+Validation loss 0.13197532296180725
+Training epoch 7
+Validation loss 0.12444982677698135
+Training epoch 8
+Validation loss 0.12780147790908813
+Training epoch 9
+Validation loss 0.12568101286888123
+Training epoch 10
+Validation loss 0.12515586614608765
+Training epoch 11
+Validation loss 0.12568795680999756
+Training epoch 12
+Validation loss 0.12523013353347778
+Early stopping at epoch 12
+Best model weights saved to results/unsw/mlp_101/B_train_0.1.pt
+{'accuracy': np.float64(0.8367), 'balanced_accuracy': np.float64(0.819673193834262), 'macro_f1': 0.8257015145801911, 'loss': 0.277639240026474, 'normal_recall': np.float64(0.6514241210502892), 'attack_recall': np.float64(0.9879222666182347), 'tn': np.int64(5855), 'fp': np.int64(3133), 'fn': np.int64(133), 'tp': np.int64(10879)}
+mlp 101 B training 0.3
+Training epoch 1
+Validation loss 0.1436494141817093
+Training epoch 2
+Validation loss 0.13480208814144135
+Training epoch 3
+Validation loss 0.1316724568605423
+Training epoch 4
+Validation loss 0.12992966175079346
+Training epoch 5
+Validation loss 0.12994247674942017
+Training epoch 6
+Validation loss 0.1311143934726715
+Training epoch 7
+Validation loss 0.1289428025484085
+Training epoch 8
+Validation loss 0.1367240697145462
+Training epoch 9
+Validation loss 0.1298600137233734
+Early stopping at epoch 9
+Best model weights saved to results/unsw/mlp_101/B_train_0.3.pt
+{'accuracy': np.float64(0.83135), 'balanced_accuracy': np.float64(0.814917104632063), 'macro_f1': 0.8205943586563598, 'loss': 0.27973413467407227, 'normal_recall': np.float64(0.6525367156208278), 'attack_recall': np.float64(0.9772974936432982), 'tn': np.int64(5865), 'fp': np.int64(3123), 'fn': np.int64(250), 'tp': np.int64(10762)}
+mlp 101 B training 0.5
+Training epoch 1
+Validation loss 0.15619465708732605
+Training epoch 2
+Validation loss 0.1400943547487259
+Training epoch 3
+Validation loss 0.13602153956890106
+Training epoch 4
+Validation loss 0.13931675255298615
+Training epoch 5
+Validation loss 0.1442582607269287
+Training epoch 6
+Validation loss 0.1310577392578125
+Training epoch 7
+Validation loss 0.13167959451675415
+Training epoch 8
+Validation loss 0.13153554499149323
+Training epoch 9
+Validation loss 0.13166774809360504
+Training epoch 10
+Validation loss 0.13480247557163239
+Training epoch 11
+Validation loss 0.13164760172367096
+Early stopping at epoch 11
+Best model weights saved to results/unsw/mlp_101/B_train_0.5.pt
+{'accuracy': np.float64(0.82745), 'balanced_accuracy': np.float64(0.8100974241637273), 'macro_f1': 0.815605038859742, 'loss': 0.2907385528087616, 'normal_recall': np.float64(0.6386292834890965), 'attack_recall': np.float64(0.9815655648383581), 'tn': np.int64(5740), 'fp': np.int64(3248), 'fn': np.int64(203), 'tp': np.int64(10809)}
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+mlp 102 A clean 0.0
+Training epoch 1
+Validation loss 0.12750166654586792
+Training epoch 2
+Validation loss 0.12138194590806961
+Training epoch 3
+Validation loss 0.12103424966335297
+Training epoch 4
+Validation loss 0.12101496756076813
+Training epoch 5
+Validation loss 0.11946742981672287
+Training epoch 6
+Validation loss 0.1203751489520073
+Training epoch 7
+Validation loss 0.1155816912651062
+Training epoch 8
+Validation loss 0.11466113477945328
+Training epoch 9
+Validation loss 0.11479242891073227
+Training epoch 10
+Validation loss 0.1130477786064148
+Training epoch 11
+Validation loss 0.11317028850317001
+Training epoch 12
+Validation loss 0.11382313072681427
+Training epoch 13
+Validation loss 0.11229030787944794
+Training epoch 14
+Validation loss 0.11132404953241348
+Training epoch 15
+Validation loss 0.11414824426174164
+Training epoch 16
+Validation loss 0.11344333738088608
+Training epoch 17
+Validation loss 0.11045216023921967
+Training epoch 18
+Validation loss 0.1143566146492958
+Training epoch 19
+Validation loss 0.11159062385559082
+Early stopping at epoch 19
+Best model weights saved to results/unsw/mlp_102/A_clean.pt
+{'accuracy': np.float64(0.85195), 'balanced_accuracy': np.float64(0.8386238559027972), 'macro_f1': 0.844665771850232, 'loss': 0.2621295154094696, 'normal_recall': np.float64(0.7069425901201603), 'attack_recall': np.float64(0.970305121685434), 'tn': np.int64(6354), 'fp': np.int64(2634), 'fn': np.int64(327), 'tp': np.int64(10685)}
+mlp 102 A inference 0.1
+{'accuracy': np.float64(0.8203), 'balanced_accuracy': np.float64(0.8098109098445181), 'macro_f1': 0.8138889662193871, 'loss': 0.4709149897098541, 'normal_recall': np.float64(0.7061637739207832), 'attack_recall': np.float64(0.9134580457682528), 'tn': np.int64(6347), 'fp': np.int64(2641), 'fn': np.int64(953), 'tp': np.int64(10059)}
+mlp 102 A inference 0.3
+{'accuracy': np.float64(0.7493), 'balanced_accuracy': np.float64(0.7476363528495273), 'macro_f1': 0.7471552673109914, 'loss': 1.1754591464996338, 'normal_recall': np.float64(0.7311971517578995), 'attack_recall': np.float64(0.7640755539411551), 'tn': np.int64(6572), 'fp': np.int64(2416), 'fn': np.int64(2598), 'tp': np.int64(8414)}
+mlp 102 A inference 0.5
+{'accuracy': np.float64(0.6778), 'balanced_accuracy': np.float64(0.6872265090589366), 'macro_f1': 0.677620447484431, 'loss': 2.0896618366241455, 'normal_recall': np.float64(0.780373831775701), 'attack_recall': np.float64(0.5940791863421722), 'tn': np.int64(7014), 'fp': np.int64(1974), 'fn': np.int64(4470), 'tp': np.int64(6542)}
+mlp 102 A training 0.1
+Training epoch 1
+Validation loss 0.13042886555194855
+Training epoch 2
+Validation loss 0.1251373440027237
+Training epoch 3
+Validation loss 0.12481957674026489
+Training epoch 4
+Validation loss 0.12062552571296692
+Training epoch 5
+Validation loss 0.12234407663345337
+Training epoch 6
+Validation loss 0.1243349239230156
+Training epoch 7
+Validation loss 0.11877477169036865
+Training epoch 8
+Validation loss 0.1166234165430069
+Training epoch 9
+Validation loss 0.11626598984003067
+Training epoch 10
+Validation loss 0.1150195449590683
+Training epoch 11
+Validation loss 0.11999804526567459
+Training epoch 12
+Validation loss 0.1169382780790329
+Training epoch 13
+Validation loss 0.11560732126235962
+Training epoch 14
+Validation loss 0.11526691913604736
+Training epoch 15
+Validation loss 0.11480139195919037
+Early stopping at epoch 15
+Best model weights saved to results/unsw/mlp_102/A_train_0.1.pt
+{'accuracy': np.float64(0.84655), 'balanced_accuracy': np.float64(0.8320841599995861), 'macro_f1': 0.8382016718417221, 'loss': 0.2761247456073761, 'normal_recall': np.float64(0.6891410769915443), 'attack_recall': np.float64(0.975027243007628), 'tn': np.int64(6194), 'fp': np.int64(2794), 'fn': np.int64(275), 'tp': np.int64(10737)}
+mlp 102 A training 0.3
+Training epoch 1
+Validation loss 0.14289063215255737
+Training epoch 2
+Validation loss 0.1309375911951065
+Training epoch 3
+Validation loss 0.13528770208358765
+Training epoch 4
+Validation loss 0.12548202276229858
+Training epoch 5
+Validation loss 0.12474899739027023
+Training epoch 6
+Validation loss 0.12227173149585724
+Training epoch 7
+Validation loss 0.1216171607375145
+Training epoch 8
+Validation loss 0.11996185034513474
+Training epoch 9
+Validation loss 0.12007898837327957
+Training epoch 10
+Validation loss 0.11963670700788498
+Training epoch 11
+Validation loss 0.11800981312990189
+Training epoch 12
+Validation loss 0.11871440708637238
+Training epoch 13
+Validation loss 0.12072912603616714
+Training epoch 14
+Validation loss 0.11684612184762955
+Training epoch 15
+Validation loss 0.11978157609701157
+Training epoch 16
+Validation loss 0.11790280789136887
+Training epoch 17
+Validation loss 0.11926069110631943
+Training epoch 18
+Validation loss 0.120635986328125
+Training epoch 19
+Validation loss 0.11831747740507126
+Early stopping at epoch 19
+Best model weights saved to results/unsw/mlp_102/A_train_0.3.pt
+{'accuracy': np.float64(0.8278), 'balanced_accuracy': np.float64(0.8092598663657933), 'macro_f1': 0.8147833418460931, 'loss': 0.2749987542629242, 'normal_recall': np.float64(0.6260569648420116), 'attack_recall': np.float64(0.992462767889575), 'tn': np.int64(5627), 'fp': np.int64(3361), 'fn': np.int64(83), 'tp': np.int64(10929)}
+mlp 102 A training 0.5
+Training epoch 1
+Validation loss 0.15088704228401184
+Training epoch 2
+Validation loss 0.13450734317302704
+Training epoch 3
+Validation loss 0.1399121880531311
+Training epoch 4
+Validation loss 0.1303468942642212
+Training epoch 5
+Validation loss 0.13031916320323944
+Training epoch 6
+Validation loss 0.1280541568994522
+Training epoch 7
+Validation loss 0.12433386594057083
+Training epoch 8
+Validation loss 0.12216813862323761
+Training epoch 9
+Validation loss 0.12237841635942459
+Training epoch 10
+Validation loss 0.12348056584596634
+Training epoch 11
+Validation loss 0.12059948593378067
+Training epoch 12
+Validation loss 0.1234263926744461
+Training epoch 13
+Validation loss 0.12907837331295013
+Training epoch 14
+Validation loss 0.12089315056800842
+Training epoch 15
+Validation loss 0.12105633318424225
+Training epoch 16
+Validation loss 0.1218605488538742
+Early stopping at epoch 16
+Best model weights saved to results/unsw/mlp_102/A_train_0.5.pt
+{'accuracy': np.float64(0.83035), 'balanced_accuracy': np.float64(0.8132012518285268), 'macro_f1': 0.8188703539735316, 'loss': 0.29584020376205444, 'normal_recall': np.float64(0.6437472185135736), 'attack_recall': np.float64(0.9826552851434799), 'tn': np.int64(5786), 'fp': np.int64(3202), 'fn': np.int64(191), 'tp': np.int64(10821)}
+mlp 102 B clean 0.0
+{'accuracy': np.float64(0.85195), 'balanced_accuracy': np.float64(0.8386238559027972), 'macro_f1': 0.844665771850232, 'loss': 0.2621295154094696, 'normal_recall': np.float64(0.7069425901201603), 'attack_recall': np.float64(0.970305121685434), 'tn': np.int64(6354), 'fp': np.int64(2634), 'fn': np.int64(327), 'tp': np.int64(10685)}
+mlp 102 B inference 0.1
+{'accuracy': np.float64(0.8267), 'balanced_accuracy': np.float64(0.8165838747583047), 'macro_f1': 0.8207223896652344, 'loss': 0.41917872428894043, 'normal_recall': np.float64(0.7166221628838452), 'attack_recall': np.float64(0.9165455866327643), 'tn': np.int64(6441), 'fp': np.int64(2547), 'fn': np.int64(919), 'tp': np.int64(10093)}
+mlp 102 B inference 0.3
+{'accuracy': np.float64(0.7534), 'balanced_accuracy': np.float64(0.7526785522319706), 'macro_f1': 0.7516769134177452, 'loss': 0.9771627187728882, 'normal_recall': np.float64(0.745549621717846), 'attack_recall': np.float64(0.7598074827460952), 'tn': np.int64(6701), 'fp': np.int64(2287), 'fn': np.int64(2645), 'tp': np.int64(8367)}
+mlp 102 B inference 0.5
+{'accuracy': np.float64(0.6829), 'balanced_accuracy': np.float64(0.6920214158087201), 'macro_f1': 0.6827718366497249, 'loss': 1.6826896667480469, 'normal_recall': np.float64(0.7821539830885625), 'attack_recall': np.float64(0.6018888485288776), 'tn': np.int64(7030), 'fp': np.int64(1958), 'fn': np.int64(4384), 'tp': np.int64(6628)}
+mlp 102 B training 0.1
+Training epoch 1
+Validation loss 0.1291462928056717
+Training epoch 2
+Validation loss 0.12336520850658417
+Training epoch 3
+Validation loss 0.12515221536159515
+Training epoch 4
+Validation loss 0.11892841756343842
+Training epoch 5
+Validation loss 0.11945616453886032
+Training epoch 6
+Validation loss 0.12059596180915833
+Training epoch 7
+Validation loss 0.11794212460517883
+Training epoch 8
+Validation loss 0.11720844358205795
+Training epoch 9
+Validation loss 0.11692565679550171
+Training epoch 10
+Validation loss 0.11506327241659164
+Training epoch 11
+Validation loss 0.11739089339971542
+Training epoch 12
+Validation loss 0.11770559102296829
+Training epoch 13
+Validation loss 0.11613593995571136
+Training epoch 14
+Validation loss 0.11453466862440109
+Training epoch 15
+Validation loss 0.11569005995988846
+Early stopping at epoch 15
+Best model weights saved to results/unsw/mlp_102/B_train_0.1.pt
+{'accuracy': np.float64(0.8431), 'balanced_accuracy': np.float64(0.8283070570261095), 'macro_f1': 0.8343363953120051, 'loss': 0.2716248333454132, 'normal_recall': np.float64(0.6821317311971518), 'attack_recall': np.float64(0.9744823828550672), 'tn': np.int64(6131), 'fp': np.int64(2857), 'fn': np.int64(281), 'tp': np.int64(10731)}
+mlp 102 B training 0.3
+Training epoch 1
+Validation loss 0.13993005454540253
+Training epoch 2
+Validation loss 0.12695467472076416
+Training epoch 3
+Validation loss 0.13480383157730103
+Training epoch 4
+Validation loss 0.1218641847372055
+Training epoch 5
+Validation loss 0.12238797545433044
+Training epoch 6
+Validation loss 0.12110298126935959
+Training epoch 7
+Validation loss 0.1218251958489418
+Training epoch 8
+Validation loss 0.1190086081624031
+Training epoch 9
+Validation loss 0.11928442120552063
+Training epoch 10
+Validation loss 0.11941667646169662
+Training epoch 11
+Validation loss 0.11748138070106506
+Training epoch 12
+Validation loss 0.11942465603351593
+Training epoch 13
+Validation loss 0.11963938176631927
+Training epoch 14
+Validation loss 0.11851340532302856
+Training epoch 15
+Validation loss 0.11861862987279892
+Training epoch 16
+Validation loss 0.11824465543031693
+Early stopping at epoch 16
+Best model weights saved to results/unsw/mlp_102/B_train_0.3.pt
+{'accuracy': np.float64(0.841), 'balanced_accuracy': np.float64(0.8264613947870276), 'macro_f1': 0.8323376774851993, 'loss': 0.2895088493824005, 'normal_recall': np.float64(0.6827992879394749), 'attack_recall': np.float64(0.9701235016345805), 'tn': np.int64(6137), 'fp': np.int64(2851), 'fn': np.int64(329), 'tp': np.int64(10683)}
+mlp 102 B training 0.5
+Training epoch 1
+Validation loss 0.14845708012580872
+Training epoch 2
+Validation loss 0.13770583271980286
+Training epoch 3
+Validation loss 0.1302141398191452
+Training epoch 4
+Validation loss 0.12656772136688232
+Training epoch 5
+Validation loss 0.12675116956233978
+Training epoch 6
+Validation loss 0.12662726640701294
+Training epoch 7
+Validation loss 0.1221223846077919
+Training epoch 8
+Validation loss 0.1224239245057106
+Training epoch 9
+Validation loss 0.12236607819795609
+Training epoch 10
+Validation loss 0.1210440918803215
+Training epoch 11
+Validation loss 0.12321963161230087
+Training epoch 12
+Validation loss 0.12231825292110443
+Training epoch 13
+Validation loss 0.12251593917608261
+Training epoch 14
+Validation loss 0.12005412578582764
+Training epoch 15
+Validation loss 0.12016022950410843
+Early stopping at epoch 15
+Best model weights saved to results/unsw/mlp_102/B_train_0.5.pt
+{'accuracy': np.float64(0.8259), 'balanced_accuracy': np.float64(0.8086387451905442), 'macro_f1': 0.8140541802329149, 'loss': 0.2820264995098114, 'normal_recall': np.float64(0.6380729862038274), 'attack_recall': np.float64(0.9792045041772611), 'tn': np.int64(5735), 'fp': np.int64(3253), 'fn': np.int64(229), 'tp': np.int64(10783)}
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+mlp 103 A clean 0.0
+Training epoch 1
+Validation loss 0.13560879230499268
+Training epoch 2
+Validation loss 0.12992942333221436
+Training epoch 3
+Validation loss 0.1259692907333374
+Training epoch 4
+Validation loss 0.13104912638664246
+Training epoch 5
+Validation loss 0.12536528706550598
+Training epoch 6
+Validation loss 0.1231609359383583
+Training epoch 7
+Validation loss 0.1249656230211258
+Training epoch 8
+Validation loss 0.12358593940734863
+Training epoch 9
+Validation loss 0.12559442222118378
+Training epoch 10
+Validation loss 0.12180261313915253
+Training epoch 11
+Validation loss 0.13151323795318604
+Training epoch 12
+Validation loss 0.12332195043563843
+Training epoch 13
+Validation loss 0.1204628199338913
+Training epoch 14
+Validation loss 0.12746362388134003
+Training epoch 15
+Validation loss 0.12407317012548447
+Training epoch 16
+Validation loss 0.12439008802175522
+Training epoch 17
+Validation loss 0.12201927602291107
+Training epoch 18
+Validation loss 0.11932365596294403
+Training epoch 19
+Validation loss 0.12238886952400208
+Training epoch 20
+Validation loss 0.1189582496881485
+Training epoch 21
+Validation loss 0.12046869099140167
+Training epoch 22
+Validation loss 0.12188567221164703
+Training epoch 23
+Validation loss 0.12162993103265762
+Early stopping at epoch 23
+Best model weights saved to results/unsw/mlp_103/A_clean.pt
+{'accuracy': np.float64(0.8446), 'balanced_accuracy': np.float64(0.8294544883754276), 'macro_f1': 0.8356305289066879, 'loss': 0.28810426592826843, 'normal_recall': np.float64(0.6797952825990209), 'attack_recall': np.float64(0.9791136941518344), 'tn': np.int64(6110), 'fp': np.int64(2878), 'fn': np.int64(230), 'tp': np.int64(10782)}
+mlp 103 A inference 0.1
+{'accuracy': np.float64(0.8084), 'balanced_accuracy': np.float64(0.7970618208141589), 'macro_f1': 0.801010879273207, 'loss': 0.6107772588729858, 'normal_recall': np.float64(0.6850244770805518), 'attack_recall': np.float64(0.9090991645477661), 'tn': np.int64(6157), 'fp': np.int64(2831), 'fn': np.int64(1001), 'tp': np.int64(10011)}
+mlp 103 A inference 0.3
+{'accuracy': np.float64(0.7352), 'balanced_accuracy': np.float64(0.7326440500802539), 'macro_f1': 0.7325575725373956, 'loss': 1.5143787860870361, 'normal_recall': np.float64(0.7073876279483756), 'attack_recall': np.float64(0.7579004722121322), 'tn': np.int64(6358), 'fp': np.int64(2630), 'fn': np.int64(2666), 'tp': np.int64(8346)}
+mlp 103 A inference 0.5
+{'accuracy': np.float64(0.67195), 'balanced_accuracy': np.float64(0.6801861455989833), 'macro_f1': 0.6718983231656444, 'loss': 2.686666488647461, 'normal_recall': np.float64(0.7615709835336003), 'attack_recall': np.float64(0.5988013076643661), 'tn': np.int64(6845), 'fp': np.int64(2143), 'fn': np.int64(4418), 'tp': np.int64(6594)}
+mlp 103 A training 0.1
+Training epoch 1
+Validation loss 0.14712049067020416
+Training epoch 2
+Validation loss 0.13352040946483612
+Training epoch 3
+Validation loss 0.129159078001976
+Training epoch 4
+Validation loss 0.12839071452617645
+Training epoch 5
+Validation loss 0.12944096326828003
+Training epoch 6
+Validation loss 0.126168355345726
+Training epoch 7
+Validation loss 0.12845008075237274
+Training epoch 8
+Validation loss 0.12534187734127045
+Training epoch 9
+Validation loss 0.12490640580654144
+Training epoch 10
+Validation loss 0.12449408322572708
+Training epoch 11
+Validation loss 0.12465571612119675
+Training epoch 12
+Validation loss 0.12498309463262558
+Training epoch 13
+Validation loss 0.1213054433465004
+Training epoch 14
+Validation loss 0.12415598332881927
+Training epoch 15
+Validation loss 0.12419193983078003
+Training epoch 16
+Validation loss 0.12274401634931564
+Training epoch 17
+Validation loss 0.12216515839099884
+Training epoch 18
+Validation loss 0.12080607563257217
+Early stopping at epoch 18
+Best model weights saved to results/unsw/mlp_103/A_train_0.1.pt
+{'accuracy': np.float64(0.83415), 'balanced_accuracy': np.float64(0.8169894484165916), 'macro_f1': 0.8228798326836502, 'loss': 0.2925949990749359, 'normal_recall': np.float64(0.6474187805963507), 'attack_recall': np.float64(0.9865601162368326), 'tn': np.int64(5819), 'fp': np.int64(3169), 'fn': np.int64(148), 'tp': np.int64(10864)}
+mlp 103 A training 0.3
+Training epoch 1
+Validation loss 0.16037343442440033
+Training epoch 2
+Validation loss 0.1361142098903656
+Training epoch 3
+Validation loss 0.1333402544260025
+Training epoch 4
+Validation loss 0.13342949748039246
+Training epoch 5
+Validation loss 0.13118977844715118
+Training epoch 6
+Validation loss 0.12991657853126526
+Training epoch 7
+Validation loss 0.12967973947525024
+Training epoch 8
+Validation loss 0.12879103422164917
+Training epoch 9
+Validation loss 0.1286909133195877
+Training epoch 10
+Validation loss 0.12776826322078705
+Training epoch 11
+Validation loss 0.1286281794309616
+Training epoch 12
+Validation loss 0.12710073590278625
+Training epoch 13
+Validation loss 0.1255008727312088
+Training epoch 14
+Validation loss 0.12924116849899292
+Training epoch 15
+Validation loss 0.1248173713684082
+Training epoch 16
+Validation loss 0.12583407759666443
+Training epoch 17
+Validation loss 0.12377192080020905
+Training epoch 18
+Validation loss 0.1265835165977478
+Training epoch 19
+Validation loss 0.12547723948955536
+Training epoch 20
+Validation loss 0.12700021266937256
+Training epoch 21
+Validation loss 0.1263982653617859
+Training epoch 22
+Validation loss 0.12476811558008194
+Early stopping at epoch 22
+Best model weights saved to results/unsw/mlp_103/A_train_0.3.pt
+{'accuracy': np.float64(0.83175), 'balanced_accuracy': np.float64(0.8142783225840451), 'macro_f1': 0.820043755892815, 'loss': 0.2876735329627991, 'normal_recall': np.float64(0.6416332888295505), 'attack_recall': np.float64(0.9869233563385398), 'tn': np.int64(5767), 'fp': np.int64(3221), 'fn': np.int64(144), 'tp': np.int64(10868)}
+mlp 103 A training 0.5
+Training epoch 1
+Validation loss 0.1783069521188736
+Training epoch 2
+Validation loss 0.14653149247169495
+Training epoch 3
+Validation loss 0.1389448046684265
+Training epoch 4
+Validation loss 0.14001473784446716
+Training epoch 5
+Validation loss 0.136815145611763
+Training epoch 6
+Validation loss 0.1365574449300766
+Training epoch 7
+Validation loss 0.13136471807956696
+Training epoch 8
+Validation loss 0.13176095485687256
+Training epoch 9
+Validation loss 0.13703881204128265
+Training epoch 10
+Validation loss 0.1349959522485733
+Training epoch 11
+Validation loss 0.1424941122531891
+Training epoch 12
+Validation loss 0.134691521525383
+Early stopping at epoch 12
+Best model weights saved to results/unsw/mlp_103/A_train_0.5.pt
+{'accuracy': np.float64(0.81875), 'balanced_accuracy': np.float64(0.7996305482824013), 'macro_f1': 0.8045149712964209, 'loss': 0.2809355556964874, 'normal_recall': np.float64(0.6107031597685804), 'attack_recall': np.float64(0.9885579367962223), 'tn': np.int64(5489), 'fp': np.int64(3499), 'fn': np.int64(126), 'tp': np.int64(10886)}
+mlp 103 B clean 0.0
+{'accuracy': np.float64(0.8446), 'balanced_accuracy': np.float64(0.8294544883754276), 'macro_f1': 0.8356305289066879, 'loss': 0.28810426592826843, 'normal_recall': np.float64(0.6797952825990209), 'attack_recall': np.float64(0.9791136941518344), 'tn': np.int64(6110), 'fp': np.int64(2878), 'fn': np.int64(230), 'tp': np.int64(10782)}
+mlp 103 B inference 0.1
+{'accuracy': np.float64(0.8129), 'balanced_accuracy': np.float64(0.8030091702364262), 'macro_f1': 0.8067066890229855, 'loss': 0.5439755320549011, 'normal_recall': np.float64(0.7052736982643525), 'attack_recall': np.float64(0.9007446422084998), 'tn': np.int64(6339), 'fp': np.int64(2649), 'fn': np.int64(1093), 'tp': np.int64(9919)}
+mlp 103 B inference 0.3
+{'accuracy': np.float64(0.7362), 'balanced_accuracy': np.float64(0.7367933852474082), 'macro_f1': 0.734949041642349, 'loss': 1.29707932472229, 'normal_recall': np.float64(0.742656875834446), 'attack_recall': np.float64(0.7309298946603705), 'tn': np.int64(6675), 'fp': np.int64(2313), 'fn': np.int64(2963), 'tp': np.int64(8049)}
+mlp 103 B inference 0.5
+{'accuracy': np.float64(0.6652), 'balanced_accuracy': np.float64(0.6777578160071684), 'macro_f1': 0.6641655459228288, 'loss': 2.3259315490722656, 'normal_recall': np.float64(0.8018469069870939), 'attack_recall': np.float64(0.553668725027243), 'tn': np.int64(7207), 'fp': np.int64(1781), 'fn': np.int64(4915), 'tp': np.int64(6097)}
+mlp 103 B training 0.1
+Training epoch 1
+Validation loss 0.14759689569473267
+Training epoch 2
+Validation loss 0.13632436096668243
+Training epoch 3
+Validation loss 0.12908323109149933
+Training epoch 4
+Validation loss 0.13206449151039124
+Training epoch 5
+Validation loss 0.12807735800743103
+Training epoch 6
+Validation loss 0.1252565234899521
+Training epoch 7
+Validation loss 0.12889184057712555
+Training epoch 8
+Validation loss 0.1258578598499298
+Training epoch 9
+Validation loss 0.12626907229423523
+Training epoch 10
+Validation loss 0.12545734643936157
+Training epoch 11
+Validation loss 0.12591677904129028
+Early stopping at epoch 11
+Best model weights saved to results/unsw/mlp_103/B_train_0.1.pt
+{'accuracy': np.float64(0.833), 'balanced_accuracy': np.float64(0.8164359194832324), 'macro_f1': 0.8222148997945156, 'loss': 0.29092130064964294, 'normal_recall': np.float64(0.6527592345349355), 'attack_recall': np.float64(0.9801126044315293), 'tn': np.int64(5867), 'fp': np.int64(3121), 'fn': np.int64(219), 'tp': np.int64(10793)}
+mlp 103 B training 0.3
+Training epoch 1
+Validation loss 0.14053542912006378
+Training epoch 2
+Validation loss 0.14171992242336273
+Training epoch 3
+Validation loss 0.13219007849693298
+Training epoch 4
+Validation loss 0.13123877346515656
+Training epoch 5
+Validation loss 0.130067378282547
+Training epoch 6
+Validation loss 0.1276470273733139
+Training epoch 7
+Validation loss 0.12727710604667664
+Training epoch 8
+Validation loss 0.12935936450958252
+Training epoch 9
+Validation loss 0.13031086325645447
+Training epoch 10
+Validation loss 0.13027822971343994
+Training epoch 11
+Validation loss 0.1282048225402832
+Early stopping at epoch 11
+Best model weights saved to results/unsw/mlp_103/B_train_0.3.pt
+{'accuracy': np.float64(0.8283), 'balanced_accuracy': np.float64(0.811237399149142), 'macro_f1': 0.8167848372454466, 'loss': 0.2706126868724823, 'normal_recall': np.float64(0.6426346239430352), 'attack_recall': np.float64(0.9798401743552488), 'tn': np.int64(5776), 'fp': np.int64(3212), 'fn': np.int64(222), 'tp': np.int64(10790)}
+mlp 103 B training 0.5
+Training epoch 1
+Validation loss 0.1612514704465866
+Training epoch 2
+Validation loss 0.14707835018634796
+Training epoch 3
+Validation loss 0.13792204856872559
+Training epoch 4
+Validation loss 0.13634775578975677
+Training epoch 5
+Validation loss 0.1367771327495575
+Training epoch 6
+Validation loss 0.13276736438274384
+Training epoch 7
+Validation loss 0.13194164633750916
+Training epoch 8
+Validation loss 0.13417823612689972
+Training epoch 9
+Validation loss 0.12961842119693756
+Training epoch 10
+Validation loss 0.13415570557117462
+Training epoch 11
+Validation loss 0.13220906257629395
+Training epoch 12
+Validation loss 0.13164059817790985
+Training epoch 13
+Validation loss 0.12997442483901978
+Training epoch 14
+Validation loss 0.1304367035627365
+Early stopping at epoch 14
+Best model weights saved to results/unsw/mlp_103/B_train_0.5.pt
+{'accuracy': np.float64(0.8168), 'balanced_accuracy': np.float64(0.7968066070577859), 'macro_f1': 0.8014317636947809, 'loss': 0.29033681750297546, 'normal_recall': np.float64(0.5992434356920339), 'attack_recall': np.float64(0.9943697784235379), 'tn': np.int64(5386), 'fp': np.int64(3602), 'fn': np.int64(62), 'tp': np.int64(10950)}
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+ft 101 A clean 0.0
+Training epoch 1
+Validation loss 0.13833633065223694
+Training epoch 2
+Validation loss 0.1322813779115677
+Training epoch 3
+Validation loss 0.1387905478477478
+Training epoch 4
+Validation loss 0.1260310411453247
+Training epoch 5
+Validation loss 0.1250765025615692
+Training epoch 6
+Validation loss 0.12026321887969971
+Training epoch 7
+Validation loss 0.12067688256502151
+Training epoch 8
+Validation loss 0.11982805281877518
+Training epoch 9
+Validation loss 0.1191164031624794
+Training epoch 10
+Validation loss 0.12386590242385864
+Training epoch 11
+Validation loss 0.1190987303853035
+Training epoch 12
+Validation loss 0.11764325201511383
+Training epoch 13
+Validation loss 0.11966095119714737
+Training epoch 14
+Validation loss 0.11703238636255264
+Training epoch 15
+Validation loss 0.11646483093500137
+Training epoch 16
+Validation loss 0.1193556860089302
+Training epoch 17
+Validation loss 0.11662829667329788
+Training epoch 18
+Validation loss 0.11784161627292633
+Training epoch 19
+Validation loss 0.11657672375440598
+Training epoch 20
+Validation loss 0.11709228157997131
+Early stopping at epoch 20
+Best model weights saved to results/unsw/ft_101/A_clean.pt
+{'accuracy': np.float64(0.86835), 'balanced_accuracy': np.float64(0.8555718679513112), 'macro_f1': 0.8621025386197277, 'loss': 0.23211531341075897, 'normal_recall': np.float64(0.729305740987984), 'attack_recall': np.float64(0.9818379949146385), 'tn': np.int64(6555), 'fp': np.int64(2433), 'fn': np.int64(200), 'tp': np.int64(10812)}
+ft 101 A inference 0.1
+{'accuracy': np.float64(0.84025), 'balanced_accuracy': np.float64(0.8267618923144247), 'macro_f1': 0.8323596194997811, 'loss': 0.37156859040260315, 'normal_recall': np.float64(0.6934801958166444), 'attack_recall': np.float64(0.9600435888122049), 'tn': np.int64(6233), 'fp': np.int64(2755), 'fn': np.int64(440), 'tp': np.int64(10572)}
+ft 101 A inference 0.3
+{'accuracy': np.float64(0.77735), 'balanced_accuracy': np.float64(0.7677508138954615), 'macro_f1': 0.7705175022804405, 'loss': 0.908348798751831, 'normal_recall': np.float64(0.6728971962616822), 'attack_recall': np.float64(0.8626044315292408), 'tn': np.int64(6048), 'fp': np.int64(2940), 'fn': np.int64(1513), 'tp': np.int64(9499)}
+ft 101 A inference 0.5
+{'accuracy': np.float64(0.69475), 'balanced_accuracy': np.float64(0.6950116198035206), 'macro_f1': 0.6933424225534217, 'loss': 1.6987431049346924, 'normal_recall': np.float64(0.6975967957276369), 'attack_recall': np.float64(0.6924264438794043), 'tn': np.int64(6270), 'fp': np.int64(2718), 'fn': np.int64(3387), 'tp': np.int64(7625)}
+ft 101 A training 0.1
+Training epoch 1
+Validation loss 0.1494930237531662
+Training epoch 2
+Validation loss 0.14054380357265472
+Training epoch 3
+Validation loss 0.1503516286611557
+Training epoch 4
+Validation loss 0.14513032138347626
+Training epoch 5
+Validation loss 0.1288217157125473
+Training epoch 6
+Validation loss 0.12809747457504272
+Training epoch 7
+Validation loss 0.1244683489203453
+Training epoch 8
+Validation loss 0.12373155355453491
+Training epoch 9
+Validation loss 0.12354651093482971
+Training epoch 10
+Validation loss 0.12429098039865494
+Training epoch 11
+Validation loss 0.1194208636879921
+Training epoch 12
+Validation loss 0.11776955425739288
+Training epoch 13
+Validation loss 0.11769941449165344
+Training epoch 14
+Validation loss 0.12044282257556915
+Training epoch 15
+Validation loss 0.11688393354415894
+Training epoch 16
+Validation loss 0.12027404457330704
+Training epoch 17
+Validation loss 0.12408316880464554
+Early stopping at epoch 17
+Best model weights saved to results/unsw/ft_101/A_train_0.1.pt
+{'accuracy': np.float64(0.8573), 'balanced_accuracy': np.float64(0.8429198328933877), 'macro_f1': 0.8495184865748344, 'loss': 0.24226853251457214, 'normal_recall': np.float64(0.7008233199821985), 'attack_recall': np.float64(0.9850163458045769), 'tn': np.int64(6299), 'fp': np.int64(2689), 'fn': np.int64(165), 'tp': np.int64(10847)}
+ft 101 A training 0.3
+Training epoch 1
+Validation loss 0.1586485058069229
+Training epoch 2
+Validation loss 0.1487201303243637
+Training epoch 3
+Validation loss 0.15379533171653748
+Training epoch 4
+Validation loss 0.13714125752449036
+Training epoch 5
+Validation loss 0.1326378732919693
+Training epoch 6
+Validation loss 0.1271408498287201
+Training epoch 7
+Validation loss 0.12826669216156006
+Training epoch 8
+Validation loss 0.12896357476711273
+Training epoch 9
+Validation loss 0.12621933221817017
+Training epoch 10
+Validation loss 0.12561222910881042
+Training epoch 11
+Validation loss 0.12512655556201935
+Training epoch 12
+Validation loss 0.1235702633857727
+Training epoch 13
+Validation loss 0.12623019516468048
+Training epoch 14
+Validation loss 0.1236853301525116
+Training epoch 15
+Validation loss 0.12051085382699966
+Training epoch 16
+Validation loss 0.12095160037279129
+Training epoch 17
+Validation loss 0.12313758581876755
+Training epoch 18
+Validation loss 0.12211381644010544
+Training epoch 19
+Validation loss 0.11980612576007843
+Training epoch 20
+Validation loss 0.12583404779434204
+Early stopping at epoch 20
+Best model weights saved to results/unsw/ft_101/A_train_0.3.pt
+{'accuracy': np.float64(0.86), 'balanced_accuracy': np.float64(0.846854287372872), 'macro_f1': 0.8531750846005162, 'loss': 0.24139989912509918, 'normal_recall': np.float64(0.7169559412550067), 'attack_recall': np.float64(0.9767526334907374), 'tn': np.int64(6444), 'fp': np.int64(2544), 'fn': np.int64(256), 'tp': np.int64(10756)}
+ft 101 A training 0.5
+Training epoch 1
+Validation loss 0.16383476555347443
+Training epoch 2
+Validation loss 0.16143390536308289
+Training epoch 3
+Validation loss 0.1566368192434311
+Training epoch 4
+Validation loss 0.15826596319675446
+Training epoch 5
+Validation loss 0.14354796707630157
+Training epoch 6
+Validation loss 0.1370052546262741
+Training epoch 7
+Validation loss 0.13352179527282715
+Training epoch 8
+Validation loss 0.1363448202610016
+Training epoch 9
+Validation loss 0.13202035427093506
+Training epoch 10
+Validation loss 0.136317178606987
+Training epoch 11
+Validation loss 0.13038969039916992
+Training epoch 12
+Validation loss 0.1261088103055954
+Training epoch 13
+Validation loss 0.12358906120061874
+Training epoch 14
+Validation loss 0.12543471157550812
+Training epoch 15
+Validation loss 0.1240430399775505
+Training epoch 16
+Validation loss 0.12373293191194534
+Training epoch 17
+Validation loss 0.12403452396392822
+Training epoch 18
+Validation loss 0.12506157159805298
+Early stopping at epoch 18
+Best model weights saved to results/unsw/ft_101/A_train_0.5.pt
+{'accuracy': np.float64(0.8496), 'balanced_accuracy': np.float64(0.834444877142563), 'macro_f1': 0.8408718798985593, 'loss': 0.25057104229927063, 'normal_recall': np.float64(0.6846906987093903), 'attack_recall': np.float64(0.9841990555757356), 'tn': np.int64(6154), 'fp': np.int64(2834), 'fn': np.int64(174), 'tp': np.int64(10838)}
+ft 101 B clean 0.0
+{'accuracy': np.float64(0.86835), 'balanced_accuracy': np.float64(0.8555718679513112), 'macro_f1': 0.8621025386197277, 'loss': 0.23211531341075897, 'normal_recall': np.float64(0.729305740987984), 'attack_recall': np.float64(0.9818379949146385), 'tn': np.int64(6555), 'fp': np.int64(2433), 'fn': np.int64(200), 'tp': np.int64(10812)}
+ft 101 B inference 0.1
+{'accuracy': np.float64(0.84725), 'balanced_accuracy': np.float64(0.8338036500538071), 'macro_f1': 0.8396834495923506, 'loss': 0.33819326758384705, 'normal_recall': np.float64(0.7009345794392523), 'attack_recall': np.float64(0.9666727206683617), 'tn': np.int64(6300), 'fp': np.int64(2688), 'fn': np.int64(367), 'tp': np.int64(10645)}
+ft 101 B inference 0.3
+{'accuracy': np.float64(0.7938), 'balanced_accuracy': np.float64(0.7836604110804558), 'macro_f1': 0.7869349921818471, 'loss': 0.7318296432495117, 'normal_recall': np.float64(0.683466844681798), 'attack_recall': np.float64(0.8838539774791137), 'tn': np.int64(6143), 'fp': np.int64(2845), 'fn': np.int64(1279), 'tp': np.int64(9733)}
+ft 101 B inference 0.5
+{'accuracy': np.float64(0.71605), 'balanced_accuracy': np.float64(0.7143643799352439), 'macro_f1': 0.7137854410727755, 'loss': 1.2557517290115356, 'normal_recall': np.float64(0.6977080551846907), 'attack_recall': np.float64(0.7310207046857973), 'tn': np.int64(6271), 'fp': np.int64(2717), 'fn': np.int64(2962), 'tp': np.int64(8050)}
+ft 101 B training 0.1
+Training epoch 1
+Validation loss 0.15478390455245972
+Training epoch 2
+Validation loss 0.13522334396839142
+Training epoch 3
+Validation loss 0.16991177201271057
+Training epoch 4
+Validation loss 0.13013388216495514
+Training epoch 5
+Validation loss 0.12553325295448303
+Training epoch 6
+Validation loss 0.12160547077655792
+Training epoch 7
+Validation loss 0.12291698902845383
+Training epoch 8
+Validation loss 0.12132855504751205
+Training epoch 9
+Validation loss 0.12086851894855499
+Training epoch 10
+Validation loss 0.12852463126182556
+Training epoch 11
+Validation loss 0.12037565559148788
+Training epoch 12
+Validation loss 0.11738336086273193
+Training epoch 13
+Validation loss 0.11918959021568298
+Training epoch 14
+Validation loss 0.11946907639503479
+Training epoch 15
+Validation loss 0.11543857306241989
+Training epoch 16
+Validation loss 0.1190987080335617
+Training epoch 17
+Validation loss 0.1192123293876648
+Training epoch 18
+Validation loss 0.12141227722167969
+Training epoch 19
+Validation loss 0.114750437438488
+Training epoch 20
+Validation loss 0.11733264476060867
+Early stopping at epoch 20
+Best model weights saved to results/unsw/ft_101/B_train_0.1.pt
+{'accuracy': np.float64(0.8707), 'balanced_accuracy': np.float64(0.8584216336557877), 'macro_f1': 0.8648412408280722, 'loss': 0.22780810296535492, 'normal_recall': np.float64(0.7370939029817535), 'attack_recall': np.float64(0.979749364329822), 'tn': np.int64(6625), 'fp': np.int64(2363), 'fn': np.int64(223), 'tp': np.int64(10789)}
+ft 101 B training 0.3
+Training epoch 1
+Validation loss 0.15778306126594543
+Training epoch 2
+Validation loss 0.15082749724388123
+Training epoch 3
+Validation loss 0.1500849425792694
+Training epoch 4
+Validation loss 0.13987892866134644
+Training epoch 5
+Validation loss 0.140114426612854
+Training epoch 6
+Validation loss 0.12826190888881683
+Training epoch 7
+Validation loss 0.1278863400220871
+Training epoch 8
+Validation loss 0.1278570294380188
+Training epoch 9
+Validation loss 0.13449983298778534
+Training epoch 10
+Validation loss 0.13239140808582306
+Training epoch 11
+Validation loss 0.12334807217121124
+Training epoch 12
+Validation loss 0.12693756818771362
+Training epoch 13
+Validation loss 0.12771323323249817
+Training epoch 14
+Validation loss 0.12311557680368423
+Training epoch 15
+Validation loss 0.12076461315155029
+Training epoch 16
+Validation loss 0.1225602924823761
+Training epoch 17
+Validation loss 0.121559277176857
+Training epoch 18
+Validation loss 0.12116912752389908
+Training epoch 19
+Validation loss 0.12044475972652435
+Training epoch 20
+Validation loss 0.1196741908788681
+Training epoch 21
+Validation loss 0.1272680163383484
+Training epoch 22
+Validation loss 0.12025205045938492
+Training epoch 23
+Validation loss 0.12148187309503555
+Training epoch 24
+Validation loss 0.12240526080131531
+Training epoch 25
+Validation loss 0.12067734450101852
+Early stopping at epoch 25
+Best model weights saved to results/unsw/ft_101/B_train_0.3.pt
+{'accuracy': np.float64(0.8865), 'balanced_accuracy': np.float64(0.8770128747358346), 'macro_f1': 0.8825894964149712, 'loss': 0.23676593601703644, 'normal_recall': np.float64(0.783266577659101), 'attack_recall': np.float64(0.9707591718125681), 'tn': np.int64(7040), 'fp': np.int64(1948), 'fn': np.int64(322), 'tp': np.int64(10690)}
+ft 101 B training 0.5
+Training epoch 1
+Validation loss 0.16822022199630737
+Training epoch 2
+Validation loss 0.15308493375778198
+Training epoch 3
+Validation loss 0.14559082686901093
+Training epoch 4
+Validation loss 0.13841263949871063
+Training epoch 5
+Validation loss 0.13751347362995148
+Training epoch 6
+Validation loss 0.13213734328746796
+Training epoch 7
+Validation loss 0.1331789791584015
+Training epoch 8
+Validation loss 0.13806365430355072
+Training epoch 9
+Validation loss 0.14222070574760437
+Training epoch 10
+Validation loss 0.13606800138950348
+Training epoch 11
+Validation loss 0.1311313509941101
+Training epoch 12
+Validation loss 0.12891218066215515
+Training epoch 13
+Validation loss 0.12867408990859985
+Training epoch 14
+Validation loss 0.127645343542099
+Training epoch 15
+Validation loss 0.12478075921535492
+Training epoch 16
+Validation loss 0.12916938960552216
+Training epoch 17
+Validation loss 0.1299021691083908
+Training epoch 18
+Validation loss 0.1305878907442093
+Training epoch 19
+Validation loss 0.12359819561243057
+Training epoch 20
+Validation loss 0.12327845394611359
+Training epoch 21
+Validation loss 0.12407972663640976
+Training epoch 22
+Validation loss 0.1296786069869995
+Training epoch 23
+Validation loss 0.12519679963588715
+Training epoch 24
+Validation loss 0.12162235379219055
+Training epoch 25
+Validation loss 0.12312129139900208
+Training epoch 26
+Validation loss 0.12135336548089981
+Training epoch 27
+Validation loss 0.12318594753742218
+Training epoch 28
+Validation loss 0.12077599763870239
+Training epoch 29
+Validation loss 0.12739917635917664
+Early stopping at epoch 29
+Best model weights saved to results/unsw/ft_101/B_train_0.5.pt
+{'accuracy': np.float64(0.85285), 'balanced_accuracy': np.float64(0.8378358657489156), 'macro_f1': 0.844391277514063, 'loss': 0.2682684659957886, 'normal_recall': np.float64(0.6894748553627058), 'attack_recall': np.float64(0.9861968761351253), 'tn': np.int64(6197), 'fp': np.int64(2791), 'fn': np.int64(152), 'tp': np.int64(10860)}
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+ft 102 A clean 0.0
+Training epoch 1
+Validation loss 0.1434427797794342
+Training epoch 2
+Validation loss 0.13219882547855377
+Training epoch 3
+Validation loss 0.1367509514093399
+Training epoch 4
+Validation loss 0.12228439748287201
+Training epoch 5
+Validation loss 0.12070029228925705
+Training epoch 6
+Validation loss 0.12233632802963257
+Training epoch 7
+Validation loss 0.12057800590991974
+Training epoch 8
+Validation loss 0.11477265506982803
+Training epoch 9
+Validation loss 0.12780757248401642
+Training epoch 10
+Validation loss 0.130621537566185
+Training epoch 11
+Validation loss 0.11563730239868164
+Training epoch 12
+Validation loss 0.11724654585123062
+Training epoch 13
+Validation loss 0.1167483776807785
+Early stopping at epoch 13
+Best model weights saved to results/unsw/ft_102/A_clean.pt
+{'accuracy': np.float64(0.8362), 'balanced_accuracy': np.float64(0.820200716425226), 'macro_f1': 0.8260907953202371, 'loss': 0.2521846890449524, 'normal_recall': np.float64(0.6621050289274588), 'attack_recall': np.float64(0.9782964039229931), 'tn': np.int64(5951), 'fp': np.int64(3037), 'fn': np.int64(239), 'tp': np.int64(10773)}
+ft 102 A inference 0.1
+{'accuracy': np.float64(0.81695), 'balanced_accuracy': np.float64(0.802689112383125), 'macro_f1': 0.8074474098101432, 'loss': 0.4071160554885864, 'normal_recall': np.float64(0.6617712505562973), 'attack_recall': np.float64(0.9436069742099528), 'tn': np.int64(5948), 'fp': np.int64(3040), 'fn': np.int64(621), 'tp': np.int64(10391)}
+ft 102 A inference 0.3
+{'accuracy': np.float64(0.76595), 'balanced_accuracy': np.float64(0.7579812797981762), 'macro_f1': 0.7601541975376229, 'loss': 0.9213361144065857, 'normal_recall': np.float64(0.6792389853137517), 'attack_recall': np.float64(0.8367235742826008), 'tn': np.int64(6105), 'fp': np.int64(2883), 'fn': np.int64(1798), 'tp': np.int64(9214)}
+ft 102 A inference 0.5
+{'accuracy': np.float64(0.69835), 'balanced_accuracy': np.float64(0.7011232517150445), 'macro_f1': 0.6977768027284968, 'loss': 1.6360174417495728, 'normal_recall': np.float64(0.728526924788607), 'attack_recall': np.float64(0.673719578641482), 'tn': np.int64(6548), 'fp': np.int64(2440), 'fn': np.int64(3593), 'tp': np.int64(7419)}
+ft 102 A training 0.1
+Training epoch 1
+Validation loss 0.1471867710351944
+Training epoch 2
+Validation loss 0.1399245411157608
+Training epoch 3
+Validation loss 0.14515893161296844
+Training epoch 4
+Validation loss 0.12654732167720795
+Training epoch 5
+Validation loss 0.1245138943195343
+Training epoch 6
+Validation loss 0.12026076763868332
+Training epoch 7
+Validation loss 0.12622976303100586
+Training epoch 8
+Validation loss 0.12104851007461548
+Training epoch 9
+Validation loss 0.11864469945430756
+Training epoch 10
+Validation loss 0.13336269557476044
+Training epoch 11
+Validation loss 0.11643970012664795
+Training epoch 12
+Validation loss 0.11805073171854019
+Training epoch 13
+Validation loss 0.11566699296236038
+Training epoch 14
+Validation loss 0.11886747926473618
+Training epoch 15
+Validation loss 0.11798039823770523
+Training epoch 16
+Validation loss 0.11573971807956696
+Early stopping at epoch 16
+Best model weights saved to results/unsw/ft_102/A_train_0.1.pt
+{'accuracy': np.float64(0.85955), 'balanced_accuracy': np.float64(0.8480202484937336), 'macro_f1': 0.8537131453568082, 'loss': 0.2435166984796524, 'normal_recall': np.float64(0.7340898976412995), 'attack_recall': np.float64(0.9619505993461678), 'tn': np.int64(6598), 'fp': np.int64(2390), 'fn': np.int64(419), 'tp': np.int64(10593)}
+ft 102 A training 0.3
+Training epoch 1
+Validation loss 0.15180370211601257
+Training epoch 2
+Validation loss 0.14044614136219025
+Training epoch 3
+Validation loss 0.13385790586471558
+Training epoch 4
+Validation loss 0.13014112412929535
+Training epoch 5
+Validation loss 0.1267884075641632
+Training epoch 6
+Validation loss 0.12422874569892883
+Training epoch 7
+Validation loss 0.12490896135568619
+Training epoch 8
+Validation loss 0.11893963813781738
+Training epoch 9
+Validation loss 0.11772868782281876
+Training epoch 10
+Validation loss 0.11891642212867737
+Training epoch 11
+Validation loss 0.1214570552110672
+Training epoch 12
+Validation loss 0.11979585886001587
+Training epoch 13
+Validation loss 0.11367113888263702
+Training epoch 14
+Validation loss 0.11463198065757751
+Training epoch 15
+Validation loss 0.11613155156373978
+Training epoch 16
+Validation loss 0.11583489924669266
+Training epoch 17
+Validation loss 0.11366885900497437
+Training epoch 18
+Validation loss 0.11229201406240463
+Training epoch 19
+Validation loss 0.11426735669374466
+Training epoch 20
+Validation loss 0.11700586974620819
+Training epoch 21
+Validation loss 0.11029695719480515
+Training epoch 22
+Validation loss 0.11105803400278091
+Training epoch 23
+Validation loss 0.10988913476467133
+Training epoch 24
+Validation loss 0.10959184914827347
+Training epoch 25
+Validation loss 0.11272744089365005
+Training epoch 26
+Validation loss 0.11188691109418869
+Early stopping at epoch 26
+Best model weights saved to results/unsw/ft_102/A_train_0.3.pt
+{'accuracy': np.float64(0.8652), 'balanced_accuracy': np.float64(0.8516377569899471), 'macro_f1': 0.8583307350125162, 'loss': 0.2549154758453369, 'normal_recall': np.float64(0.7176234979973297), 'attack_recall': np.float64(0.9856520159825645), 'tn': np.int64(6450), 'fp': np.int64(2538), 'fn': np.int64(158), 'tp': np.int64(10854)}
+ft 102 A training 0.5
+Training epoch 1
+Validation loss 0.16611012816429138
+Training epoch 2
+Validation loss 0.14562375843524933
+Training epoch 3
+Validation loss 0.13571776449680328
+Training epoch 4
+Validation loss 0.13201002776622772
+Training epoch 5
+Validation loss 0.1305924654006958
+Training epoch 6
+Validation loss 0.12953084707260132
+Training epoch 7
+Validation loss 0.12592336535453796
+Training epoch 8
+Validation loss 0.12502631545066833
+Training epoch 9
+Validation loss 0.12395536154508591
+Training epoch 10
+Validation loss 0.11983691155910492
+Training epoch 11
+Validation loss 0.1239040419459343
+Training epoch 12
+Validation loss 0.12373007833957672
+Training epoch 13
+Validation loss 0.12226445227861404
+Training epoch 14
+Validation loss 0.12160814553499222
+Training epoch 15
+Validation loss 0.12510748207569122
+Early stopping at epoch 15
+Best model weights saved to results/unsw/ft_102/A_train_0.5.pt
+{'accuracy': np.float64(0.85465), 'balanced_accuracy': np.float64(0.8423231419185706), 'macro_f1': 0.8481397983329433, 'loss': 0.2534883916378021, 'normal_recall': np.float64(0.7205162438807299), 'attack_recall': np.float64(0.9641300399564112), 'tn': np.int64(6476), 'fp': np.int64(2512), 'fn': np.int64(395), 'tp': np.int64(10617)}
+ft 102 B clean 0.0
+{'accuracy': np.float64(0.8362), 'balanced_accuracy': np.float64(0.820200716425226), 'macro_f1': 0.8260907953202371, 'loss': 0.2521846890449524, 'normal_recall': np.float64(0.6621050289274588), 'attack_recall': np.float64(0.9782964039229931), 'tn': np.int64(5951), 'fp': np.int64(3037), 'fn': np.int64(239), 'tp': np.int64(10773)}
+ft 102 B inference 0.1
+{'accuracy': np.float64(0.8238), 'balanced_accuracy': np.float64(0.8093594866206562), 'macro_f1': 0.8144393640287274, 'loss': 0.36383533477783203, 'normal_recall': np.float64(0.6666666666666666), 'attack_recall': np.float64(0.9520523065746458), 'tn': np.int64(5992), 'fp': np.int64(2996), 'fn': np.int64(528), 'tp': np.int64(10484)}
+ft 102 B inference 0.3
+{'accuracy': np.float64(0.77905), 'balanced_accuracy': np.float64(0.7700614380137314), 'macro_f1': 0.7727306478237281, 'loss': 0.7633334994316101, 'normal_recall': np.float64(0.6812416555407209), 'attack_recall': np.float64(0.8588812204867418), 'tn': np.int64(6123), 'fp': np.int64(2865), 'fn': np.int64(1554), 'tp': np.int64(9458)}
+ft 102 B inference 0.5
+{'accuracy': np.float64(0.7165), 'balanced_accuracy': np.float64(0.7174416758769937), 'macro_f1': 0.7153594767337297, 'loss': 1.3191262483596802, 'normal_recall': np.float64(0.7267467734757455), 'attack_recall': np.float64(0.708136578278242), 'tn': np.int64(6532), 'fp': np.int64(2456), 'fn': np.int64(3214), 'tp': np.int64(7798)}
+ft 102 B training 0.1
+Training epoch 1
+Validation loss 0.14672483503818512
+Training epoch 2
+Validation loss 0.14119727909564972
+Training epoch 3
+Validation loss 0.14631611108779907
+Training epoch 4
+Validation loss 0.1260703057050705
+Training epoch 5
+Validation loss 0.12530942261219025
+Training epoch 6
+Validation loss 0.12367212772369385
+Training epoch 7
+Validation loss 0.13191533088684082
+Training epoch 8
+Validation loss 0.12057150900363922
+Training epoch 9
+Validation loss 0.12379160523414612
+Training epoch 10
+Validation loss 0.1419655978679657
+Training epoch 11
+Validation loss 0.11398264020681381
+Training epoch 12
+Validation loss 0.11606182903051376
+Training epoch 13
+Validation loss 0.11496003717184067
+Training epoch 14
+Validation loss 0.12645190954208374
+Training epoch 15
+Validation loss 0.11491604894399643
+Training epoch 16
+Validation loss 0.11377153545618057
+Early stopping at epoch 16
+Best model weights saved to results/unsw/ft_102/B_train_0.1.pt
+{'accuracy': np.float64(0.8382), 'balanced_accuracy': np.float64(0.8223543325556083), 'macro_f1': 0.8283281766003538, 'loss': 0.26614293456077576, 'normal_recall': np.float64(0.6657765910102359), 'attack_recall': np.float64(0.9789320741009807), 'tn': np.int64(5984), 'fp': np.int64(3004), 'fn': np.int64(232), 'tp': np.int64(10780)}
+ft 102 B training 0.3
+Training epoch 1
+Validation loss 0.15587180852890015
+Training epoch 2
+Validation loss 0.1433972865343094
+Training epoch 3
+Validation loss 0.14342041313648224
+Training epoch 4
+Validation loss 0.13784611225128174
+Training epoch 5
+Validation loss 0.1298763006925583
+Training epoch 6
+Validation loss 0.1334332525730133
+Training epoch 7
+Validation loss 0.12610399723052979
+Training epoch 8
+Validation loss 0.12271523475646973
+Training epoch 9
+Validation loss 0.11954941600561142
+Training epoch 10
+Validation loss 0.12968586385250092
+Training epoch 11
+Validation loss 0.11577986180782318
+Training epoch 12
+Validation loss 0.11728625744581223
+Training epoch 13
+Validation loss 0.11480876803398132
+Training epoch 14
+Validation loss 0.11679591983556747
+Training epoch 15
+Validation loss 0.11901314556598663
+Training epoch 16
+Validation loss 0.11221572011709213
+Training epoch 17
+Validation loss 0.11354992538690567
+Training epoch 18
+Validation loss 0.11142262816429138
+Training epoch 19
+Validation loss 0.11151303350925446
+Training epoch 20
+Validation loss 0.1159750372171402
+Training epoch 21
+Validation loss 0.1103101298213005
+Training epoch 22
+Validation loss 0.1121811494231224
+Training epoch 23
+Validation loss 0.10967260599136353
+Training epoch 24
+Validation loss 0.10965324938297272
+Training epoch 25
+Validation loss 0.11127116531133652
+Training epoch 26
+Validation loss 0.11134948581457138
+Early stopping at epoch 26
+Best model weights saved to results/unsw/ft_102/B_train_0.3.pt
+{'accuracy': np.float64(0.867), 'balanced_accuracy': np.float64(0.8535688542062219), 'macro_f1': 0.8602934117765868, 'loss': 0.2517949044704437, 'normal_recall': np.float64(0.7208500222518914), 'attack_recall': np.float64(0.9862876861605522), 'tn': np.int64(6479), 'fp': np.int64(2509), 'fn': np.int64(151), 'tp': np.int64(10861)}
+ft 102 B training 0.5
+Training epoch 1
+Validation loss 0.1727864295244217
+Training epoch 2
+Validation loss 0.15391723811626434
+Training epoch 3
+Validation loss 0.14771197736263275
+Training epoch 4
+Validation loss 0.15323485434055328
+Training epoch 5
+Validation loss 0.13347867131233215
+Training epoch 6
+Validation loss 0.13353240489959717
+Training epoch 7
+Validation loss 0.12733618915081024
+Training epoch 8
+Validation loss 0.1252681463956833
+Training epoch 9
+Validation loss 0.12527775764465332
+Training epoch 10
+Validation loss 0.13065305352210999
+Training epoch 11
+Validation loss 0.12307064235210419
+Training epoch 12
+Validation loss 0.12410005182027817
+Training epoch 13
+Validation loss 0.1276557445526123
+Training epoch 14
+Validation loss 0.12641401588916779
+Training epoch 15
+Validation loss 0.12538562715053558
+Training epoch 16
+Validation loss 0.11717317998409271
+Training epoch 17
+Validation loss 0.11732272058725357
+Training epoch 18
+Validation loss 0.11555664241313934
+Training epoch 19
+Validation loss 0.11609594523906708
+Training epoch 20
+Validation loss 0.12161242961883545
+Training epoch 21
+Validation loss 0.1135687604546547
+Training epoch 22
+Validation loss 0.11658265441656113
+Training epoch 23
+Validation loss 0.11202182620763779
+Training epoch 24
+Validation loss 0.11230407655239105
+Training epoch 25
+Validation loss 0.11553777009248734
+Training epoch 26
+Validation loss 0.11537353694438934
+Training epoch 27
+Validation loss 0.11567647755146027
+Training epoch 28
+Validation loss 0.11951235681772232
+Early stopping at epoch 28
+Best model weights saved to results/unsw/ft_102/B_train_0.5.pt
+{'accuracy': np.float64(0.8513), 'balanced_accuracy': np.float64(0.8359272992799375), 'macro_f1': 0.8424901178967293, 'loss': 0.24703462421894073, 'normal_recall': np.float64(0.6840231419670671), 'attack_recall': np.float64(0.9878314565928078), 'tn': np.int64(6148), 'fp': np.int64(2840), 'fn': np.int64(134), 'tp': np.int64(10878)}
+Groups [['dur', 'spkts', 'dpkts', 'sbytes', 'dbytes'], ['rate', 'sttl', 'dttl', 'sload', 'dload'], ['sloss', 'dloss', 'sinpkt', 'dinpkt', 'sjit'], ['djit', 'swin', 'stcpb', 'dtcpb', 'dwin'], ['tcprtt', 'synack', 'ackdat', 'smean', 'dmean'], ['trans_depth', 'response_body_len', 'ct_srv_src', 'ct_state_ttl', 'ct_dst_ltm'], ['ct_src_dport_ltm', 'ct_dst_sport_ltm', 'ct_dst_src_ltm', 'is_ftp_login', 'ct_ftp_cmd'], ['ct_flw_http_mthd', 'ct_src_ltm', 'ct_srv_dst']] Test counts [ 8988 11012]
+ft 103 A clean 0.0
+Training epoch 1
+Validation loss 0.14837339520454407
+Training epoch 2
+Validation loss 0.13770192861557007
+Training epoch 3
+Validation loss 0.13403192162513733
+Training epoch 4
+Validation loss 0.13330329954624176
+Training epoch 5
+Validation loss 0.12344731390476227
+Training epoch 6
+Validation loss 0.12286784499883652
+Training epoch 7
+Validation loss 0.1224488765001297
+Training epoch 8
+Validation loss 0.1366235315799713
+Training epoch 9
+Validation loss 0.12202160805463791
+Training epoch 10
+Validation loss 0.1195082888007164
+Training epoch 11
+Validation loss 0.11775754392147064
+Training epoch 12
+Validation loss 0.11955168098211288
+Training epoch 13
+Validation loss 0.11807800084352493
+Training epoch 14
+Validation loss 0.11876538395881653
+Training epoch 15
+Validation loss 0.11462733149528503
+Training epoch 16
+Validation loss 0.1167539581656456
+Training epoch 17
+Validation loss 0.12138422578573227
+Training epoch 18
+Validation loss 0.1158045157790184
+Training epoch 19
+Validation loss 0.11906132847070694
+Training epoch 20
+Validation loss 0.11889548599720001
+Early stopping at epoch 20
+Best model weights saved to results/unsw/ft_103/A_clean.pt
+{'accuracy': np.float64(0.8793), 'balanced_accuracy': np.float64(0.8678161267935889), 'macro_f1': 0.8742024715493568, 'loss': 0.23615725338459015, 'normal_recall': np.float64(0.7543391188251002), 'attack_recall': np.float64(0.9812931347620777), 'tn': np.int64(6780), 'fp': np.int64(2208), 'fn': np.int64(206), 'tp': np.int64(10806)}
+ft 103 A inference 0.1
+{'accuracy': np.float64(0.8306), 'balanced_accuracy': np.float64(0.8208514205727102), 'macro_f1': 0.8249666641055728, 'loss': 0.4667259752750397, 'normal_recall': np.float64(0.7245215843346684), 'attack_recall': np.float64(0.9171812568107519), 'tn': np.int64(6512), 'fp': np.int64(2476), 'fn': np.int64(912), 'tp': np.int64(10100)}
+ft 103 A inference 0.3
+{'accuracy': np.float64(0.7572), 'balanced_accuracy': np.float64(0.7524177613578811), 'macro_f1': 0.7534455777417979, 'loss': 1.0044801235198975, 'normal_recall': np.float64(0.7051624388072987), 'attack_recall': np.float64(0.7996730839084635), 'tn': np.int64(6338), 'fp': np.int64(2650), 'fn': np.int64(2206), 'tp': np.int64(8806)}
+ft 103 A inference 0.5
+{'accuracy': np.float64(0.68825), 'balanced_accuracy': np.float64(0.6926569445380699), 'macro_f1': 0.6880300916316664, 'loss': 1.7059435844421387, 'normal_recall': np.float64(0.7362038273253226), 'attack_recall': np.float64(0.6491100617508173), 'tn': np.int64(6617), 'fp': np.int64(2371), 'fn': np.int64(3864), 'tp': np.int64(7148)}
+ft 103 A training 0.1
+Training epoch 1
+Validation loss 0.15780778229236603
+Training epoch 2
+Validation loss 0.14032018184661865
+Training epoch 3
+Validation loss 0.13227355480194092
+Training epoch 4
+Validation loss 0.13023468852043152
+Training epoch 5
+Validation loss 0.12781089544296265
+Training epoch 6
+Validation loss 0.12509381771087646
+Training epoch 7
+Validation loss 0.12578396499156952
+Training epoch 8
+Validation loss 0.13576611876487732
+Training epoch 9
+Validation loss 0.12889328598976135
+Training epoch 10
+Validation loss 0.1203928217291832
+Training epoch 11
+Validation loss 0.1233379915356636
+Training epoch 12
+Validation loss 0.1246781274676323
+Training epoch 13
+Validation loss 0.1287417709827423
+Training epoch 14
+Validation loss 0.11825806647539139
+Training epoch 15
+Validation loss 0.12000776082277298
+Training epoch 16
+Validation loss 0.11934506893157959
+Training epoch 17
+Validation loss 0.11971833556890488
+Training epoch 18
+Validation loss 0.12050441652536392
+Training epoch 19
+Validation loss 0.12009621411561966
+Early stopping at epoch 19
+Best model weights saved to results/unsw/ft_103/A_train_0.1.pt
+{'accuracy': np.float64(0.85575), 'balanced_accuracy': np.float64(0.8405818283602418), 'macro_f1': 0.8473219417879101, 'loss': 0.2643696367740631, 'normal_recall': np.float64(0.6906987093902982), 'attack_recall': np.float64(0.9904649473301852), 'tn': np.int64(6208), 'fp': np.int64(2780), 'fn': np.int64(105), 'tp': np.int64(10907)}
+ft 103 A training 0.3
+Training epoch 1
+Validation loss 0.15803758800029755
+Training epoch 2
+Validation loss 0.14073051512241364
+Training epoch 3
+Validation loss 0.1351514607667923
+Training epoch 4
+Validation loss 0.1295553296804428
+Training epoch 5
+Validation loss 0.1310337632894516
+Training epoch 6
+Validation loss 0.12698300182819366
+Training epoch 7
+Validation loss 0.12452878057956696
+Training epoch 8
+Validation loss 0.13310791552066803
+Training epoch 9
+Validation loss 0.13495616614818573
+Training epoch 10
+Validation loss 0.12572234869003296
+Training epoch 11
+Validation loss 0.12470937520265579
+Training epoch 12
+Validation loss 0.12926243245601654
+Early stopping at epoch 12
+Best model weights saved to results/unsw/ft_103/A_train_0.3.pt
+{'accuracy': np.float64(0.83075), 'balanced_accuracy': np.float64(0.814331345616248), 'macro_f1': 0.8199748421622781, 'loss': 0.2750735580921173, 'normal_recall': np.float64(0.6520916777926123), 'attack_recall': np.float64(0.9765710134398837), 'tn': np.int64(5861), 'fp': np.int64(3127), 'fn': np.int64(258), 'tp': np.int64(10754)}
+ft 103 A training 0.5
+Training epoch 1
+Validation loss 0.16215579211711884
+Training epoch 2
+Validation loss 0.14821675419807434
+Training epoch 3
+Validation loss 0.14790815114974976
+Training epoch 4
+Validation loss 0.1359022706747055
+Training epoch 5
+Validation loss 0.1332366019487381
+Training epoch 6
+Validation loss 0.13163863122463226
+Training epoch 7
+Validation loss 0.1295657753944397
+Training epoch 8
+Validation loss 0.13532763719558716
+Training epoch 9
+Validation loss 0.13649091124534607
+Training epoch 10
+Validation loss 0.13438990712165833
+Training epoch 11
+Validation loss 0.13373211026191711
+Training epoch 12
+Validation loss 0.1332663744688034
+Early stopping at epoch 12
+Best model weights saved to results/unsw/ft_103/A_train_0.5.pt
+{'accuracy': np.float64(0.84625), 'balanced_accuracy': np.float64(0.8336010551906718), 'macro_f1': 0.8392026673657664, 'loss': 0.26777660846710205, 'normal_recall': np.float64(0.7086114819759679), 'attack_recall': np.float64(0.9585906284053759), 'tn': np.int64(6369), 'fp': np.int64(2619), 'fn': np.int64(456), 'tp': np.int64(10556)}
+ft 103 B clean 0.0
+{'accuracy': np.float64(0.8793), 'balanced_accuracy': np.float64(0.8678161267935889), 'macro_f1': 0.8742024715493568, 'loss': 0.23615725338459015, 'normal_recall': np.float64(0.7543391188251002), 'attack_recall': np.float64(0.9812931347620777), 'tn': np.int64(6780), 'fp': np.int64(2208), 'fn': np.int64(206), 'tp': np.int64(10806)}
+ft 103 B inference 0.1
+{'accuracy': np.float64(0.8426), 'balanced_accuracy': np.float64(0.8310124440853535), 'macro_f1': 0.8361369189101785, 'loss': 0.39128929376602173, 'normal_recall': np.float64(0.7165109034267912), 'attack_recall': np.float64(0.9455139847439157), 'tn': np.int64(6440), 'fp': np.int64(2548), 'fn': np.int64(600), 'tp': np.int64(10412)}
+ft 103 B inference 0.3
+{'accuracy': np.float64(0.77345), 'balanced_accuracy': np.float64(0.7651601214744735), 'macro_f1': 0.7675474670727152, 'loss': 0.7868444323539734, 'normal_recall': np.float64(0.6832443257676902), 'attack_recall': np.float64(0.8470759171812569), 'tn': np.int64(6141), 'fp': np.int64(2847), 'fn': np.int64(1684), 'tp': np.int64(9328)}
+ft 103 B inference 0.5
+{'accuracy': np.float64(0.7026), 'balanced_accuracy': np.float64(0.7024469482739306), 'macro_f1': 0.7010241701550866, 'loss': 1.2773447036743164, 'normal_recall': np.float64(0.7009345794392523), 'attack_recall': np.float64(0.7039593171086088), 'tn': np.int64(6300), 'fp': np.int64(2688), 'fn': np.int64(3260), 'tp': np.int64(7752)}
+ft 103 B training 0.1
+Training epoch 1
+Validation loss 0.14870783686637878
+Training epoch 2
+Validation loss 0.14072954654693604
+Training epoch 3
+Validation loss 0.1351238191127777
+Training epoch 4
+Validation loss 0.13296638429164886
+Training epoch 5
+Validation loss 0.1326483190059662
+Training epoch 6
+Validation loss 0.12524856626987457
+Training epoch 7
+Validation loss 0.12438494712114334
+Training epoch 8
+Validation loss 0.12399626523256302
+Training epoch 9
+Validation loss 0.12918102741241455
+Training epoch 10
+Validation loss 0.11903832852840424
+Training epoch 11
+Validation loss 0.12241898477077484
+Training epoch 12
+Validation loss 0.12335459142923355
+Training epoch 13
+Validation loss 0.11707749217748642
+Training epoch 14
+Validation loss 0.11752971261739731
+Training epoch 15
+Validation loss 0.11604416370391846
+Training epoch 16
+Validation loss 0.11671078950166702
+Training epoch 17
+Validation loss 0.11946830153465271
+Training epoch 18
+Validation loss 0.11767130345106125
+Training epoch 19
+Validation loss 0.11854477226734161
+Training epoch 20
+Validation loss 0.1199629157781601
+Early stopping at epoch 20
+Best model weights saved to results/unsw/ft_103/B_train_0.1.pt
+{'accuracy': np.float64(0.8774), 'balanced_accuracy': np.float64(0.8655079275091089), 'macro_f1': 0.872016233602902, 'loss': 0.237794890999794, 'normal_recall': np.float64(0.7479973297730307), 'attack_recall': np.float64(0.9830185252451871), 'tn': np.int64(6723), 'fp': np.int64(2265), 'fn': np.int64(187), 'tp': np.int64(10825)}
+ft 103 B training 0.3
+Training epoch 1
+Validation loss 0.16125398874282837
+Training epoch 2
+Validation loss 0.14708909392356873
+Training epoch 3
+Validation loss 0.1415318101644516
+Training epoch 4
+Validation loss 0.13824553787708282
+Training epoch 5
+Validation loss 0.13606774806976318
+Training epoch 6
+Validation loss 0.1339220404624939
+Training epoch 7
+Validation loss 0.12877868115901947
+Training epoch 8
+Validation loss 0.12971080839633942
+Training epoch 9
+Validation loss 0.1496460884809494
+Training epoch 10
+Validation loss 0.12540383636951447
+Training epoch 11
+Validation loss 0.12745974957942963
+Training epoch 12
+Validation loss 0.12956133484840393
+Training epoch 13
+Validation loss 0.12425418943166733
+Training epoch 14
+Validation loss 0.12305368483066559
+Training epoch 15
+Validation loss 0.12326960265636444
+Training epoch 16
+Validation loss 0.12100163847208023
+Training epoch 17
+Validation loss 0.12232372909784317
+Training epoch 18
+Validation loss 0.1256413459777832
+Training epoch 19
+Validation loss 0.12171289324760437
+Training epoch 20
+Validation loss 0.12674003839492798
+Training epoch 21
+Validation loss 0.12097959220409393
+Early stopping at epoch 21
+Best model weights saved to results/unsw/ft_103/B_train_0.3.pt
+{'accuracy': np.float64(0.84415), 'balanced_accuracy': np.float64(0.8279824728164008), 'macro_f1': 0.8343225782296216, 'loss': 0.28342047333717346, 'normal_recall': np.float64(0.6682242990654206), 'attack_recall': np.float64(0.987740646567381), 'tn': np.int64(6006), 'fp': np.int64(2982), 'fn': np.int64(135), 'tp': np.int64(10877)}
+ft 103 B training 0.5
+Training epoch 1
+Validation loss 0.17088928818702698
+Training epoch 2
+Validation loss 0.15229745209217072
+Training epoch 3
+Validation loss 0.14824476838111877
+Training epoch 4
+Validation loss 0.13982276618480682
+Training epoch 5
+Validation loss 0.1343936324119568
+Training epoch 6
+Validation loss 0.13495048880577087
+Training epoch 7
+Validation loss 0.1365288943052292
+Training epoch 8
+Validation loss 0.14101292192935944
+Training epoch 9
+Validation loss 0.1471194624900818
+Training epoch 10
+Validation loss 0.12841933965682983
+Training epoch 11
+Validation loss 0.13541512191295624
+Training epoch 12
+Validation loss 0.131010964512825
+Training epoch 13
+Validation loss 0.13522158563137054
+Training epoch 14
+Validation loss 0.12444335967302322
+Training epoch 15
+Validation loss 0.12544144690036774
+Training epoch 16
+Validation loss 0.12210647016763687
+Training epoch 17
+Validation loss 0.12892815470695496
+Training epoch 18
+Validation loss 0.12387321889400482
+Training epoch 19
+Validation loss 0.12368367612361908
+Training epoch 20
+Validation loss 0.1252625435590744
+Training epoch 21
+Validation loss 0.12256406247615814
+Early stopping at epoch 21
+Best model weights saved to results/unsw/ft_103/B_train_0.5.pt
+{'accuracy': np.float64(0.85265), 'balanced_accuracy': np.float64(0.8390448070487009), 'macro_f1': 0.8452019827981898, 'loss': 0.26421067118644714, 'normal_recall': np.float64(0.7046061415220294), 'attack_recall': np.float64(0.9734834725753723), 'tn': np.int64(6333), 'fp': np.int64(2655), 'fn': np.int64(292), 'tp': np.int64(10720)}

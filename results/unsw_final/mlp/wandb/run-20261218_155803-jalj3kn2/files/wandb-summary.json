@@ -1,0 +1,1 @@
+{"checkpoint_path":"results/unsw_final/mlp/jalj3kn2.pt","_timestamp":1.797627503797639e+09,"epoch":19,"validation_loss":0.10802862793207169,"_wandb":{"runtime":20.489},"_step":19,"_runtime":20.489,"best_validation_loss":0.10829796642065048}

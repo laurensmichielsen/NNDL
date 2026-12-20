@@ -1,0 +1,8 @@
+wandb_version: 1
+
+learning_rate:
+  value: 0.1
+max_depth:
+  value: 8
+n_estimators:
+  value: 600

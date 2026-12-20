@@ -1,0 +1,20 @@
+2026-12-18 16:26:33,530 INFO    MainThread:68384 [wandb_init.py:setup_run_log_directory():744] Logging user logs to /Users/Kerem2001/projects/NNDL/results/unsw_final/experiments/mlp_102/wandb/run-20261218_162633-mjpkss8v/logs/debug.log
+2026-12-18 16:26:33,530 INFO    MainThread:68384 [wandb_init.py:setup_run_log_directory():745] Logging internal logs to /Users/Kerem2001/projects/NNDL/results/unsw_final/experiments/mlp_102/wandb/run-20261218_162633-mjpkss8v/logs/debug-internal.log
+2026-12-18 16:26:33,530 INFO    MainThread:68384 [wandb_init.py:init():788] calling init triggers
+2026-12-18 16:26:33,531 INFO    MainThread:68384 [wandb_init.py:init():793] wandb.init called with sweep_config: {}
+config: {'model': 'mlp', 'seed': 102, 'num_hidden_layers': 2, 'hidden_layer_size': 256, 'dropout': 0, 'learning_rate': 0.0005, 'weight_decay': 0, 'batch_size': 128, '_wandb': {}}
+2026-12-18 16:26:33,531 INFO    MainThread:68384 [wandb_init.py:init():836] starting backend
+2026-12-18 16:26:33,531 INFO    MainThread:68384 [wandb_init.py:init():851] sending inform_init request
+2026-12-18 16:26:33,533 INFO    MainThread:68384 [wandb_init.py:init():856] backend started and connected
+2026-12-18 16:26:33,535 INFO    MainThread:68384 [wandb_init.py:init():926] updated telemetry
+2026-12-18 16:26:33,582 INFO    MainThread:68384 [wandb_init.py:init():944] communicating run to backend with 90.0 second timeout
+2026-12-18 16:26:33,858 INFO    MainThread:68384 [wandb_run.py:_console_start():2531] atexit reg
+2026-12-18 16:26:33,858 INFO    MainThread:68384 [wandb_run.py:_redirect():2381] redirect: wrap_raw
+2026-12-18 16:26:33,858 INFO    MainThread:68384 [wandb_run.py:_redirect():2450] Wrapping output streams.
+2026-12-18 16:26:33,858 INFO    MainThread:68384 [wandb_run.py:_redirect():2473] Redirects installed.
+2026-12-18 16:26:33,859 INFO    MainThread:68384 [wandb_init.py:init():1011] run started, returning control to user process
+2026-12-18 16:26:34,063 INFO    MainThread:68384 [wandb_run.py:_finish():2303] finishing run cankeremakbulut-personal/nndl-unsw-final/mjpkss8v
+2026-12-18 16:26:34,063 INFO    MainThread:68384 [wandb_run.py:_atexit_cleanup():2498] got exitcode: 0
+2026-12-18 16:26:34,063 INFO    MainThread:68384 [wandb_run.py:_restore():2480] restore
+2026-12-18 16:26:34,063 INFO    MainThread:68384 [wandb_run.py:_restore():2486] restore done
+2026-12-18 16:26:35,522 INFO    MainThread:68384 [wandb_run.py:_footer_sync_info():3959] logging synced files

@@ -1,0 +1,24 @@
+Training epoch 1
+Validation loss 0.12172180414199829
+Training epoch 2
+Validation loss 0.11895953863859177
+Training epoch 3
+Validation loss 0.11805547028779984
+Training epoch 4
+Validation loss 0.1171487346291542
+Training epoch 5
+Validation loss 0.11342164129018784
+Training epoch 6
+Validation loss 0.1111854612827301
+Training epoch 7
+Validation loss 0.11063289642333984
+Training epoch 8
+Validation loss 0.11183161288499832
+Training epoch 9
+Validation loss 0.11376850306987762
+Training epoch 10
+Validation loss 0.11675821989774704
+Training epoch 11
+Validation loss 0.11236318945884705
+Early stopping at epoch 11
+Best model weights saved to results/unsw_final/mlp/9ufmwcst.pt

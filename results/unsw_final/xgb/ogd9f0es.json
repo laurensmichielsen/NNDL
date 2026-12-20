@@ -1,0 +1,18 @@
+{
+  "model": "xgb",
+  "seed": 101,
+  "train_size": 50000,
+  "validation_size": 10000,
+  "device": "cpu",
+  "run_id": "ogd9f0es",
+  "params": {
+    "n_estimators": 600,
+    "max_depth": 6,
+    "learning_rate": 0.03
+  },
+  "smoke": false,
+  "checkpoint": "results/unsw_final/xgb/ogd9f0es.ubj",
+  "sweep_id": "0f96963b",
+  "scheduler": "local-bayes",
+  "validation_loss": 0.10497269034385681
+}

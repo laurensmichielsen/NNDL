@@ -1,0 +1,47 @@
+{
+  "os":  "macOS-15.6.1-arm64-arm-64bit",
+  "python":  "CPython 3.11.15",
+  "startedAt":  "2026-12-18T20:59:14.451668Z",
+  "args":  [
+    "--model",
+    "ft",
+    "--out",
+    "results/unsw_final"
+  ],
+  "program":  "/Users/Kerem2001/projects/NNDL/scripts/tune_unsw.py",
+  "codePath":  "scripts/tune_unsw.py",
+  "codePathLocal":  "scripts/tune_unsw.py",
+  "git":  {
+    "remote":  "https://github.com/laurensmichielsen/NNDL.git",
+    "commit":  "f076d0827923a5df8abb29db34cbfe77c85c1126075b090467a13700f3da6c59"
+  },
+  "email":  "cankeremakbulut@gmail.com",
+  "root":  "/Users/Kerem2001/projects/NNDL/results/unsw_final/ft",
+  "host":  "Mac-522.lan",
+  "executable":  "/Users/Kerem2001/projects/NNDL/.venv/bin/python",
+  "cpu_count":  12,
+  "cpu_count_logical":  12,
+  "disk":  {
+    "/":  {
+      "total":  "494384795648",
+      "used":  "416763576320"
+    }
+  },
+  "memory":  {
+    "total":  "25769803776"
+  },
+  "cpu":  {
+    "model":  "Apple M4 Pro"
+  },
+  "apple":  {
+    "name":  "Apple M4 Pro",
+    "ecpuCores":  4,
+    "pcpuCores":  8,
+    "gpuCores":  16,
+    "memoryGb":  24,
+    "swapTotalBytes":  "2147483648",
+    "ramTotalBytes":  "25769803776",
+    "macModel":  "Mac16,8"
+  },
+  "writerId":  "01a28af3-aa99-7a6b-a504-72ca7ca6b422"
+}

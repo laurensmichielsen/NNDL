@@ -1,0 +1,1 @@
+{"epoch":19,"_runtime":32.088,"_wandb":{"runtime":32.088},"_step":19,"best_validation_loss":0.10674218088388443,"checkpoint_path":"results/unsw_final/mlp/p97f7d8w.pt","validation_loss":0.10853740572929382,"_timestamp":1.797627450695504e+09}

@@ -1,0 +1,20 @@
+2026-12-18 15:53:54,073 INFO    MainThread:67446 [wandb_init.py:setup_run_log_directory():744] Logging user logs to /Users/Kerem2001/projects/NNDL/results/unsw_final/xgb/wandb/run-20261218_155354-x84o6q4p/logs/debug.log
+2026-12-18 15:53:54,073 INFO    MainThread:67446 [wandb_init.py:setup_run_log_directory():745] Logging internal logs to /Users/Kerem2001/projects/NNDL/results/unsw_final/xgb/wandb/run-20261218_155354-x84o6q4p/logs/debug-internal.log
+2026-12-18 15:53:54,073 INFO    MainThread:67446 [wandb_init.py:init():788] calling init triggers
+2026-12-18 15:53:54,073 INFO    MainThread:67446 [wandb_init.py:init():793] wandb.init called with sweep_config: {}
+config: {'model': 'xgb', 'seed': 101, 'train_size': 50000, 'validation_size': 10000, 'device': 'cpu', 'n_estimators': 300, 'max_depth': 6, 'learning_rate': 0.03, '_wandb': {}}
+2026-12-18 15:53:54,073 INFO    MainThread:67446 [wandb_init.py:init():836] starting backend
+2026-12-18 15:53:54,073 INFO    MainThread:67446 [wandb_init.py:init():851] sending inform_init request
+2026-12-18 15:53:54,077 INFO    MainThread:67446 [wandb_init.py:init():856] backend started and connected
+2026-12-18 15:53:54,079 INFO    MainThread:67446 [wandb_init.py:init():926] updated telemetry
+2026-12-18 15:53:54,126 INFO    MainThread:67446 [wandb_init.py:init():944] communicating run to backend with 90.0 second timeout
+2026-12-18 15:53:54,402 INFO    MainThread:67446 [wandb_run.py:_console_start():2531] atexit reg
+2026-12-18 15:53:54,402 INFO    MainThread:67446 [wandb_run.py:_redirect():2381] redirect: wrap_raw
+2026-12-18 15:53:54,402 INFO    MainThread:67446 [wandb_run.py:_redirect():2450] Wrapping output streams.
+2026-12-18 15:53:54,402 INFO    MainThread:67446 [wandb_run.py:_redirect():2473] Redirects installed.
+2026-12-18 15:53:54,403 INFO    MainThread:67446 [wandb_init.py:init():1011] run started, returning control to user process
+2026-12-18 15:53:55,357 INFO    MainThread:67446 [wandb_run.py:_finish():2303] finishing run cankeremakbulut-personal/nndl-unsw-final/x84o6q4p
+2026-12-18 15:53:55,358 INFO    MainThread:67446 [wandb_run.py:_atexit_cleanup():2498] got exitcode: 0
+2026-12-18 15:53:55,358 INFO    MainThread:67446 [wandb_run.py:_restore():2480] restore
+2026-12-18 15:53:55,358 INFO    MainThread:67446 [wandb_run.py:_restore():2486] restore done
+2026-12-18 15:53:56,261 INFO    MainThread:67446 [wandb_run.py:_footer_sync_info():3959] logging synced files

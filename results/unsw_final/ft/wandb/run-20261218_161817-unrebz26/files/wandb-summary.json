@@ -1,0 +1,1 @@
+{"checkpoint_path":"results/unsw_final/ft/unrebz26.pt","epoch":19,"validation_loss":0.11952448636293411,"_timestamp":1.797628908318063e+09,"_runtime":211.013,"_wandb":{"runtime":211.013},"_step":19,"best_validation_loss":0.11861421912908554}

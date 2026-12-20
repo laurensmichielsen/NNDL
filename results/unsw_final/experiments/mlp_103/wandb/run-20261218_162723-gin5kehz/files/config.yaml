@@ -1,0 +1,65 @@
+_wandb:
+    value:
+        cli_version: 0.31.3
+        e:
+            01a28b0d-6f2c-76ce-b446-2189ff015530:
+                args:
+                    - --model
+                    - mlp
+                    - --device
+                    - mps
+                    - --tuning
+                    - results/unsw_final
+                    - --wandb
+                codePath: scripts/unsw_sweep.py
+                codePathLocal: scripts/unsw_sweep.py
+                email: cankeremakbulut@gmail.com
+                executable: /Users/Kerem2001/projects/NNDL/.venv/bin/python
+                git:
+                    commit: f076d0827923a5df8abb29db34cbfe77c85c1126075b090467a13700f3da6c59
+                    remote: https://github.com/laurensmichielsen/NNDL.git
+                host: Mac-522.lan
+                os: macOS-15.6.1-arm64-arm-64bit
+                program: /Users/Kerem2001/projects/NNDL/scripts/unsw_sweep.py
+                python: CPython 3.11.15
+                root: /Users/Kerem2001/projects/NNDL/results/unsw_final/experiments/mlp_103
+                startedAt: "2026-12-18T21:27:23.175589Z"
+                writerId: 01a28b0d-6f2c-76ce-b446-2189ff015530
+        m: []
+        python_version: 3.11.15
+        t:
+            "1":
+                - 1
+                - 5
+                - 53
+            "2":
+                - 1
+                - 5
+                - 53
+            "3":
+                - 2
+                - 13
+                - 16
+                - 41
+                - 62
+                - 78
+            "4": 3.11.15
+            "5": 0.31.3
+            "12": 0.31.3
+            "13": darwin-arm64
+batch_size:
+    value: 128
+dropout:
+    value: 0
+hidden_layer_size:
+    value: 256
+learning_rate:
+    value: 0.0005
+model:
+    value: mlp
+num_hidden_layers:
+    value: 2
+seed:
+    value: 103
+weight_decay:
+    value: 0
